@@ -69,7 +69,16 @@ const numbers = s => {
     .replace(/(\d+(?:[.,]\d+)*)\s*(?:余|多)?\s*(万|亿)/g, (m, n, u) => String(Math.round(parseNum(n) * (u === '万' ? 1e4 : 1e8))))
     .replace(/(\d+(?:[.,]\d+)*)\s*(trăm triệu|trăm nghìn|nghìn tỷ)/gi, (m, n, u) => String(Math.round(parseNum(n) * ({ 'trăm triệu': 1e8, 'trăm nghìn': 1e5, 'nghìn tỷ': 1e12 }[u.toLowerCase()]))))
     .replace(/(\d+(?:[.,]\d+)*)\s*(nghìn|triệu|tỷ)/gi, (m, n, u) => String(Math.round(parseNum(n) * ({ 'nghìn': 1e3, 'triệu': 1e6, 'tỷ': 1e9 }[u.toLowerCase()]))));
-  return [...expanded.matchAll(/\d+(?:[.,]\d+)*/g)].map(m => m[0].replace(/[.,]/g, ''));
+  // S-26: thập phân thuần phân số viết kiểu APA không có 0 đứng đầu («.28», «P = .66»)
+  // phải khớp với dạng tiếng Việt «0,28»: chuẩn hoá cả hai về mã «F<phần thập phân, bỏ 0 cuối>».
+  // Các dạng khác giữ nguyên hành vi cũ (xoá dấu phân cách), gồm bảo vệ S-20:
+  // DOI «10.1002» và số nghìn «1.000»/«100.000» không sụp thành thập phân.
+  const canon = t => {
+    const m = t.match(/^(?:0[.,]|\.)(\d+)$/);
+    if (m) { const f = m[1].replace(/0+$/, ''); return 'F' + (f === '' ? '0' : f); }
+    return t.replace(/[.,]/g, '');
+  };
+  return [...expanded.matchAll(/\d+(?:[.,]\d+)*|\.\d+/g)].map(m => canon(m[0]));
 };
 const urls = s => (s.match(/https?:\/\/[^\s<>）)」】]+/g) ?? []).map(u => u.replace(/[.,;]+$/, ''));
 const cjk = s => (s.match(/[\u3400-\u9fff]/g) ?? []);
