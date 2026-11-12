@@ -66,6 +66,17 @@ Bảng đầy đủ nằm trong `vi/manifest.json` (mỗi chương: số mục n
 - `check-links.mjs`: mọi liên kết nội bộ và neo phải tồn tại.
 - `render-qa.mjs`: ảnh chụp bìa, trang tiêu đề, mục lục, mở chương, một mục, phụ lục ở ba khổ.
 
+## 4b. Đợt soát độc lập 12/11/2026 (S-24, nhánh vi-audit-2026-11-12)
+
+Soát đối kháng độc lập 6 chương nguy cơ cao (9, 13, 19, 20, 24, 27 — 155 mục), đối chiếu từng mục với nguyên tác: 0 lỗi CRITICAL, 4 lỗi HIGH, 13 MEDIUM, 28 LOW. Đã sửa và kiểm chứng lại (audit 772/772 sạch, EPUBCheck 5.4.0 0/0 trên bản dựng lại):
+
+- S-24a (HIGH, hệ thống, ch.9): mốc luật 以上/以下/以内 (gồm cả số mốc theo Điều 99 Bộ luật Hình sự TQ) bị dịch loại trừ «dưới/trên» — sửa 137 cụm thành «không quá X» / «từ X trở lên», đối chiếu từng cụm với nguyên tác; giữ nguyên 3 cụm loại trừ thật （小于/不到） và 2 cụm dải «đến trên…» bám sát cách viết của nguyên tác.
+- S-24b (HIGH, ch.9 mục 17): 轻微伤 (cấp thương tích nhẹ nhất) bị gộp vào «thương tích mức nhẹ» của 轻伤 — sửa cả hai trường, ghi rõ cấp này dưới cả mức «thương tích nhẹ» ở mục 19.
+- S-24c (HIGH, ch.13 mục 36): điều kiện phòng vệ chính đáng — «thủ đoạn của họ» gán cách ra tay cho kẻ cướp; sửa thành «cách bạn ra tay».
+- S-24d (HIGH, ch.24 mục 2): «多了一半» (tăng thêm đúng một nửa) bị dịch «nhiều hơn một nửa» — sửa thành «bằng đúng một nửa phần bạn tự trả ban đầu — tức phần tự trả tăng thêm 50%».
+- S-24e (MEDIUM, hệ thống): 经济补偿 thống nhất thành «trợ cấp kinh tế» (17 chỗ ở ch.19, 7, 11), tách khỏi 赔偿金 «tiền bồi thường»; 违约金 ở ch.19 mục 22 thống nhất «tiền vi phạm hợp đồng».
+- Còn lại: 25 sửa MEDIUM/LOW rời rạc (thuật ngữ 检验 «kiểm nghiệm», 检查 ở ch.24 mục 15, «nghiêng người» khi gặp gấu ch.13 mục 31, bỏ «trạm y tế xã, phường» bịa thêm ở ch.27 mục 18, chính tả «Lằn ranh», chuẩn hóa dấu thập phân P=0,001…). Toàn bộ diff: 0 dòng Nguồn bị chạm, không giá trị số nào thay đổi (trừ dấu thập phân P và con số 50% suy trực tiếp từ số liệu của chính mục 24.2).
+
 ## 5. Những gì chưa kiểm tra được
 
 - Chưa thử trên Apple Books, Kindle, Kobo hay Thorium; chỉ kiểm tra bằng EPUBCheck và engine Chromium. Báo cáo cuối sẽ ghi rõ.
