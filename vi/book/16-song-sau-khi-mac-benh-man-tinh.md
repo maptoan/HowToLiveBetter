@@ -13,14 +13,14 @@ Phần này đo bằng tỷ lệ tử vong mọi nguyên nhân và tiền. Sau k
 - Nguồn: Simpson SH, Eurich DT, Majumdar SR, et al. (2006). A meta-analysis of the association between adherence to drug therapy and mortality. BMJ, 333(7557), 15. <https://doi.org/10.1136/bmj.38875.675486.55>
 - Ghi chú: Tranh cãi. Đây cũng là con số phải xem dè dặt nhất trong cuốn sách này. Trong cùng phân tích gộp đó, ngay cả người uống đủ giả dược (thuốc giả) cũng có tỷ lệ chết thấp hơn (0,56, 0,43–0,74). Như vậy một phần khá lớn lợi ích đến từ chỗ người kiên trì uống thuốc vốn đã chú ý sức khỏe hơn. Tác giả gọi lớp yếu tố lẫn vào đó là hiệu ứng người tuân thủ khỏe. Bệnh lao tự ngừng thuốc sẽ khiến vi khuẩn kháng thuốc, xem mục 49 phần 1 (bệnh viện chuyên điều trị lao được chỉ định).
 
-### 2. Làm xác nhận bệnh mạn tính đặc thù ngoại trú trước, rồi làm đăng ký khám ngoại tỉnh; tăng huyết áp, tiểu đường, hóa xạ trị, lọc máu, chống đào thải sẽ được quyết toán trực tiếp ở nơi khác tỉnh
+### 2. Làm xác nhận bệnh mạn tính đặc thù ngoại trú trước, rồi làm khai báo khám chữa bệnh ngoài tỉnh (thủ tục khai báo, không phải xin phép); tăng huyết áp, tiểu đường, hóa xạ trị, lọc máu, chống đào thải sẽ được quyết toán trực tiếp ở nơi khác tỉnh
 <!-- nhan-chi-phi: tien=0 thoi-gian=it y-chi=khong loi-ich=lon quy-mo=tien -->
-- Chi phí: Không tốn tiền. Trước khi đi, bạn làm một lần đăng ký khám ngoại tỉnh trên ứng dụng bảo hiểm y tế, làm ngay trên điện thoại là được.
-- Nói dễ hiểu: Tăng huyết áp, tiểu đường, hóa xạ trị ngoại trú ung thư ác tính, lọc máu do urê huyết, chống đào thải sau ghép tạng: năm bệnh này khi khám ngoại trú ở nơi khác, về cơ bản đều quẹt bảo hiểm y tế trực tiếp được. Bạn không phải ứng tiền trước rồi về nơi tham gia bảo hiểm quyết toán lại. Nhưng bạn phải làm xác nhận bệnh mạn tính đặc thù ngoại trú ở nơi tham gia bảo hiểm trước, rồi làm đăng ký khám ngoại tỉnh. Làm đủ cả hai việc mới có tác dụng.
+- Chi phí: Không tốn tiền. Trước khi đi, bạn làm một lần khai báo khám chữa bệnh ngoài tỉnh trên ứng dụng bảo hiểm y tế, làm ngay trên điện thoại là được.
+- Nói dễ hiểu: Tăng huyết áp, tiểu đường, hóa xạ trị ngoại trú ung thư ác tính, lọc máu do urê huyết, chống đào thải sau ghép tạng: năm bệnh này khi khám ngoại trú ở nơi khác, về cơ bản đều quẹt bảo hiểm y tế trực tiếp được. Bạn không phải ứng tiền trước rồi về nơi tham gia bảo hiểm quyết toán lại. Nhưng bạn phải làm xác nhận bệnh mạn tính đặc thù ngoại trú ở nơi tham gia bảo hiểm trước, rồi làm khai báo khám chữa bệnh ngoài tỉnh. Làm đủ cả hai việc mới có tác dụng.
 - Lợi ích: Văn bản của Cục Bảo hiểm y tế Quốc gia nói đã làm được đến bước này. Nguyên văn là «về cơ bản đã thực hiện được việc quyết toán trực tiếp liên tỉnh đối với chi phí của 5 loại bệnh mạn tính đặc thù ngoại trú như tăng huyết áp, tiểu đường, hóa xạ trị ngoại trú ung thư ác tính, lọc máu do urê huyết, chống đào thải sau ghép tạng, ở cấp huyện cũng làm được». «Ở cấp huyện cũng làm được» nghĩa là đến cấp huyện đã làm được. Văn bản còn thêm 5 loại mới trên nền 5 loại này.
 - Mức chứng cứ: A
 - Nguồn: 国家医保局办公室、财政部办公厅 (2024). 关于稳妥有序扩大跨省直接结算门诊慢特病病种范围的通知（医保办发〔2024〕19 号）. <https://www.gov.cn/zhengce/zhengceku/202409/content_6974467.htm>
-- Ghi chú: Chỉ áp dụng ở Trung Quốc: Điều kiện là phải làm cả hai việc: trước hết làm xác nhận bệnh mạn tính đặc thù ngoại trú ở nơi tham gia bảo hiểm, rồi làm đăng ký khám ngoại tỉnh. 5 loại bệnh mới thêm đã mở đến bước nào thì mỗi nơi mỗi khác, bạn lấy công bố của cơ quan bảo hiểm y tế địa phương làm chuẩn. Bệnh viện không có loại thuốc đàm phán bạn cần, xem mục 13 phần 24 (nhà thuốc được chỉ định hai kênh).
+- Ghi chú: Chỉ áp dụng ở Trung Quốc: Điều kiện là phải làm cả hai việc: trước hết làm xác nhận bệnh mạn tính đặc thù ngoại trú ở nơi tham gia bảo hiểm, rồi làm khai báo khám chữa bệnh ngoài tỉnh. 5 loại bệnh mới thêm đã mở đến bước nào thì mỗi nơi mỗi khác, bạn lấy công bố của cơ quan bảo hiểm y tế địa phương làm chuẩn. Bệnh viện không có loại thuốc đàm phán bạn cần, xem mục 13 phần 24 (nhà thuốc được chỉ định hai kênh).
 
 ### 3. Tái khám theo đúng khoảng cách bác sĩ cho, và ghi chỉ số của mỗi lần vào cùng một quyển sổ
 <!-- nhan-chi-phi: tien=it thoi-gian=it y-chi=chut loi-ich=nho quy-mo=tu-vong -->
@@ -52,11 +52,11 @@ Phần này đo bằng tỷ lệ tử vong mọi nguyên nhân và tiền. Sau k
 ### 6. Trước khi ký bác sĩ gia đình ở cộng đồng, hỏi rõ gói nào vào bảo hiểm y tế, gói nào tự trả
 <!-- nhan-chi-phi: tien=0 thoi-gian=it y-chi=khong loi-ich=vua quy-mo=tien -->
 - Chi phí: Không tốn tiền. Trước khi ký, bạn hỏi thêm một câu, một phút là xong.
-- Nói dễ hiểu: Gói dịch vụ cơ bản khi ký hợp đồng thì theo quy định do bảo hiểm y tế trả. Tiền gói dịch vụ cá nhân hóa thì bạn phải tự trả hết. Khi có người chào «gói nâng cấp», bạn hỏi rõ trước: đây là gói cơ bản hay gói cá nhân hóa, đã đăng ký lên cơ quan y tế chưa, một năm bao nhiêu tiền.
-- Lợi ích: Gói dịch vụ cơ bản theo quy định do bảo hiểm y tế trả. Tiền gói dịch vụ cá nhân hóa thì bạn tự trả hết, và loại gói này còn phải đăng ký với cơ quan y tế cấp huyện.
+- Nói dễ hiểu: Gói dịch vụ cơ bản khi ký hợp đồng thì theo quy định do bảo hiểm y tế trả. Tiền gói dịch vụ cá nhân hóa thì bạn phải tự trả hết. Khi có người chào «gói nâng cấp», bạn hỏi rõ trước: đây là gói cơ bản hay gói cá nhân hóa, đã khai báo lưu hồ sơ lên cơ quan y tế chưa, một năm bao nhiêu tiền.
+- Lợi ích: Gói dịch vụ cơ bản theo quy định do bảo hiểm y tế trả. Tiền gói dịch vụ cá nhân hóa thì bạn tự trả hết, và loại gói này còn phải khai báo lưu hồ sơ với cơ quan y tế cấp huyện.
 - Mức chứng cứ: A
 - Nguồn: 国务院办公厅 (2026). 关于加快建设分级诊疗体系的若干措施. <https://www.gov.cn/zhengce/zhengceku/202604/content_7065031.htm>：「加强基层门诊付费与签约服务政策联动，基本服务包按规定纳入医保支付；个性化服务包由签约基层医疗卫生机构按程序向县级卫生健康部门备案，费用由个人支付。」
-- Ghi chú: Chỉ áp dụng ở Trung Quốc: Giá trị của việc ký hợp đồng nằm ở chỗ có người theo dõi bệnh của bạn lâu dài, không nằm ở chỗ gói gom được bao nhiêu hạng mục. Khi có người chào «gói nâng cấp», bạn hỏi trước ba câu: đây là gói cơ bản hay gói cá nhân hóa, đã đăng ký chưa, một năm bao nhiêu tiền.
+- Ghi chú: Chỉ áp dụng ở Trung Quốc: Giá trị của việc ký hợp đồng nằm ở chỗ có người theo dõi bệnh của bạn lâu dài, không nằm ở chỗ gói gom được bao nhiêu hạng mục. Khi có người chào «gói nâng cấp», bạn hỏi trước ba câu: đây là gói cơ bản hay gói cá nhân hóa, đã khai báo lưu hồ sơ chưa, một năm bao nhiêu tiền.
 
 ### 7. Chẩn đoán tiểu đường thì đi kiểm tra đáy mắt một lần, sau đó kiểm tra theo khoảng cách bác sĩ cho; mỗi năm kiểm tra bàn chân một lần
 <!-- nhan-chi-phi: tien=it thoi-gian=it y-chi=chut loi-ich=lon quy-mo=tu-vong -->

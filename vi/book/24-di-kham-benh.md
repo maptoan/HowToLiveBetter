@@ -40,7 +40,7 @@ Phần này chủ yếu dựa theo «Một số biện pháp đẩy nhanh xây d
 - Lợi ích: Tính cần thiết của việc đi khám ngoài địa bàn quyết toán và ngoài tỉnh, về nguyên tắc do người có chức danh phó chủ nhiệm trở lên ở bệnh viện cấp hai, cấp ba đánh giá. Ra ngoài địa bàn quyết toán nghĩa là ra khỏi nơi bạn tham gia bảo hiểm y tế. Có cần đi khám ở nơi khác hay không, về nguyên tắc phải do bác sĩ đủ chức danh nói ra. Mức hoàn của người đi khám tạm thời ngoài tỉnh giữ một khoảng chênh hợp lý so với cơ sở cùng cấp tại nơi tham gia bảo hiểm. Khám cùng một bệnh ở nơi khác thì số tiền hoàn về sẽ ít hơn ở nhà một đoạn.
 - Mức chứng cứ: A
 - Nguồn: 国务院办公厅 (2026). 关于加快建设分级诊疗体系的若干措施. <https://www.gov.cn/zhengce/zhengceku/202604/content_7065031.htm>：「原则上由二、三级医院副主任医师及以上职称人员评估患者跨统筹地区、跨省异地就医的必要性。」「进一步强化异地就医直接结算管理服务，跨省临时外出就医人员报销水平与参保地同级别医疗机构报销水平保持合理差异。」
-- Ghi chú: Chỉ áp dụng ở Trung Quốc: «Đi khám tạm thời ở nơi khác» và «cư trú dài hạn ở nơi khác» là hai loại đăng ký khác nhau, mức hoàn cũng khác nhau. Đăng ký thế nào, bệnh nào được quyết toán trực tiếp, xem phần 16. Đừng chạy ra ngoài trước rồi mới nghĩ tới chuyện hoàn phí.
+- Ghi chú: Chỉ áp dụng ở Trung Quốc: «Đi khám tạm thời ở nơi khác» và «cư trú dài hạn ở nơi khác» là hai loại khai báo khám chữa bệnh ngoài tỉnh khác nhau (thủ tục khai báo, không phải xin phép), mức hoàn cũng khác nhau. Khai báo thế nào, bệnh nào được quyết toán trực tiếp, xem phần 16. Đừng chạy ra ngoài trước rồi mới nghĩ tới chuyện hoàn phí.
 
 ### 5. Mỗi lần khám xong, tự lưu một bản bệnh án, báo cáo xét nghiệm và phim ảnh
 <!-- nhan-chi-phi: tien=0 thoi-gian=it y-chi=chut loi-ich=vua quy-mo=tien -->
