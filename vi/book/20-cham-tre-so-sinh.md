@@ -74,7 +74,7 @@ Thước đo của phần này là tỷ lệ tử vong trẻ sơ sinh và tiền
 - Lợi ích: Hiệp hội Nhi khoa Mỹ xây dựng hướng dẫn riêng cho trẻ đủ tháng từ 8 đến 60 ngày tuổi mà trông vẫn tỉnh táo. Hướng dẫn này định nghĩa sốt là «nhiệt độ cơ thể ≥38,0 ℃». Hướng dẫn chia thành ba bậc 8 đến 21 ngày tuổi, 22 đến 28 ngày tuổi và 29 đến 60 ngày tuổi, mỗi bậc có một đường xử trí. Trẻ chưa đủ 8 ngày tuổi không nằm trong phạm vi của hướng dẫn này. Hướng dẫn sốt của NICE Anh áp dụng cho trẻ dưới 5 tuổi. Hướng dẫn ghi rõ trẻ chưa đủ 3 tháng tuổi có nhiệt độ 38 ℃ trở lên thuộc «nhóm nguy cơ cao bị bệnh nặng».
 - Mức chứng cứ: A
 - Nguồn: Pantell RH, Roberts KB, Adams WG, et al. (2021). Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old. Pediatrics, 148(2), e2021052228. <https://doi.org/10.1542/peds.2021-052228>；NICE (2019, 2021 更新). Fever in under 5s: assessment and initial management (NG143), 1.2.12. <https://www.nice.org.uk/guidance/ng143/chapter/Recommendations>
-- Ghi chú: Ở tháng tuổi này, trẻ mắc nhiễm khuẩn nặng cũng có thể chỉ biểu hiện là sốt. Vì vậy trông «vẫn tỉnh táo» không thể là lý do để theo dõi ở nhà. Cũng đừng tự cho uống thuốc hạ sốt trước rồi chờ xem.
+- Ghi chú: Ở tháng tuổi này, trẻ mắc nhiễm khuẩn nặng cũng có thể chỉ biểu hiện là sốt. Vì vậy trông «vẫn khỏe» không thể là lý do để theo dõi ở nhà. Cũng đừng tự cho uống thuốc hạ sốt trước rồi chờ xem.
 
 ### 9. Đừng lắc em bé, dù mệt đến đâu hay bực đến đâu
 <!-- nhan-chi-phi: tien=0 thoi-gian=it y-chi=co loi-ich=lon quy-mo=tu-vong nhom=婴幼儿,怀孕 -->
@@ -85,7 +85,7 @@ Thước đo của phần này là tỷ lệ tử vong trẻ sơ sinh và tiền
 - Nguồn: Spies EL, Klevens J (2016). Fatal Abusive Head Trauma Among Children Aged <5 Years — United States, 1999–2014. MMWR 65(20):505-509. <https://doi.org/10.15585/mmwr.mm6520a1>；Choudhary AK 等 (2018). Consensus statement on abusive head trauma in infants and young children. Pediatric Radiology 48(8):1048-1065. <https://doi.org/10.1007/s00247-018-4149-1>
 - Ghi chú: Khi thật sự đến lúc sắp mất kiểm soát, trước hết bạn đặt bé trở lại cũi, rồi đi ra ngoài vài phút. Để bé khóc một lúc an toàn hơn nhiều so với bế trên tay mà lắc. Người một mình trông con, người thiếu ngủ lâu ngày, càng phải nhớ điều này. Cách xử lý cảm xúc của bản thân thì xem phần 3.
 
-### 10. Tã không xét hãng, xét ba việc: có vừa người không, có thay thường xuyên không, có từng bị thông báo kiểm tra mẫu không
+### 10. Tã không xét hãng, xét ba việc: có vừa người không, có thay thường xuyên không, có từng bị nêu tên trong thông báo kiểm tra rút mẫu không
 <!-- nhan-chi-phi: tien=it thoi-gian=it y-chi=khong loi-ich=vua quy-mo=tien nhom=婴幼儿,怀孕 -->
 - Chi phí: Mỗi tháng dao động từ hai ba trăm đến hơn một nghìn tệ, tùy bạn dùng loại nào.
 - Nói dễ hiểu: Không có cơ quan chính thức nào từng xếp hạng hãng nào là tốt nhất. Bạn chỉ tra được hai thứ: thông báo kiểm tra chất lượng sản phẩm của Tổng cục Giám sát thị trường, và kết quả điều tra từng vụ việc của cơ quan quản lý. Đắt không có nghĩa là an toàn, hàng nhập khẩu không có nghĩa là đạt chuẩn. Trước hết bạn mua gói nhỏ dùng thử một tuần, xem bé có đỏ mông và có vết hằn không, hợp rồi hãy tích trữ.

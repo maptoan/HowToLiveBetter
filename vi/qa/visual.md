@@ -1,5 +1,7 @@
 # Kiểm tra thị giác và khả năng đọc
 
+> **Hồ sơ tại thời điểm 2026-11-04 / trước đợt soát S-24–S-25. Trạng thái cuối xem `release-summary-2026-11-12.md`. Không dùng số liệu trong tệp này cho bản phát hành hiện tại.**
+
 Thiết bị/engine dùng để kiểm tra: **Chromium headless** (bản đi kèm Chrome trên máy), phông nhúng trong EPUB, ba khổ: 620×1000, 820×1200, 1100×1400 px, hệ số 2×. Ảnh lưu ở `vi/qa/shots/` (không đưa vào sách).
 
 ## Đã kiểm tra

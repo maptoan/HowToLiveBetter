@@ -95,7 +95,11 @@ Tài liệu này là chuẩn chung cho bản dịch. Mọi người dịch và b
 | 不正当竞争 | cạnh tranh không lành mạnh |
 | 个人信息保护法 | Luật Bảo vệ thông tin cá nhân |
 | 网络安全等级保护 | bảo vệ an ninh mạng theo cấp |
-| ICP 备案 | đăng ký ICP |
+| 备案 | khai báo lưu hồ sơ (lần đầu trong chương, ở các chương nặng thủ tục kèm glose «chỉ nộp để cơ quan ghi nhận, không phải xin phép»; các lần sau có thể rút gọn «khai báo»). 备案 chỉ là nộp để cơ quan ghi nhận, không phải đăng ký hay xin phép — không dịch là «đăng ký» |
+| ICP 备案 | khai báo lưu hồ sơ ICP (lần đầu trong chương); khai báo ICP (các lần sau) |
+| 算法备案 | khai báo lưu hồ sơ thuật toán |
+| 异地就医备案 | khai báo khám chữa bệnh ngoài tỉnh (lần đầu trong chương kèm glose ngắn: thủ tục khai báo, không phải xin phép) |
+| 注册 / 登记 | đăng ký |
 | 三包 | ba bảo đảm (đổi, trả, sửa) |
 | 定金 / 订金 | tiền đặt cọc có phạt / tiền trả trước |
 | 公积金贷款 | vay quỹ dự trữ nhà ở |
