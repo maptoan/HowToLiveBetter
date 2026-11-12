@@ -19,10 +19,10 @@ Cập nhật: đang thực hiện. Mọi con số dưới đây lấy từ `vi/q
 | S-05 | CAO | Thuật ngữ hình sự sai: `拘役` bị dịch thành «cải tạo không giam giữ»; `司法解释` thành «giải thích của tòa» | mục 22.3, 22.4 | bảng thuật ngữ pháp lý bắt buộc + soát lại | đã sửa ở các lô mới |
 | S-06 | CAO | Dịch sai điều kiện địa điểm: `地下一层以下（不含地下一层）` thành «dưới tầng hầm một» | mục 22.5 | sửa thành «từ tầng hầm hai trở xuống (không tính tầng hầm một)» | đã sửa |
 | S-07 | CAO | Thêm dữ kiện không có trong nguyên tác (ví dụ «cửa phải giải đố mới mở», «người bị lừa hút cũng bị tạm giữ 10–15 ngày») | mục 22.4, 22.5 | bỏ; chỉ dịch điều nguyên tác viết | đã sửa |
-| S-08 | TRUNG | 9 bài dài bị dịch máy nặng, nhiều câu tối nghĩa («tách một bút sổ rối», «bầy chiếu khán») | `vi/docs/` bản cũ | dịch lại toàn bộ 9 bài | chưa xong |
+| S-08 | TRUNG | 9 bài dài bị dịch máy nặng, nhiều câu tối nghĩa («tách một bút sổ rối», «bầy chiếu khán») | `vi/docs/` bản cũ | dịch lại toàn bộ 9 bài | đã xong — ĐÓNG 12/11/2026: 9 bài dài đã được dịch lại toàn bộ; đợt soát độc lập 12/11/2026 kiểm chứng lại đủ 9/9 bài trong EPUB, audit sạch |
 | S-09 | TRUNG | Đơn vị Trung Quốc («vạn», «亿») và dấu thập phân không thống nhất | quét toàn văn | `normalize-units.mjs`: «10 vạn» → «100.000», «0.65» → «0,65», giữ nhóm nghìn | đã chạy, sẽ chạy lại sau khi gộp |
 | S-10 | TRUNG | Phần mở đầu 34 chương còn là bản cũ, có chương nhắc số mục đã lệch | so sánh `vi/book` với `book` | dịch lại phần mở đầu, kiểm tra tập số mục | chưa xong |
-| S-11 | THẤP | Nhãn `Chỉ tham khảo TQ` rải rác, không thống nhất | quét `Ghi chú` | chuẩn hóa thành «Chỉ áp dụng ở Trung Quốc:» ở đầu ghi chú | đang làm |
+| S-11 | THẤP | Nhãn `Chỉ tham khảo TQ` rải rác, không thống nhất | quét `Ghi chú` | chuẩn hóa thành «Chỉ áp dụng ở Trung Quốc:» ở đầu ghi chú | đã xong — ĐÓNG 12/11/2026: nhãn đã chuẩn hoá theo quy ước STYLE.md §4, kiểm chứng qua audit và soát độc lập 12/11/2026 |
 | S-12 | CAO | Mục 1.34: `90895.5 亿元` dịch thành «90895,5 tỷ tệ», sai 10 lần (đúng là 9.089,55 tỷ) | đối chiếu số tự động sau khi bổ sung đơn vị `tỷ/triệu` | sửa cả hai con số; bổ sung kiểm tra đơn vị | đã sửa |
 | S-13 | CAO | Mục 22.3 vẫn còn «cải tạo không giam giữ» cho `拘役` và «giải thích của tòa» cho `司法解释` sau khi đã có quy ước | đọc lại chương 22 | sửa thành «tạm giữ hình sự» và «giải thích tư pháp» | đã sửa |
 | S-14 | CAO | Mục 22.5: phần «Nói dễ hiểu» vẫn viết «dưới tầng hầm một» dù phần «Lợi ích» đã đúng | đọc lại chương 22 | sửa thành «từ tầng hầm hai trở xuống, tức là tầng hầm một vẫn được phép» | đã sửa |
@@ -99,6 +99,8 @@ Soát đối kháng toàn bộ 28 chương còn lại (617 mục, từng mục �
 
 ## 5. Những gì chưa kiểm tra được
 
-- Chưa thử trên Apple Books, Kindle, Kobo hay Thorium; chỉ kiểm tra bằng EPUBCheck và engine Chromium. Báo cáo cuối sẽ ghi rõ.
-- Chưa có người bản ngữ đọc toàn bộ 767 mục; đây là giới hạn thật của ấn bản này.
-- Các liên kết ngoài không được kiểm tra trực tuyến trong lần dựng này (nhiều trang chính phủ Trung Quốc chặn truy cập từ nước ngoài).
+(Cập nhật 12/11/2026 sau các đợt S-24–S-26; hồ sơ kiểm chứng chính thức của đợt phát hành là `release-summary-2026-11-12.md`.)
+
+- Chưa thử trên thiết bị thật Boox/Kindle/Apple Books/Kobo; tới nay chỉ kiểm tra bằng EPUBCheck 5.4.0 (0 lỗi, 0 cảnh báo) và engine Chromium. Gói thử thiết bị và kết quả từng nền tảng ghi ở release-summary.
+- Chưa có người bản ngữ đọc toàn bộ 772 mục. Phương án thay thế đã duyệt: đọc mẫu phân tầng (toàn bộ 9 bài dài + 34 phần mở đầu + mẫu 150 mục, có ghi seed) — tỉ lệ lỗi văn phong mức MEDIUM trở lên trong mẫu là căn cứ quyết định có cần đọc toàn bộ trước phát hành hay không; đọc toàn bộ vẫn là giới hạn đã biết của ấn bản này và sẽ ghi trong ghi chú phát hành.
+- Các liên kết ngoài chưa kiểm tra trực tuyến toàn bộ: kế hoạch kiểm tra theo tầng (Crossref cho 801 DOI, HTTP cho khoảng 335 liên kết quốc tế/khác, lấy mẫu theo tên miền cho 1.468 liên kết Trung Quốc) và kết quả ghi ở release-summary; liên kết chết phía nguyên tác không tự sửa.

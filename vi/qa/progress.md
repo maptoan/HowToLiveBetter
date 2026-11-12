@@ -1,5 +1,7 @@
 # Tiến độ bản tiếng Việt
 
+> **Hồ sơ tại thời điểm 2026-11-04 / trước đợt soát S-24–S-25. Trạng thái cuối xem `release-summary-2026-11-12.md`. Không dùng số liệu trong tệp này cho bản phát hành hiện tại.**
+
 Cập nhật: 2026-11-04 (giờ Việt Nam). Mọi số lấy từ `vi/manifest.json` và `vi/qa/audit.json`.
 
 ## Đang ở đâu
@@ -40,3 +42,11 @@ Cập nhật: 2026-11-04 (giờ Việt Nam). Mọi số lấy từ `vi/manifest.
 - Chưa thử trên Apple Books / Kindle / Kobo / Thorium; chỉ có EPUBCheck và Chromium.
 - Chưa có người bản ngữ đọc toàn bộ; đây là ấn bản dịch có kiểm tra tự động, không phải bản đã qua biên tập viên người Việt.
 - Liên kết ngoài chưa kiểm tra trực tuyến.
+
+## Đóng sổ 12/11/2026
+
+Tệp này đóng lại tại đây; các mục dưới đây trong thân tệp là trạng thái tại thời điểm viết (04/11/2026), không còn hiệu lực:
+
+- Dòng «160 mục còn thiếu số» (mục Kiểm chứng) đã hết hiệu lực: bản hiện tại đủ 772/772 mục, audit 0 thiếu số (xem `release-summary-2026-11-12.md`).
+- Toàn bộ danh sách «Việc tiếp theo» gồm 7 việc đã hoàn thành trong các đợt làm việc trước và hai đợt soát độc lập S-24/S-25 cùng đợt chuẩn hoá S-26 (12/11/2026, nhánh `vi-audit-2026-11-12`).
+- Trạng thái phát hành hiện tại (số liệu kiểm chứng, giới hạn còn lại, kế hoạch PR/Release `vi-v1.1.1`) xem `release-summary-2026-11-12.md` — đó là hồ sơ chính thức duy nhất của đợt phát hành này.

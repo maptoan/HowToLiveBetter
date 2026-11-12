@@ -1,5 +1,7 @@
 # Báo cáo phát hành — Cẩm nang sống đáng giá (bản tiếng Việt)
 
+> **Hồ sơ tại thời điểm 2026-11-04 / trước đợt soát S-24–S-25. Trạng thái cuối xem `release-summary-2026-11-12.md`. Không dùng số liệu trong tệp này cho bản phát hành hiện tại.**
+
 ## 1. Phạm vi và nguồn
 
 - Nguyên tác: `HowToLiveBetter` của **eternity4719**, bản tiếng Trung tại commit `d2de3fc` (2026-11-04).

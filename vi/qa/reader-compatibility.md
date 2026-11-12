@@ -1,5 +1,7 @@
 # Tương thích trình đọc
 
+> **Hồ sơ tại thời điểm 2026-11-04 / trước đợt soát S-24–S-25. Trạng thái cuối xem `release-summary-2026-11-12.md`. Không dùng số liệu trong tệp này cho bản phát hành hiện tại.**
+
 ## Đã kiểm tra
 
 | Môi trường | Cách kiểm tra | Kết quả |
