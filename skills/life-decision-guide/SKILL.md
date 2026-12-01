@@ -87,7 +87,7 @@ Dòng chú thích HTML là nhãn chi phí để máy đọc:
 | `loi-ich` (mức lợi ích) | `lon` / `vua` / `nho` | lớn / vừa / nhỏ |
 | `quy-mo` (thứ đổi lại) | `tu-vong` / `tien` / `thoi-gian` / `tu-do` | tuổi thọ / tiền / thời gian và sức lực / tự do thân thể |
 
-Một số mục có thêm `nhom=` ở cuối, giá trị giữ nguyên tiếng Trung: 怀孕 (mang thai, chuẩn bị mang thai, sau sinh một năm, cho con bú), 婴幼儿 (nhà có con dưới 3 tuổi), 孩子 (nhà có con từ 3 đến 18 tuổi), 老人 (nhà có người già cần chăm), 35岁 (từ khoảng 35 tuổi trở lên), 60岁 (từ 60 tuổi trở lên), 女性 (phụ nữ). Dấu phẩy là «hoặc», dấu cộng là «và». Nhãn này nghĩa là mục chỉ có ích cho nhóm người đó; người hỏi rõ ràng không thuộc nhóm đó thì có thể không đề xuất mục này.
+Một số mục có thêm `nhom=` ở cuối, giá trị bằng tiếng Việt (97 chỗ trong `vi/book/`, đếm ngày 01/12/2026): `mang thai` (mang thai, chuẩn bị mang thai, sau sinh một năm, cho con bú), `trẻ nhỏ` (nhà có con dưới 3 tuổi), `trẻ em` (nhà có con từ 3 đến 18 tuổi), `người cao tuổi` (nhà có người già cần chăm), `trên 35 tuổi` (từ khoảng 35 tuổi trở lên), `trên 60 tuổi` (từ 60 tuổi trở lên), `phụ nữ` (phụ nữ), `phụ nữ trên 35 tuổi` (phụ nữ từ 35 tuổi trở lên; viết liền thành một giá trị, không có dấu phẩy). Dấu phẩy là «hoặc», dấu cộng là «và». Nhãn này nghĩa là mục chỉ có ích cho nhóm người đó; người hỏi rõ ràng không thuộc nhóm đó thì có thể không đề xuất mục này.
 
 ## Bước 4: xếp thứ tự
 

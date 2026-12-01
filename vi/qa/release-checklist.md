@@ -11,6 +11,8 @@ Bản dịch tiếng Việt của *Cẩm nang sống đáng giá*. Mọi mục d
 - [ ] 9 bài dài trong `vi/docs/` đều qua `check-doc`.
 - [ ] 34 phần mở đầu qua `check-intro`; mỗi chương nhắc đủ số mục, không lặp, không thiếu.
 - [ ] `audit.json`: `sourceMismatch = 0`, `cjkOutsideSource = 0`, `titleCjk = 0`, `missing = 0`, `numMissing = 0`.
+- [ ] Cổng `tools/vi/audit.mjs` đã thực thi yêu cầu `numMissing = 0` và `sourceMismatch = 0` (exit 1 khi vi phạm) từ 01/12/2026.
+- [ ] Miễn trừ có lý do trong `tools/vi/audit-exemptions.json` (ánh xạ đầu số khẩn cấp, bảng ánh xạ tên đã duyệt, miễn trừ từng ca kèm lý do + ngày duyệt; miễn trừ nguồn kèm hash SHA-256 — nguồn bị sửa thì audit báo lại). Miễn trừ mới phải ghi lý do vào file này và `corrections.md` §5c; không miễn trừ nào được che lỗi nội dung thật.
 
 ## 2. Nội dung
 

@@ -36,7 +36,8 @@ Bản tiếng Việt không thay quy định Trung Quốc bằng quy định Vi�
 ## Tải và đọc
 
 - **EPUB mới nhất**: [HowToLiveBetter-vi.epub](https://github.com/thuongtin/HowToLiveBetter/releases/latest/download/HowToLiveBetter-vi.epub) — EPUB 3, reflowable, ngôn ngữ `vi`.
-- **Bản phát hành hiện tại**: [v1.1.0 — đồng bộ 5 mục mới và 257 mục sửa từ upstream](https://github.com/thuongtin/HowToLiveBetter/releases/tag/vi-v1.1.0).
+- **Bản phát hành hiện tại**: [v1.1.1](https://github.com/thuongtin/HowToLiveBetter/releases/tag/vi-v1.1.1) — xem `vi/qa/release-summary-2026-11-12.md`.
+- **Trạng thái kho (01/12/2026)**: G0 tách file đơn thành cây `vi/` 47 file (commit `4541964`); repo đang ahead `origin/main` 15 commit, chưa push — push bị 403 (tài khoản `maptoan` chưa có quyền ghi).
 - **Bản tiếng Trung gốc**: [README.zh.md](README.zh.md) và [kho nguyên tác](https://github.com/eternity4719/HowToLiveBetter).
 
 Thiết kế dùng chữ đen trên nền trắng, callout viền đen, không dùng chữ xám nhạt — để đọc rõ trên Boox màu và màn hình e-ink.
@@ -95,10 +96,10 @@ Thiết kế dùng chữ đen trên nền trắng, callout viền đen, không d
 ## Chất lượng và giới hạn
 
 - **772/772 mục**, 34/34 chương, 9/9 bài dài; audit 0 thiếu số, 0 lệch nguồn.
-- **EPUBCheck 5.4.0: 0 lỗi, 0 cảnh báo**; 2.364 liên kết nội bộ, 0 hỏng.
+- **EPUBCheck 5.4.0: 0 lỗi, 0 cảnh báo**; 3.458 liên kết nội bộ, 0 hỏng (đo 30/11/2026, xem `vi/qa/report.md`).
 - Đã soát độc lập 34 chương và 9 bài dài; sửa các lỗi ngưỡng điều luật, sai chủ thể, thuật ngữ y khoa và DOI.
 - **Chưa có người bản ngữ đọc toàn bộ.** Mới kiểm tra bằng EPUBCheck và Chromium; chưa thử trực tiếp Apple Books, Kindle, Kobo, Thorium, Calibre.
-- 2.575 liên kết ngoài chưa kiểm tra trực tuyến.
+- 2.453 liên kết ngoài chưa kiểm tra trực tuyến (đo 30/11/2026, xem `vi/qa/report.md`).
 - Nội dung y khoa/pháp luật là bản dịch trung thành của nguyên tác Trung Quốc, không phải lời khuyên độc lập cho Việt Nam.
 
 Chi tiết: [báo cáo phát hành](vi/qa/final-report.md) · [sổ lỗi](vi/qa/corrections.md) · [kiểm tra thị giác](vi/qa/visual.md) · [manifest](vi/manifest.json).

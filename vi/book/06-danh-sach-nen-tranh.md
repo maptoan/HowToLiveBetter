@@ -65,7 +65,7 @@ Các mục trong phần này chia theo chủ đề thành mấy nhóm dưới đ
 
 ### 6. Đừng dựa vào vitamin C để phòng cảm
 <!-- nhan-chi-phi: tien=0 thoi-gian=it y-chi=khong loi-ich=nho quy-mo=tien -->
-- Chi phí: Rẻ, không phải là lý do để uống hay không uống — vấn đề là uống đều cũng gần như không giúp phòng cảm.
+- Chi phí: Mỗi viên sủi khoảng 1 đến 2 tệ, một năm 300 đến 700 tệ. Rẻ, không phải là lý do để uống hay không uống — vấn đề là uống đều cũng gần như không giúp phòng cảm.
 - Nói dễ hiểu: Uống vitamin C mỗi ngày hầu như không làm bạn bớt bị cảm. Đã cảm rồi mới uống thì lúc có tác dụng, lúc không. Uống đều đặn rút ngắn một lần cảm khoảng 8%, còn đáng hay không thì tự tính với khoản ba trăm đến năm trăm tệ một năm. Vận động viên marathon và lính hành quân ở vùng lạnh là ngoại lệ: nhóm này uống vào thì số người bị cảm giảm khoảng một nửa.
 - Lợi ích: Cochrane gộp 29 thử nghiệm đối chứng với 11.306 người để tính chung. Người bình thường uống vitamin C mỗi ngày thì hầu như không giảm số lần bị cảm. Tỷ lệ bị cảm là RR 0,97; RR là nguy cơ tương đối, bằng 1 nghĩa là hai bên như nhau. Khoảng tin cậy 95% là 0,94–1,00. Với những thử nghiệm cho uống sau khi đã bị cảm, nguyên văn nói «không thấy hiệu ứng nhất quán»: có thử nghiệm có tác dụng, có thử nghiệm không. Cũng trong tổng quan đó, uống đều lâu dài rút ngắn thời gian khó chịu vì cảm khoảng 8% ở người lớn (khoảng tin cậy 95% 3%–12%) và 14% ở trẻ em (7%–21%). Vận động viên marathon, người trượt tuyết và lính hành quân ở vùng lạnh là ngoại lệ. Trong 5 thử nghiệm với 598 người, số người bị cảm giảm khoảng một nửa. Tỷ lệ mắc là RR 0,48 (khoảng tin cậy 95% 0,35–0,64). Cách này trông đáng tiền vì rẻ, chua ngọt dễ uống, và câu «vitamin C phòng cảm» đã được truyền nửa thế kỷ.
 - Mức chứng cứ: A

@@ -1,0 +1,418 @@
+{
+ "_comment": "Miễn trừ có lý do cho tools/vi/audit.mjs — 133 ca dương tính giả theo triage 01/12/2026 (báo cáo bao-cao-ra-soat-audit-23-113-2026-12-01.md §2–§3), Saint duyệt hướng (a): chuẩn hoá cổng audit thay vì sửa sách. Bốn cơ chế: (1) emergencyNumberMap — đầu số khẩn cấp TQ đã bản địa hoá sang VN, số ZH coi là có mặt nếu số VN tương ứng xuất hiện trong cùng mục VI; (2) sourceNameMap — cặp [chuỗi ZH, chuỗi VI] dịch tên cơ quan/tạp chí/văn bản/số hiệu đã duyệt, audit áp lên chuỗi nguồn ZH theo thứ tự dài-trước-ngắn rồi mới chuẩn hoá dấu câu kiểu chữ; (3) numMissingExemptions — chỉ bỏ qua đúng số liệt kê của đúng mục; (4) sourceExemptions — chỉ có hiệu lực khi zhHash/viHash (SHA-256 của chuỗi nguồn đã trim) khớp nội dung hiện tại, nguồn bị sửa thì audit báo lại để rà soát. Thêm mục mới phải kèm lý do + ngày; không miễn trừ lỗi thật.",
+ "generated": "2026-12-01",
+ "emergencyNumberMap": {
+  "110": [
+   "113",
+   "114"
+  ],
+  "119": [
+   "114"
+  ],
+  "120": [
+   "115"
+  ]
+ },
+ "emergencyNumberMapNote": "Bản địa hoá đầu số khẩn cấp Trung Quốc → Việt Nam theo corrections.md §5b: 120 (cấp cứu TQ) → 115, 119 (cứu hoả TQ) → 114, 110 (cảnh sát TQ) → 113; riêng tình huống cứu nạn (đuối nước, ngã xuống băng ở mục 41 phần 1 và mục 25 phần 13) bản dịch dùng 114 (cứu nạn, cứu hộ) nên 110 còn ánh xạ sang 114 theo chức năng.",
+ "sourceNameMap": [
+  [
+   "关于应用\"12356\"全国统一心理援助热线电话号码的通知（国卫医政函〔2024〕259 号）",
+   "Thông báo về việc áp dụng số điện thoại đường dây hỗ trợ tâm lý thống nhất toàn quốc “12356” (Công văn số 259/2024 của Ủy ban Y tế Quốc gia)"
+  ],
+  [
+   "关于印发精神障碍诊疗规范（2020 年版）的通知（国卫办医函〔2020〕945 号）",
+   "Thông báo về việc ban hành Quy phạm chẩn đoán và điều trị rối loạn tâm thần (bản 2020) (Công văn số 945/2020 của Ủy ban Y tế Quốc gia)"
+  ],
+  [
+   "，附件第十二章第二节「失眠障碍」",
+   ", phụ lục chương 12 mục 2 “Rối loạn mất ngủ”"
+  ],
+  [
+   "防控儿童青少年近视核心知识十条（国卫办妇幼函〔2023〕278 号）",
+   "Mười điều kiến thức cốt lõi về phòng, chống cận thị ở trẻ em và thanh thiếu niên (Công văn số 278/2023 của Văn phòng Vụ Bà mẹ và Trẻ em, Ủy ban Y tế Quốc gia)"
+  ],
+  [
+   "综合防控儿童青少年近视实施方案（教体艺〔2018〕3 号）",
+   "Phương án triển khai tổng hợp phòng, chống cận thị ở trẻ em và thanh thiếu niên (教体艺〔2018〕3 号)"
+  ],
+  [
+   "第三次全国时间利用调查公报（第二号、第三号）",
+   "Công báo điều tra sử dụng thời gian toàn quốc lần thứ ba (số 2, số 3)"
+  ],
+  [
+   "第三次全国时间利用调查公报（第二号）",
+   "Công báo điều tra sử dụng thời gian toàn quốc lần thứ ba (số 2)"
+  ],
+  [
+   "2018 年全国时间利用调查公报",
+   "Công báo điều tra sử dụng thời gian toàn quốc năm 2018"
+  ],
+  [
+   "2018年全国时间利用调查公报",
+   "Công báo điều tra sử dụng thời gian toàn quốc năm 2018"
+  ],
+  [
+   "第 56 次《中国互联网络发展状况统计报告》",
+   "Báo cáo thống kê lần thứ 56 về tình hình phát triển Internet tại Trung Quốc"
+  ],
+  [
+   "预防艾滋病、梅毒和乙肝母婴传播工作规范（2020 年版）",
+   "Quy phạm công tác phòng lây truyền HIV, giang mai và viêm gan B từ mẹ sang con (bản 2020)"
+  ],
+  [
+   "新疆维吾尔自治区卫生健康委员会转载",
+   "Ủy ban Y tế Khu tự trị Tân Cương đăng lại"
+  ],
+  [
+   "婴幼儿喂养健康教育核心信息",
+   "Thông tin cốt lõi về giáo dục sức khỏe nuôi dưỡng trẻ sơ sinh và trẻ nhỏ"
+  ],
+  [
+   "原发性骨质疏松症诊疗指南(2017)",
+   "Hướng dẫn chẩn đoán và điều trị loãng xương nguyên phát (2017)"
+  ],
+  [
+   "表 10 抗骨质疏松症药物治疗适应证",
+   "bảng 10 chỉ định điều trị loãng xương bằng thuốc"
+  ],
+  [
+   "钙剂一节",
+   "mục thuốc bổ sung canxi"
+  ],
+  [
+   "疗效监测一节",
+   "mục theo dõi hiệu quả điều trị"
+  ],
+  [
+   "全国基础版家庭应急物资储备建议清单",
+   "Danh sách gợi ý dự trữ vật tư ứng phó khẩn cấp cho gia đình (bản cơ bản toàn quốc)"
+  ],
+  [
+   "手提式灭火器、防火门（窗）、点型感温（烟）火灾探测器消费提示",
+   "Nhắc nhở người tiêu dùng về bình chữa cháy xách tay, cửa chống cháy (cửa sổ) và đầu báo cháy cảm biến nhiệt (khói) dạng điểm"
+  ],
+  [
+   "居家必备灭火毯 功能用法全攻略（转载北京消防）",
+   "Chăn chữa cháy cần có trong nhà: hướng dẫn đầy đủ về chức năng và cách dùng (đăng lại từ Cơ quan Phòng cháy chữa cháy Bắc Kinh)"
+  ],
+  [
+   "暑假安全提示：警惕强酸强碱清洁剂",
+   "Nhắc nhở an toàn kỳ nghỉ hè: cảnh giác với chất tẩy rửa axit/kiềm mạnh"
+  ],
+  [
+   "出现这些症状，你可能是中暑了",
+   "Xuất hiện các triệu chứng này, có thể bạn đã bị say nắng"
+  ],
+  [
+   "高温天气，中国疾控中心提醒您谨防中暑",
+   "Trời nắng nóng, Trung tâm Kiểm soát và Phòng ngừa bệnh tật Trung Quốc nhắc bạn đề phòng say nắng"
+  ],
+  [
+   "高温中暑预防知识要点",
+   "Những điểm kiến thức phòng ngừa say nắng do nhiệt độ cao"
+  ],
+  [
+   "公众高温中暑预防与紧急处理指南（2014 版）",
+   "Hướng dẫn phòng ngừa và xử trí khẩn cấp say nắng do nhiệt độ cao cho cộng đồng (bản 2014)"
+  ],
+  [
+   "公共场所火灾自救方法",
+   "Cách tự cứu khi cháy ở nơi công cộng"
+  ],
+  [
+   "消防常识丨逃生三要点",
+   "Kiến thức thường thức về phòng cháy chữa cháy: ba điểm then chốt khi thoát hiểm"
+  ],
+  [
+   "中国疾病预防控制中心职业卫生与中毒控制所",
+   "Viện Vệ sinh nghề nghiệp và Kiểm soát ngộ độc (Trung tâm Kiểm soát và Phòng ngừa bệnh tật Trung Quốc)"
+  ],
+  [
+   "中华医学会骨质疏松和骨矿盐疾病分会",
+   "Phân hội Loãng xương và Bệnh xương khoáng, Hội Y học Trung Hoa"
+  ],
+  [
+   "中华骨质疏松和骨矿盐疾病杂志",
+   "Tạp chí Loãng xương và Bệnh xương khoáng Trung Hoa"
+  ],
+  [
+   "中华医学会肝病学分会",
+   "Phân hội Bệnh gan, Hội Y học Trung Hoa"
+  ],
+  [
+   "中华医学会感染病学分会",
+   "Phân hội Bệnh truyền nhiễm, Hội Y học Trung Hoa"
+  ],
+  [
+   "中华肝脏病杂志",
+   "Tạp chí Bệnh gan Trung Hoa"
+  ],
+  [
+   "国家卫生健康委办公厅",
+   "Văn phòng Ủy ban Y tế Quốc gia Trung Quốc"
+  ],
+  [
+   "国家卫生健康委员会",
+   "Ủy ban Y tế Quốc gia Trung Quốc"
+  ],
+  [
+   "国家卫生健康委",
+   "Ủy ban Y tế Quốc gia Trung Quốc"
+  ],
+  [
+   "国家卫生计生委",
+   "Ủy ban Y tế và Kế hoạch hóa gia đình Quốc gia Trung Quốc"
+  ],
+  [
+   "国家疾控局综合司",
+   "Vụ Tổng hợp, Cục Kiểm soát bệnh tật Quốc gia Trung Quốc"
+  ],
+  [
+   "中国疾病预防控制中心",
+   "Trung tâm Kiểm soát và Phòng ngừa bệnh tật Trung Quốc"
+  ],
+  [
+   "中国疾控中心",
+   "Trung tâm Kiểm soát và Phòng ngừa bệnh tật Trung Quốc"
+  ],
+  [
+   "北京市疾病预防控制中心",
+   "Trung tâm Kiểm soát và Phòng ngừa bệnh tật thành phố Bắc Kinh"
+  ],
+  [
+   "广东省疾病预防控制中心",
+   "Trung tâm Kiểm soát và Phòng ngừa bệnh tật tỉnh Quảng Đông"
+  ],
+  [
+   "美国疾病控制与预防中心",
+   "Trung tâm Kiểm soát và Phòng ngừa bệnh tật Hoa Kỳ"
+  ],
+  [
+   "美国糖尿病学会",
+   "Hiệp hội Đái tháo đường Hoa Kỳ"
+  ],
+  [
+   "美国国家气象局",
+   "Cục Khí tượng Quốc gia Hoa Kỳ"
+  ],
+  [
+   "国家市场监督管理总局",
+   "Tổng cục Quản lý và Giám sát thị trường Trung Quốc"
+  ],
+  [
+   "北京市市场监督管理局",
+   "Cục Quản lý và Giám sát thị trường thành phố Bắc Kinh"
+  ],
+  [
+   "重庆市市场监督管理局",
+   "Cục Quản lý và Giám sát thị trường thành phố Trùng Khánh"
+  ],
+  [
+   "武胜县市场监督管理局",
+   "Cục Quản lý thị trường huyện Vũ Thắng"
+  ],
+  [
+   "银川市市场监督管理局",
+   "Cục Quản lý thị trường thành phố Ngân Xuyên"
+  ],
+  [
+   "国家统计局",
+   "Cục Thống kê Quốc gia Trung Quốc"
+  ],
+  [
+   "国家医疗保障局",
+   "Cục Bảo hiểm y tế Quốc gia Trung Quốc"
+  ],
+  [
+   "国家药品监督管理局",
+   "Cục Quản lý Dược phẩm Nhà nước Trung Quốc"
+  ],
+  [
+   "国家药监局",
+   "Cục Quản lý Dược phẩm Nhà nước Trung Quốc"
+  ],
+  [
+   "福建省药品监督管理局",
+   "Cục Quản lý dược phẩm tỉnh Phúc Kiến"
+  ],
+  [
+   "国务院办公厅",
+   "Văn phòng Quốc vụ viện Trung Quốc"
+  ],
+  [
+   "国务院",
+   "Quốc vụ viện Trung Quốc"
+  ],
+  [
+   "应急管理部",
+   "Bộ Quản lý khẩn cấp Trung Quốc"
+  ],
+  [
+   "重庆市应急管理局",
+   "Sở Quản lý khẩn cấp thành phố Trùng Khánh"
+  ],
+  [
+   "贵州省消防救援总队",
+   "Tổng đội Cứu hộ phòng cháy chữa cháy tỉnh Quý Châu"
+  ],
+  [
+   "云南省疾控局",
+   "Cục Kiểm soát bệnh tật tỉnh Vân Nam"
+  ],
+  [
+   "福州市卫生健康委员会",
+   "Ủy ban Y tế thành phố Phúc Châu"
+  ],
+  [
+   "北京市卫生健康委员会",
+   "Ủy ban Y tế thành phố Bắc Kinh"
+  ],
+  [
+   "陕西省卫生健康委员会",
+   "Ủy ban Y tế tỉnh Thiểm Tây"
+  ],
+  [
+   "文化和旅游部",
+   "Bộ Văn hóa và Du lịch Trung Quốc"
+  ],
+  [
+   "公安部网络安全保卫局",
+   "Cục Bảo vệ an ninh mạng, Bộ Công an Trung Quốc"
+  ],
+  [
+   "公安部",
+   "Bộ Công an Trung Quốc"
+  ],
+  [
+   "财政部",
+   "Bộ Tài chính Trung Quốc"
+  ],
+  [
+   "中国证监会",
+   "Ủy ban Chứng khoán Trung Quốc"
+  ],
+  [
+   "全国人大常委会",
+   "Ủy ban Thường vụ Đại hội đại biểu nhân dân toàn quốc Trung Quốc"
+  ],
+  [
+   "最高人民检察院",
+   "Viện Kiểm sát nhân dân tối cao Trung Quốc"
+  ],
+  [
+   "杭州市联合调查组",
+   "Tổ điều tra liên hợp thành phố Hàng Châu"
+  ],
+  [
+   "杭州市余杭区人民政府",
+   "Chính quyền nhân dân quận Dư Hàng, thành phố Hàng Châu"
+  ],
+  [
+   "中国互联网络信息中心",
+   "Trung tâm Thông tin mạng Internet Trung Quốc"
+  ],
+  [
+   "中华医学会",
+   "Hội Y học Trung Hoa"
+  ],
+  [
+   "中华肿瘤杂志",
+   "Tạp chí Ung thư Trung Hoa"
+  ],
+  [
+   "中华外科杂志",
+   "Tạp chí Ngoại khoa Trung Hoa"
+  ],
+  [
+   "消費者庁",
+   "Cục Người tiêu dùng Nhật Bản"
+  ],
+  [
+   "日本厚生劳动省",
+   "Bộ Y tế, Lao động và Phúc lợi Nhật Bản"
+  ],
+  [
+   "教育部等八部门",
+   "Bộ Giáo dục và 7 bộ, ngành khác"
+  ]
+ ],
+ "sourceNameMapNote": "Mỗi cặp lấy nguyên văn từ trường Nguồn của sách (bản dịch đã biên tập, triage §3 kiểm chứng dịch đúng nghĩa, URL/DOI/số hiệu/năm giữ nguyên). Cụm số hiệu B4 dùng ngữ cảnh dài gồm cả tiêu đề văn bản: cụm «12356» với ngoặc kép thẳng chỉ khớp mục 25 phần 1 và mục 18 phần 3 (nơi số hiệu đã dịch thành «Công văn số 259/2024»), không khớp mục 14 phần 8 (tiêu đề dùng 「12356」 và số hiệu giữ nguyên văn). Cụm «教体艺〔2018〕3 号» ở mục 5 phần 30 đã được làn nội dung khôi phục nguyên văn 01/12/2026; cặp tương ứng giữ số hiệu nguyên văn hai phía, chỉ dịch tiêu đề (bản dịch có khoảng trắng trước ngoặc số hiệu).",
+ "numMissingExemptions": [
+  {
+   "chapter": 1,
+   "entry": 32,
+   "numbers": [
+    "12356"
+   ],
+   "reason": "12356 là tổng đài TQ, VN không có tương đương; dữ kiện tập trung tại mục 25 ch.1, mục này trỏ sang mục 25",
+   "date": "2026-12-01"
+  },
+  {
+   "chapter": 30,
+   "entry": 8,
+   "numbers": [
+    "0"
+   ],
+   "reason": "số 0 diễn đạt bằng lời «Gần như không tốn thêm tiền», hàm numbers không đọc số viết bằng chữ",
+   "date": "2026-12-01"
+  }
+ ],
+ "sourceExemptions": [
+  {
+   "chapter": 10,
+   "entry": 16,
+   "reason": "ghi chú biên tập «kinh nghiệm tác giả» dịch sang tiếng Việt — panel 01/12 cho phép dịch ghi chú biên tập",
+   "date": "2026-12-01",
+   "zhHash": "c5cec96b1481bca74e67b77e9b44b185c3c4cae80999ba1c3d478e59e4e19319",
+   "viHash": "ae3d5a46d50d040054aae531ae92118f3c01b94fca23db9b4928ebdb277d22d2"
+  },
+  {
+   "chapter": 14,
+   "entry": 6,
+   "reason": "ghi chú biên tập «kinh nghiệm tác giả» dịch sang tiếng Việt — panel 01/12 cho phép dịch ghi chú biên tập",
+   "date": "2026-12-01",
+   "zhHash": "507a36a4a481272d61151e82e10da7c50d64f4ebd39d3a0f76d3c3cf9ffc5f94",
+   "viHash": "6f9f6d1ae87677f51881ae12a2c3d9e40cb86c534f9d38acf4b524dc1411cba7"
+  },
+  {
+   "chapter": 18,
+   "entry": 4,
+   "reason": "ghi chú biên tập «kinh nghiệm tác giả» dịch sang tiếng Việt — panel 01/12 cho phép dịch ghi chú biên tập",
+   "date": "2026-12-01",
+   "zhHash": "1a4365428768c9157e138d805218b1ddde778b3a6c4754fc5756ab5fac47e533",
+   "viHash": "681df5fe173c235f87831c125fb2d324e102f0f57a817b3482326475387233de"
+  },
+  {
+   "chapter": 18,
+   "entry": 6,
+   "reason": "ghi chú biên tập «kinh nghiệm tác giả» dịch sang tiếng Việt — panel 01/12 cho phép dịch ghi chú biên tập",
+   "date": "2026-12-01",
+   "zhHash": "a616d24dcb9090de274d5afb14641d1412ace066e473d65803691674f760f801",
+   "viHash": "a84dc415002c8054dc36f2f91dc52dc3e9a2575d3f006d7be7810fac5399d03c"
+  },
+  {
+   "chapter": 20,
+   "entry": 11,
+   "reason": "ghi chú biên tập «kinh nghiệm tác giả» dịch sang tiếng Việt — panel 01/12 cho phép dịch ghi chú biên tập",
+   "date": "2026-12-01",
+   "zhHash": "5d234aa2ec5512401dcc0318dc72692872e33b9306dd501f4e096c9d37f570b6",
+   "viHash": "485a76bb1e6a9d83f9d3754507ba8ccc0bb652b76543a2089b9eaeaefd24e3b6"
+  },
+  {
+   "chapter": 20,
+   "entry": 13,
+   "reason": "ngày tháng viết lại theo kiểu Việt 2026-03-24 → 24/03/2026, cùng một ngày",
+   "date": "2026-12-01",
+   "zhHash": "e82a873f543c332d8654b52613ceda3b86cf08b84a13183659c76d565ed07e05",
+   "viHash": "433104a3463345fb17045f1eac4b82a4358913bb361635dbb1e05d6fa0a0c7aa"
+  },
+  {
+   "chapter": 6,
+   "entry": 28,
+   "reason": "澎湃新闻 dùng tên tiếng Anh chính thức The Paper",
+   "date": "2026-12-01",
+   "zhHash": "b59d2947203c4f2f9dbcb57931c678198b5652143c72ed94ab2647b72dd1484e",
+   "viHash": "ad1be9be764fd0bf5431210f0742f39f0d6209577b033ceff39f263476ba2d22"
+  }
+ ]
+}

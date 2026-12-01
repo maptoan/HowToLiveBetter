@@ -1,13 +1,39 @@
 // 越南语版结构审计：把中文原文和越南语译文按「节 + 条号」对齐，检查
 // 条目数、字段齐全、数字是否漏、链接是否原样、中文残留、译文长度比例。
 // 只读，输出 vi/qa/audit.json 和一份摘要。用法：node tools/vi/audit.mjs [--json]
+// Miễn trừ có lý do (133 ca dương tính giả, Saint duyệt 01/12/2026) đọc từ
+// tools/vi/audit-exemptions.json — xem _comment trong file đó; audit.json ghi số ca qua từng cơ chế.
 import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { resolve, basename } from 'node:path';
 import { ROOT } from '../lib/book.mjs';
 
 const BOOK_ZH = resolve(ROOT, 'book');
 const BOOK_VI = resolve(ROOT, 'vi/book');
 const OUT = resolve(ROOT, 'vi/qa');
+
+// Miễn trừ có lý do (Saint duyệt 01/12/2026, hướng (a) của triage 23/113):
+// file thiếu/hỏng thì audit dừng ngay (fail-closed), không tự bỏ qua kiểm tra.
+// Bốn cơ chế: ánh xạ đầu số khẩn cấp, mapping tên đã duyệt, miễn trừ số theo mục,
+// miễn trừ nguồn kèm hash SHA-256 (nguồn bị sửa sau này thì audit báo lại để rà soát).
+const EXEMPTIONS = JSON.parse(readFileSync(resolve(ROOT, 'tools/vi/audit-exemptions.json'), 'utf8'));
+const EMERGENCY_NUMBER_MAP = EXEMPTIONS.emergencyNumberMap ?? {};
+const SOURCE_NAME_MAP = [...(EXEMPTIONS.sourceNameMap ?? [])].sort((a, b) => b[0].length - a[0].length);
+const NUM_EXEMPTIONS = new Map((EXEMPTIONS.numMissingExemptions ?? []).map(e => [`${e.chapter}-${e.entry}`, e.numbers ?? []]));
+const SRC_EXEMPTIONS = new Map((EXEMPTIONS.sourceExemptions ?? []).map(e => [`${e.chapter}-${e.entry}`, e]));
+const sha256 = s => createHash('sha256').update(s, 'utf8').digest('hex');
+// Áp mapping tên lên chuỗi nguồn ZH theo thứ tự dài-trước-ngắn để tránh chồng lấp
+// (vd 国家卫生健康委办公厅 trước 国家卫生健康委), TRƯỚC khi chuẩn hoá dấu câu.
+const applySourceNameMap = s => { let out = s; for (const [zh, vi] of SOURCE_NAME_MAP) out = out.split(zh).join(vi); return out; };
+// Chuẩn hoá thuần kiểu chữ: khoảng trắng quanh ;/； và các cặp dấu câu tương đương
+// （）→(), 。→., ，→,, ：→:, 、→,, 「」/《》→«», “”→", ‘’→'; 〔〕 giữ nguyên (một phần số hiệu).
+// Chỉ đổi dạng chữ, không đổi số/URL/tên nên khác biệt nội dung vẫn bị bắt.
+const normalizeSource = s => s
+  .replace(/\s*[;；]\s*/g, ';')
+  .replace(/（/g, '(').replace(/）/g, ')')
+  .replace(/。/g, '.').replace(/，/g, ',').replace(/：/g, ':').replace(/、/g, ',')
+  .replace(/「/g, '«').replace(/」/g, '»').replace(/《/g, '«').replace(/》/g, '»')
+  .replace(/[“”]/g, '"').replace(/[‘’]/g, "'");
 
 const ZH_TITLE = /^# (\d+)\.\s*(.+)$/m;
 const num = s => s.replace(/[０-９]/g, c => String.fromCharCode(c.charCodeAt(0) - 0xfee0));
@@ -86,6 +112,9 @@ const cjk = s => (s.match(/[\u3400-\u9fff]/g) ?? []);
 const files = readdirSync(BOOK_ZH).filter(f => f.endsWith('.md')).sort();
 const report = { generatedAt: new Date().toISOString(), chapters: [], totals: {} };
 let tot = { zhEntries: 0, viEntries: 0, missing: 0, extra: 0, fieldMissing: 0, numMissing: 0, urlMissing: 0, cjkOutsideSource: 0, lowRatio: 0, highRatio: 0, sourceMismatch: 0, jargon: 0, introCjk: 0, titleCjk: 0, phapLyExempt: 0 };
+// Số ca qua từng cơ chế miễn trừ (đếm theo mục; riêng số còn đếm theo lượt số).
+// srcByMap gồm cả mục cần thêm chuẩn hoá — phần đó tách ở srcMapWithNormalization.
+const totEx = { numByMap: 0, numByMapNumbers: 0, numByExemption: 0, numByExemptionNumbers: 0, srcByNormalization: 0, srcByMap: 0, srcMapWithNormalization: 0, srcByExemption: 0 };
 
 for (const [i, zf] of files.entries()) {
   const vf = readdirSync(BOOK_VI).filter(f => f.endsWith('.md')).sort()[i];
@@ -94,7 +123,7 @@ for (const [i, zf] of files.entries()) {
   const viText = readFileSync(resolve(BOOK_VI, vf), 'utf8');
   const zh = parseEntries(zhText), vi = parseEntries(viText);
   const viByNo = new Map(vi.entries.map(e => [e.no, e]));
-  const ch = { zh: zf, vi: vf, zhEntries: zh.entries.length, viEntries: vi.entries.length, missing: [], fieldMissing: [], numMissing: [], urlMissing: [], cjkOutsideSource: [], lowRatio: [], highRatio: [], sourceMismatch: [], jargon: [], introCjk: 0, titleCjk: 0, phapLyExempt: [] };
+  const ch = { zh: zf, vi: vf, zhEntries: zh.entries.length, viEntries: vi.entries.length, missing: [], fieldMissing: [], numMissing: [], urlMissing: [], cjkOutsideSource: [], lowRatio: [], highRatio: [], sourceMismatch: [], jargon: [], introCjk: 0, titleCjk: 0, phapLyExempt: [], exempted: { numByMap: [], numByExemption: [], srcByNormalization: [], srcByMap: [], srcMapWithNormalization: [], srcByExemption: [] } };
   ch.introCjk = cjk(vi.intro).length; tot.introCjk += ch.introCjk;
   tot.zhEntries += zh.entries.length; tot.viEntries += vi.entries.length;
 
@@ -108,7 +137,22 @@ for (const [i, zf] of files.entries()) {
     const zf2 = fieldMap(ze.body, FIELDS.map(f => f[0]));
     const vf2 = fieldMap(ve.body, FIELDS.map(f => f[1]));
     const zSrc = (zf2['来源'] ?? '').trim(), vSrc = (vf2['Nguồn'] ?? '').replace(/^Nguồn:\s*/, '').trim();
-    if (!isPhapLyExempt && zSrc !== vSrc) { ch.sourceMismatch.push(ze.no); tot.sourceMismatch++; }
+    if (!isPhapLyExempt && zSrc !== vSrc) {
+      // Thứ tự xét: miễn trừ có hash (chỉ khi hash khớp nội dung hiện tại) →
+      // chuẩn hoá kiểu chữ → mapping tên + chuẩn hoá. Không qua được thì báo lệch như cũ.
+      const srcEx = SRC_EXEMPTIONS.get(`${i + 1}-${ze.no}`);
+      if (srcEx && srcEx.zhHash === sha256(zSrc) && srcEx.viHash === sha256(vSrc)) {
+        ch.exempted.srcByExemption.push(ze.no); totEx.srcByExemption++;
+      } else if (normalizeSource(zSrc) === normalizeSource(vSrc)) {
+        ch.exempted.srcByNormalization.push(ze.no); totEx.srcByNormalization++;
+      } else {
+        const mappedSrc = applySourceNameMap(zSrc);
+        if (normalizeSource(mappedSrc) === normalizeSource(vSrc)) {
+          ch.exempted.srcByMap.push(ze.no); totEx.srcByMap++;
+          if (mappedSrc !== vSrc) { ch.exempted.srcMapWithNormalization.push(ze.no); totEx.srcMapWithNormalization++; }
+        } else { ch.sourceMismatch.push(ze.no); tot.sourceMismatch++; }
+      }
+    }
     const plain = (vf2['Nói dễ hiểu'] ?? '');
     if (/\b(HR|RR|OR|IRR|SMR|CI|RCT)\b|hazard|meta-analysis|đoàn hệ|phân tích gộp|ý nghĩa thống kê/i.test(plain)) { ch.jargon.push(ze.no); tot.jargon++; }
     if (cjk(ve.title).length) { ch.titleCjk++; tot.titleCjk++; }
@@ -120,7 +164,18 @@ for (const [i, zf] of files.entries()) {
     const vAll = Object.values(vf2).join('\n');
     const vNums = new Set(numbers(vAll));
     if (!isPhapLyExempt) {
-      const miss = [...new Set(numbers(zAll))].filter(n => !vNums.has(n));
+      const rawMiss = [...new Set(numbers(zAll))].filter(n => !vNums.has(n));
+      // Ánh xạ đầu số khẩn cấp: số ZH coi là có mặt nếu số VN tương ứng có trong mục VI.
+      const afterMap = rawMiss.filter(n => !(EMERGENCY_NUMBER_MAP[n] ?? []).some(m => vNums.has(m)));
+      // Miễn trừ số theo mục: chỉ bỏ qua đúng các số đã liệt kê, số thiếu khác vẫn bị báo.
+      const exNums = NUM_EXEMPTIONS.get(`${i + 1}-${ze.no}`) ?? [];
+      const miss = afterMap.filter(n => !exNums.includes(n));
+      if (rawMiss.length && !miss.length) {
+        const byMapNums = rawMiss.filter(n => !afterMap.includes(n));
+        const byExNums = afterMap.filter(n => exNums.includes(n));
+        if (byMapNums.length) { ch.exempted.numByMap.push([ze.no, byMapNums]); totEx.numByMap++; totEx.numByMapNumbers += byMapNums.length; }
+        if (byExNums.length) { ch.exempted.numByExemption.push([ze.no, byExNums]); totEx.numByExemption++; totEx.numByExemptionNumbers += byExNums.length; }
+      }
       if (miss.length) { ch.numMissing.push([ze.no, miss]); tot.numMissing++; }
       // 链接：中文字段里的每个 URL 都要原样出现
       const vUrl = new Set(urls(vAll));
@@ -144,6 +199,7 @@ for (const [i, zf] of files.entries()) {
   report.chapters.push(ch);
 }
 
+tot.exempted = { ...totEx, srcNormalizationContributed: totEx.srcByNormalization + totEx.srcMapWithNormalization };
 report.totals = tot;
 mkdirSync(OUT, { recursive: true });
 writeFileSync(resolve(OUT, 'audit.json'), JSON.stringify(report, null, 1));
@@ -158,6 +214,9 @@ if (!process.argv.includes('--json')) {
     if (flags) console.log(`${c.zh} → ${c.vi}: 缺 ${c.missing.length}，数字 ${c.numMissing.length}，链接 ${c.urlMissing.length}，中文 ${c.cjkOutsideSource.length}，短 ${c.lowRatio.length}`);
   }
   console.log(`Miễn trừ phap-ly (vn/vn-canh-bao/hon-hop-vn): ${tot.phapLyExempt} mục`);
+  console.log(`Miễn trừ audit-exemptions.json: số qua ánh xạ đầu số ${totEx.numByMap} mục (${totEx.numByMapNumbers} số), qua miễn trừ số ${totEx.numByExemption} mục (${totEx.numByExemptionNumbers} số); nguồn qua chuẩn hoá ${totEx.srcByNormalization} mục, qua mapping tên ${totEx.srcByMap} mục (trong đó ${totEx.srcMapWithNormalization} mục cần cả chuẩn hoá), qua miễn trừ có hash ${totEx.srcByExemption} mục`);
 }
-const realErrors = tot.missing + tot.fieldMissing + tot.urlMissing + tot.cjkOutsideSource + tot.titleCjk + tot.jargon;
+// Cổng nay tính cả numMissing và sourceMismatch theo release-checklist.md §1 (sửa 01/12/2026):
+// trước đây hai chỉ số này không có trong realErrors nên cổng vẫn exit 0 dù vi phạm chữ của checklist.
+const realErrors = tot.missing + tot.fieldMissing + tot.urlMissing + tot.cjkOutsideSource + tot.titleCjk + tot.jargon + tot.numMissing + tot.sourceMismatch;
 if (realErrors > 0) process.exit(1);

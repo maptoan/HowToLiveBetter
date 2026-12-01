@@ -104,3 +104,82 @@ Soát đối kháng toàn bộ 28 chương còn lại (617 mục, từng mục �
 - Chưa thử trên thiết bị thật Boox/Kindle/Apple Books/Kobo; tới nay chỉ kiểm tra bằng EPUBCheck 5.4.0 (0 lỗi, 0 cảnh báo) và engine Chromium. Gói thử thiết bị và kết quả từng nền tảng ghi ở release-summary.
 - Chưa có người bản ngữ đọc toàn bộ 772 mục. Phương án thay thế đã duyệt: đọc mẫu phân tầng (toàn bộ 9 bài dài + 34 phần mở đầu + mẫu 150 mục, có ghi seed) — tỉ lệ lỗi văn phong mức MEDIUM trở lên trong mẫu là căn cứ quyết định có cần đọc toàn bộ trước phát hành hay không; đọc toàn bộ vẫn là giới hạn đã biết của ấn bản này và sẽ ghi trong ghi chú phát hành.
 - Các liên kết ngoài chưa kiểm tra trực tuyến toàn bộ: kế hoạch kiểm tra theo tầng (Crossref cho 801 DOI, HTTP cho khoảng 335 liên kết quốc tế/khác, lấy mẫu theo tên miền cho 1.468 liên kết Trung Quốc) và kết quả ghi ở release-summary; liên kết chết phía nguyên tác không tự sửa.
+
+## 5b. Cập nhật 30/11/2026 — chênh lệch audit 23 thiếu số / 113 lệch nguồn (đã xác minh nguyên nhân)
+
+Hồ sơ 12/11 (§4b–§4d, S-23) ghi «audit 772/772 sạch, 0 thiếu số, 0 lệch nguồn»;
+`vi/qa/audit.json` + `vi/manifest.json` + `vi/qa/report.md` 30/11 ghi 23 thiếu số /
+113 lệch nguồn. Cả hai đều đúng trên trạng thái nội dung của từng thời điểm.
+Nguyên nhân đã xác minh bằng file thật và git (chi tiết đầy đủ ở
+`vi/qa/release-summary-2026-11-12.md`, mục «Cập nhật 30/11»):
+
+- Sau 12/11, các đợt sửa file đơn (vòng 1/2, hoàn thiện 7 nhóm, M34 — 27–29/11)
+  đã chạm nội dung, rồi G0 (30/11, commit `4541964`) tách lại cây `vi/` từ file
+  đơn đó. Logic so khớp của `tools/vi/audit.mjs` không đổi giữa hai thời điểm
+  (chỉ thêm miễn trừ `phap-ly` 429 mục, làm giảm số đếm).
+- *Thiếu số (23 mục, 28 lượt số)*: 21/28 lượt là số điện thoại Trung Quốc trong
+  gốc bị bản địa hoá hoặc bỏ — «120» → «115», «110» → «113», «119» → «114»,
+  «12356» bỏ hẳn (ch.13 mục 4: «gọi 120» → «gọi 115»; ch.1 mục 32: «số 12356»
+  → «kênh hỗ trợ khẩn cấp»). 7 lượt còn lại là số trong gốc bị lược khi viết
+  lại (ch.3 mục 18: «18»; ch.6 mục 6: «2», «300», «700»; ch.8 mục 14: «2025»,
+  «5»; ch.30 mục 8: «0»).
+- *Lệch nguồn (113 mục)*: audit so sánh toàn bộ trường `Nguồn` theo chuỗi tuyệt
+  đối; mọi lần chạm — bỏ khoảng trắng quanh dấu `;` (`> ; ` → `>;`, 14 mục chỉ
+  khác đúng chỗ này), dịch tên cơ quan trong `Nguồn`, thêm chú giải — đều tính
+  là lệch. 4/4 mục mẫu kiểm tra có trường `Nguồn` bản Việt tại `18cd56f`
+  byte-identical với gốc.
+- *Vì sao `report.md` 30/11 vẫn ghi «đạt»*: exit code của `audit.mjs` không tính
+  `numMissing`/`sourceMismatch`; `qa-all.mjs` chỉ kiểm exit code. Lần chạy
+  30/11 KHÔNG thoả `release-checklist.md` §1 theo đúng chữ
+  (`numMissing = 0`, `sourceMismatch = 0`) — cần Saint quyết hướng xử lý
+  (sửa 23/113 về 0, miễn trừ có lý do từng ca, hoặc sửa lại cổng kiểm chứng).
+
+Các khẳng định «audit sạch» ở §4b–§4d và S-21/S-23 vẫn đúng cho đợt 12/11;
+không sửa chúng. Trạng thái hiện tại (30/11) là 23/113 như trên.
+
+## 5c. Cập nhật 01/12/2026 — xử lý 23/113: sửa cổng, triage 136 ca, sửa 3 lỗi thật, miễn trừ 133 ca
+
+Saint chọn phương án (c) — sửa cổng cho đúng checklist rồi rà từng ca — và
+duyệt gói xử lý sau triage (báo cáo triage:
+`goals/howtolivebetter-vietnamese-edition-epub/hidden_files/app-zip-review/bao-cao-ra-soat-audit-23-113-2026-12-01.md`;
+báo cáo xử lý: `bao-cao-xu-ly-audit-2026-12-01.md` cùng thư mục).
+
+- *Cổng*: `tools/vi/audit.mjs` nay tính `numMissing` + `sourceMismatch` vào
+  điều kiện exit (trước đây không tính, nên `qa-all` vẫn «đạt» dù vi phạm chữ
+  của `release-checklist.md` §1). Sau sửa, trên cùng nội dung 30/11: audit exit
+  1 với 23/113 (trước sửa exit 0).
+- *Triage 136 ca*: 3 lỗi thật / 133 dương tính giả / 0 chưa rõ. 3 lỗi thật đều
+  nhẹ, đều ở thiếu số; 133 ca còn lại là khác biệt có chủ ý khi bản địa hoá
+  (đầu số khẩn cấp, tên cơ quan trong `Nguồn` dịch đúng nghĩa, khoảng trắng
+  quanh `;`) — không ca nào mất nguồn hay sai sự thật (tập URL giống hệt
+  113/113 ca lệch nguồn).
+- *3 lỗi thật đã sửa nội dung* (01/12): ch.6 mục 6 bổ sung khoảng giá vào Chi
+  phí («Mỗi viên sủi khoảng 1 đến 2 tệ, một năm 300 đến 700 tệ»); ch.3 mục 18
+  bổ sung «Đường dây hỗ trợ tâm lý 12356 ở Trung Quốc mở mỗi ngày không dưới
+  18 giờ» vào Lợi ích; ch.8 mục 14 khôi phục cả hai dữ kiện 12356 («áp dụng
+  toàn quốc từ ngày 1 tháng 5 năm 2025, mở mỗi ngày không dưới 18 giờ»).
+  Ngoài ra khôi phục tiền tố mã cơ quan ở ch.30 mục 5:
+  «(2018, số 3)» → «(教体艺〔2018〕3 号)».
+- *133 ca dương tính giả xử lý bằng cơ chế trong cổng* (hướng (a), file
+  `tools/vi/audit-exemptions.json`, audit đọc fail-closed — thiếu/hỏng file
+  thì dừng): ánh xạ đầu số khẩn cấp (120→115, 119→114, 110→113 chung và
+  110→114 cứu nạn — 18 mục, 20 lượt số); chuẩn hoá kiểu chữ khi so nguồn
+  (khoảng trắng quanh `;`/`；`, dấu câu tương đương — đóng góp ở 30 mục);
+  bảng ánh xạ tên đã duyệt 80 cặp ZH→VI (92 mục); miễn trừ từng ca có lý do
+  + ngày duyệt 01/12/2026 (số: 2 mục — ch.1 mục 32 số 12356 bỏ hẳn, ch.30
+  mục 8 số 0 viết bằng lời; nguồn: 7 mục kèm hash SHA-256 của hai phía —
+  nguồn bị sửa sau này thì audit báo lại để rà soát). Năm ca ghi chú «kinh
+  nghiệm tác giả» trong `Nguồn` giữ nguyên tiếng Việt theo quyết panel
+  01/12 cho phép dịch ghi chú biên tập.
+- *Mutation test cổng* (bản sao scratch, hoàn nguyên từ backup, so byte):
+  xoá số 700 ở Chi phí ch.6 mục 6 → audit báo thiếu đúng «700», exit 1;
+  đổi DOI `CD000980.pub4` → `pub5` → báo lệch nguồn + thiếu URL, exit 1;
+  sửa 1 ký tự vào `Nguồn` mục 16 ch.10 (mục có miễn trừ hash) → hash trượt,
+  báo lệch lại, exit 1. Sau hoàn nguyên cả ba: exit 0. Miễn trừ không che
+  được lỗi mới.
+- *Trạng thái cuối*: `node tools/vi/audit.mjs` exit 0 (`numMissing = 0`,
+  `sourceMismatch = 0`, 772/772 mục); `node tools/vi/qa-all.mjs` exit 0.
+  Điểm mở ở cuối §5b («cần Saint quyết hướng xử lý») coi như đã đóng bằng
+  quyết (c) và gói xử lý trên. Hai điểm mù của cơ chế đếm ghi vào hồ sơ:
+  hàm `numbers` không đọc số viết bằng chữ; số trùng số mục tham chiếu có
+  thể che dữ kiện thật sự thiếu (ch.8 mục 14 trước khi sửa).

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T10:20:15.055Z",
+ "generatedAt": "2026-12-01T09:51:47.179Z",
  "chapters": [
   {
    "zh": "01-不要早死.md",
@@ -8,33 +8,7 @@
    "viEntries": 49,
    "missing": [],
    "fieldMissing": [],
-   "numMissing": [
-    [
-     32,
-     [
-      "12356"
-     ]
-    ],
-    [
-     41,
-     [
-      "110"
-     ]
-    ],
-    [
-     44,
-     [
-      "120"
-     ]
-    ],
-    [
-     46,
-     [
-      "119",
-      "120"
-     ]
-    ]
-   ],
+   "numMissing": [],
    "urlMissing": [],
    "cjkOutsideSource": [],
    "lowRatio": [],
@@ -1153,33 +1127,7 @@
      584
     ]
    ],
-   "sourceMismatch": [
-    1,
-    3,
-    5,
-    7,
-    8,
-    10,
-    12,
-    13,
-    14,
-    15,
-    17,
-    19,
-    20,
-    25,
-    26,
-    34,
-    38,
-    39,
-    40,
-    44,
-    45,
-    46,
-    47,
-    48,
-    49
-   ],
+   "sourceMismatch": [],
    "jargon": [],
    "introCjk": 0,
    "titleCjk": 0,
@@ -1191,7 +1139,77 @@
     36,
     37,
     43
-   ]
+   ],
+   "exempted": {
+    "numByMap": [
+     [
+      41,
+      [
+       "110"
+      ]
+     ],
+     [
+      44,
+      [
+       "120"
+      ]
+     ],
+     [
+      46,
+      [
+       "119",
+       "120"
+      ]
+     ]
+    ],
+    "numByExemption": [
+     [
+      32,
+      [
+       "12356"
+      ]
+     ]
+    ],
+    "srcByNormalization": [
+     3,
+     7,
+     10,
+     12,
+     13,
+     19,
+     20
+    ],
+    "srcByMap": [
+     1,
+     5,
+     8,
+     14,
+     15,
+     17,
+     25,
+     26,
+     34,
+     38,
+     39,
+     40,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49
+    ],
+    "srcMapWithNormalization": [
+     1,
+     14,
+     25,
+     26,
+     39,
+     40,
+     48
+    ],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "02-不要慢慢死.md",
@@ -2235,10 +2253,7 @@
      299
     ]
    ],
-   "sourceMismatch": [
-    36,
-    47
-   ],
+   "sourceMismatch": [],
    "jargon": [],
    "introCjk": 0,
    "titleCjk": 0,
@@ -2248,7 +2263,18 @@
     6,
     12,
     40
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [
+     36,
+     47
+    ],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "03-不要浪费精力.md",
@@ -2257,14 +2283,7 @@
    "viEntries": 27,
    "missing": [],
    "fieldMissing": [],
-   "numMissing": [
-    [
-     18,
-     [
-      "18"
-     ]
-    ]
-   ],
+   "numMissing": [],
    "urlMissing": [],
    "cjkOutsideSource": [],
    "lowRatio": [],
@@ -2621,6 +2640,13 @@
     ],
     [
      18,
+     "Lợi ích",
+     "2.71",
+     324,
+     879
+    ],
+    [
+     18,
      "Nói dễ hiểu",
      "4.14",
      120,
@@ -2872,15 +2898,23 @@
      411
     ]
    ],
-   "sourceMismatch": [
-    18,
-    19,
-    26
-   ],
+   "sourceMismatch": [],
    "jargon": [],
    "introCjk": 0,
    "titleCjk": 0,
-   "phapLyExempt": []
+   "phapLyExempt": [],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [
+     18,
+     19,
+     26
+    ],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "04-不要浪费时间.md",
@@ -3273,16 +3307,24 @@
      478
     ]
    ],
-   "sourceMismatch": [
-    14,
-    15,
-    16,
-    18
-   ],
+   "sourceMismatch": [],
    "jargon": [],
    "introCjk": 0,
    "titleCjk": 0,
-   "phapLyExempt": []
+   "phapLyExempt": [],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [
+     14,
+     15,
+     16,
+     18
+    ],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "05-不要浪费钱.md",
@@ -4312,16 +4354,7 @@
      192
     ]
    ],
-   "sourceMismatch": [
-    5,
-    11,
-    14,
-    16,
-    18,
-    24,
-    27,
-    40
-   ],
+   "sourceMismatch": [],
    "jargon": [],
    "introCjk": 0,
    "titleCjk": 0,
@@ -4363,7 +4396,24 @@
     49,
     50,
     51
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [
+     5,
+     11,
+     14,
+     16,
+     18,
+     24,
+     27,
+     40
+    ],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "06-反面清单.md",
@@ -4372,22 +4422,7 @@
    "viEntries": 35,
    "missing": [],
    "fieldMissing": [],
-   "numMissing": [
-    [
-     6,
-     [
-      "2",
-      "300",
-      "700"
-     ]
-    ],
-    [
-     31,
-     [
-      "120"
-     ]
-    ]
-   ],
+   "numMissing": [],
    "urlMissing": [],
    "cjkOutsideSource": [],
    "lowRatio": [],
@@ -5212,16 +5247,7 @@
      246
     ]
    ],
-   "sourceMismatch": [
-    3,
-    15,
-    16,
-    20,
-    28,
-    33,
-    34,
-    35
-   ],
+   "sourceMismatch": [],
    "jargon": [],
    "introCjk": 0,
    "titleCjk": 0,
@@ -5230,7 +5256,32 @@
     17,
     18,
     22
-   ]
+   ],
+   "exempted": {
+    "numByMap": [
+     [
+      31,
+      [
+       "120"
+      ]
+     ]
+    ],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [
+     3,
+     15,
+     16,
+     20,
+     33,
+     34,
+     35
+    ],
+    "srcMapWithNormalization": [],
+    "srcByExemption": [
+     28
+    ]
+   }
   },
   {
    "zh": "07-没钱的时候怎么活.md",
@@ -5762,7 +5813,15 @@
     21,
     22,
     23
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "08-别把自己搭进去.md",
@@ -5771,15 +5830,7 @@
    "viEntries": 46,
    "missing": [],
    "fieldMissing": [],
-   "numMissing": [
-    [
-     14,
-     [
-      "2025",
-      "5"
-     ]
-    ]
-   ],
+   "numMissing": [],
    "urlMissing": [],
    "cjkOutsideSource": [],
    "lowRatio": [],
@@ -6032,9 +6083,9 @@
     [
      14,
      "Lợi ích",
-     "3.56",
+     "3.96",
      248,
-     882
+     983
     ],
     [
      14,
@@ -6688,9 +6739,7 @@
      336
     ]
    ],
-   "sourceMismatch": [
-    14
-   ],
+   "sourceMismatch": [],
    "jargon": [],
    "introCjk": 0,
    "titleCjk": 0,
@@ -6740,7 +6789,17 @@
     44,
     45,
     46
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [
+     14
+    ],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "09-普通人容易踩的法律红线.md",
@@ -7174,7 +7233,15 @@
     27,
     28,
     29
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "10-恋爱和结婚划不划算.md",
@@ -7728,10 +7795,7 @@
      562
     ]
    ],
-   "sourceMismatch": [
-    9,
-    16
-   ],
+   "sourceMismatch": [],
    "jargon": [],
    "introCjk": 0,
    "titleCjk": 0,
@@ -7750,7 +7814,19 @@
     21,
     22,
     23
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [
+     9
+    ],
+    "srcMapWithNormalization": [],
+    "srcByExemption": [
+     16
+    ]
+   }
   },
   {
    "zh": "11-程序员和技术人容易踩的红线.md",
@@ -8232,7 +8308,15 @@
     19,
     20,
     21
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "12-创业与做生意.md",
@@ -8958,7 +9042,15 @@
     26,
     27,
     28
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "13-紧急情况.md",
@@ -8967,87 +9059,7 @@
    "viEntries": 49,
    "missing": [],
    "fieldMissing": [],
-   "numMissing": [
-    [
-     4,
-     [
-      "120"
-     ]
-    ],
-    [
-     7,
-     [
-      "120"
-     ]
-    ],
-    [
-     8,
-     [
-      "120"
-     ]
-    ],
-    [
-     11,
-     [
-      "120"
-     ]
-    ],
-    [
-     12,
-     [
-      "120"
-     ]
-    ],
-    [
-     15,
-     [
-      "120"
-     ]
-    ],
-    [
-     17,
-     [
-      "120"
-     ]
-    ],
-    [
-     22,
-     [
-      "120"
-     ]
-    ],
-    [
-     25,
-     [
-      "110",
-      "120"
-     ]
-    ],
-    [
-     40,
-     [
-      "120"
-     ]
-    ],
-    [
-     43,
-     [
-      "120"
-     ]
-    ],
-    [
-     47,
-     [
-      "120"
-     ]
-    ],
-    [
-     49,
-     [
-      "120"
-     ]
-    ]
-   ],
+   "numMissing": [],
    "urlMissing": [],
    "cjkOutsideSource": [],
    "lowRatio": [],
@@ -10187,33 +10199,7 @@
      216
     ]
    ],
-   "sourceMismatch": [
-    5,
-    6,
-    10,
-    11,
-    12,
-    13,
-    17,
-    19,
-    20,
-    22,
-    23,
-    24,
-    26,
-    27,
-    28,
-    29,
-    30,
-    31,
-    32,
-    33,
-    34,
-    35,
-    43,
-    44,
-    45
-   ],
+   "sourceMismatch": [],
    "jargon": [],
    "introCjk": 0,
    "titleCjk": 0,
@@ -10228,7 +10214,128 @@
     39,
     42,
     46
-   ]
+   ],
+   "exempted": {
+    "numByMap": [
+     [
+      4,
+      [
+       "120"
+      ]
+     ],
+     [
+      7,
+      [
+       "120"
+      ]
+     ],
+     [
+      8,
+      [
+       "120"
+      ]
+     ],
+     [
+      11,
+      [
+       "120"
+      ]
+     ],
+     [
+      12,
+      [
+       "120"
+      ]
+     ],
+     [
+      15,
+      [
+       "120"
+      ]
+     ],
+     [
+      17,
+      [
+       "120"
+      ]
+     ],
+     [
+      22,
+      [
+       "120"
+      ]
+     ],
+     [
+      25,
+      [
+       "110",
+       "120"
+      ]
+     ],
+     [
+      40,
+      [
+       "120"
+      ]
+     ],
+     [
+      43,
+      [
+       "120"
+      ]
+     ],
+     [
+      47,
+      [
+       "120"
+      ]
+     ],
+     [
+      49,
+      [
+       "120"
+      ]
+     ]
+    ],
+    "numByExemption": [],
+    "srcByNormalization": [
+     5,
+     6,
+     10,
+     11,
+     12,
+     28,
+     29
+    ],
+    "srcByMap": [
+     13,
+     17,
+     19,
+     20,
+     22,
+     23,
+     24,
+     26,
+     27,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     43,
+     44,
+     45
+    ],
+    "srcMapWithNormalization": [
+     13,
+     22,
+     23,
+     27,
+     30
+    ],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "14-账号与信息安全.md",
@@ -10530,9 +10637,7 @@
      336
     ]
    ],
-   "sourceMismatch": [
-    6
-   ],
+   "sourceMismatch": [],
    "jargon": [],
    "introCjk": 0,
    "titleCjk": 0,
@@ -10545,7 +10650,17 @@
     10,
     11,
     12
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [],
+    "srcMapWithNormalization": [],
+    "srcByExemption": [
+     6
+    ]
+   }
   },
   {
    "zh": "15-租房与买房.md",
@@ -10968,7 +11083,15 @@
     16,
     17,
     18
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "16-得了慢性病之后怎么活.md",
@@ -11319,13 +11442,7 @@
      363
     ]
    ],
-   "sourceMismatch": [
-    4,
-    7,
-    9,
-    11,
-    13
-   ],
+   "sourceMismatch": [],
    "jargon": [],
    "introCjk": 0,
    "titleCjk": 0,
@@ -11334,7 +11451,21 @@
     3,
     5,
     6
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [
+     4,
+     7,
+     9,
+     11,
+     13
+    ],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "17-家里有老人.md",
@@ -11678,10 +11809,7 @@
      294
     ]
    ],
-   "sourceMismatch": [
-    9,
-    13
-   ],
+   "sourceMismatch": [],
    "jargon": [],
    "introCjk": 0,
    "titleCjk": 0,
@@ -11694,7 +11822,20 @@
     7,
     11,
     12
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [
+     9,
+     13
+    ],
+    "srcMapWithNormalization": [
+     9
+    ],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "18-养孩子划不划算.md",
@@ -11863,10 +12004,7 @@
      169
     ]
    ],
-   "sourceMismatch": [
-    4,
-    6
-   ],
+   "sourceMismatch": [],
    "jargon": [],
    "introCjk": 0,
    "titleCjk": 0,
@@ -11876,7 +12014,18 @@
     3,
     5,
     7
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [],
+    "srcMapWithNormalization": [],
+    "srcByExemption": [
+     4,
+     6
+    ]
+   }
   },
   {
    "zh": "19-在职离职和工伤.md",
@@ -12425,7 +12574,15 @@
     23,
     24,
     25
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "20-刚出生的孩子怎么带.md",
@@ -12818,22 +12975,33 @@
      193
     ]
    ],
-   "sourceMismatch": [
-    2,
-    4,
-    11,
-    12,
-    13,
-    14,
-    16
-   ],
+   "sourceMismatch": [],
    "jargon": [],
    "introCjk": 0,
    "titleCjk": 0,
    "phapLyExempt": [
     3,
     10
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [
+     2,
+     4,
+     12,
+     14,
+     16
+    ],
+    "srcMapWithNormalization": [
+     2
+    ],
+    "srcByExemption": [
+     11,
+     13
+    ]
+   }
   },
   {
    "zh": "21-出国旅行与境外安全.md",
@@ -13118,7 +13286,15 @@
     11,
     12,
     13
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "22-怎么放松.md",
@@ -13420,9 +13596,7 @@
      181
     ]
    ],
-   "sourceMismatch": [
-    11
-   ],
+   "sourceMismatch": [],
    "jargon": [],
    "introCjk": 0,
    "titleCjk": 0,
@@ -13432,7 +13606,17 @@
     3,
     4,
     5
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [
+     11
+    ],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "23-学什么技能划算.md",
@@ -13964,7 +14148,15 @@
     23,
     24,
     25
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "24-看病.md",
@@ -14181,7 +14373,15 @@
     13,
     14,
     15
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "25-人走了以后要办什么.md",
@@ -14437,7 +14637,15 @@
     10,
     11,
     12
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "26-做一个网站或平台.md",
@@ -14771,7 +14979,15 @@
     11,
     12,
     13
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "27-怀孕和生产.md",
@@ -15234,12 +15450,7 @@
      171
     ]
    ],
-   "sourceMismatch": [
-    8,
-    9,
-    17,
-    18
-   ],
+   "sourceMismatch": [],
    "jargon": [],
    "introCjk": 0,
    "titleCjk": 0,
@@ -15252,7 +15463,20 @@
     14,
     15,
     16
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [
+     8,
+     9,
+     17,
+     18
+    ],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "28-别为了外形把身体搞坏.md",
@@ -15491,19 +15715,27 @@
      1127
     ]
    ],
-   "sourceMismatch": [
-    5,
-    6,
-    7,
-    9
-   ],
+   "sourceMismatch": [],
    "jargon": [],
    "introCjk": 0,
    "titleCjk": 0,
    "phapLyExempt": [
     2,
     10
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [
+     5,
+     6,
+     7,
+     9
+    ],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "29-遭遇重大打击之后.md",
@@ -15817,7 +16049,15 @@
     12,
     13,
     14
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "30-上学以后的孩子.md",
@@ -15826,14 +16066,7 @@
    "viEntries": 21,
    "missing": [],
    "fieldMissing": [],
-   "numMissing": [
-    [
-     8,
-     [
-      "0"
-     ]
-    ]
-   ],
+   "numMissing": [],
    "urlMissing": [],
    "cjkOutsideSource": [],
    "lowRatio": [],
@@ -16336,12 +16569,7 @@
      194
     ]
    ],
-   "sourceMismatch": [
-    4,
-    5,
-    6,
-    12
-   ],
+   "sourceMismatch": [],
    "jargon": [],
    "introCjk": 0,
    "titleCjk": 0,
@@ -16358,7 +16586,30 @@
     18,
     19,
     20
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [
+     [
+      8,
+      [
+       "0"
+      ]
+     ]
+    ],
+    "srcByNormalization": [],
+    "srcByMap": [
+     4,
+     5,
+     6,
+     12
+    ],
+    "srcMapWithNormalization": [
+     5,
+     6
+    ],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "31-十八岁之后有哪几条路.md",
@@ -16633,7 +16884,15 @@
     15,
     16,
     17
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "32-出国留学.md",
@@ -16930,7 +17189,15 @@
     6,
     9,
     10
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "33-残疾之后怎么活.md",
@@ -16939,14 +17206,7 @@
    "viEntries": 21,
    "missing": [],
    "fieldMissing": [],
-   "numMissing": [
-    [
-     1,
-     [
-      "120"
-     ]
-    ]
-   ],
+   "numMissing": [],
    "urlMissing": [],
    "cjkOutsideSource": [],
    "lowRatio": [],
@@ -17342,7 +17602,22 @@
     18,
     19,
     20
-   ]
+   ],
+   "exempted": {
+    "numByMap": [
+     [
+      1,
+      [
+       "120"
+      ]
+     ]
+    ],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   },
   {
    "zh": "34-家里的常备药别吃出事.md",
@@ -17672,19 +17947,27 @@
      217
     ]
    ],
-   "sourceMismatch": [
-    1,
-    2,
-    4,
-    6,
-    11
-   ],
+   "sourceMismatch": [],
    "jargon": [],
    "introCjk": 0,
    "titleCjk": 0,
    "phapLyExempt": [
     12
-   ]
+   ],
+   "exempted": {
+    "numByMap": [],
+    "numByExemption": [],
+    "srcByNormalization": [],
+    "srcByMap": [
+     1,
+     2,
+     4,
+     6,
+     11
+    ],
+    "srcMapWithNormalization": [],
+    "srcByExemption": []
+   }
   }
  ],
  "totals": {
@@ -17693,15 +17976,26 @@
   "missing": 0,
   "extra": 0,
   "fieldMissing": 0,
-  "numMissing": 23,
+  "numMissing": 0,
   "urlMissing": 0,
   "cjkOutsideSource": 0,
   "lowRatio": 0,
-  "highRatio": 2328,
-  "sourceMismatch": 113,
+  "highRatio": 2329,
+  "sourceMismatch": 0,
   "jargon": 0,
   "introCjk": 0,
   "titleCjk": 0,
-  "phapLyExempt": 429
+  "phapLyExempt": 429,
+  "exempted": {
+   "numByMap": 18,
+   "numByMapNumbers": 20,
+   "numByExemption": 2,
+   "numByExemptionNumbers": 2,
+   "srcByNormalization": 14,
+   "srcByMap": 92,
+   "srcMapWithNormalization": 16,
+   "srcByExemption": 7,
+   "srcNormalizationContributed": 30
+  }
  }
 }

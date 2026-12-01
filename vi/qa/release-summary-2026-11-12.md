@@ -37,3 +37,57 @@ Chạy trên nhánh soát tại commit khởi tạo — đạt toàn bộ; đã 
 - Liên kết ngoài đã kiểm tra theo tầng (12/11/2026, đếm từ mã nguồn Markdown: 2.618 lượt xuất hiện, 2.028 URL duy nhất, 334 tên miền): tầng 1 — 769 DOI duy nhất qua Crossref: 752 có metadata, 17 không nằm trong Crossref nhưng cả 17 đều phân giải được qua doi.org — kết luận 0 DOI chết. Tầng 2 — 270 URL quốc tế/khác qua HTTP: 198 sống (2xx), 9 chuyển hướng thường, 4 chết (cả 4 là trang FTC đã tái cấu trúc), 40 bị chặn 403 (gồm toàn bộ 25 liên kết cdc.gov — chặn truy cập tự động, không kết luận được), 19 lỗi khác (17 trong số đó là web.archive.org giới hạn tốc độ 429). Tầng 3 — 989 URL tên miền Trung Quốc: lấy mẫu 60 URL trên 4 tên miền lớn (seed 20261112): gov.cn 12 sống + 3 chuyển http→https cùng đường dẫn, flk.npc.gov.cn 15/15 sống, court.gov.cn và spp.gov.cn chặn toàn bộ truy cập từ mạng ngoài Trung Quốc (403 — không kết luận được), mẫu không có URL nào 404. Đối chiếu nguyên tác: cả 21 ứng viên chết/không phân giải đều GIỐNG HỆT nguyên tác — 0 lỗi liên kết phía bản dịch; phần chết là rot phía nguyên tác và không tự sửa (chi tiết: hồ sơ gói liên kết kèm bản phát hành nội bộ).
 - Thử thiết bị (gói thử 12/11/2026): đã kiểm chứng bằng công cụ trên đúng tệp phát hành — EPUBCheck 5.4.0 0 lỗi 0 cảnh báo, kiểm tra nội dung 0 vấn đề, 2.727 liên kết nội bộ 0 hỏng. Chưa thử được trên thiết bị/ứng dụng đọc thật: Boox/NeoReader, Kindle Previewer, Send to Kindle, Thorium, Calibre viewer, Apple Books, Kobo — môi trường làm việc không có thiết bị, tài khoản hay công cụ tương ứng (đã thử dựng trình duyệt Chromium độc lập để kiểm tra hiển thị nhưng bản dựng trình duyệt sẵn có không cho chạy trực tiếp và tải bản độc lập thất bại). Mọi bằng chứng hiển thị trước đây đều ở bản dựng cũ 767 mục. Kịch bản thử 12 điểm đã soạn sẵn để thử trên thiết bị thật khi có điều kiện; kết quả thử thật sẽ bổ sung vào hồ sơ này.
 - Đây là bản dịch độc lập, không phải bản dịch chính thức của tác giả hay nhà xuất bản.
+
+## Cập nhật 30/11
+
+(Mục này ghi sau khi chốt 12/11; không sửa số liệu chốt trong thân trên.)
+
+- **G0 (30/11/2026, commit `4541964`)**: file đơn đã tách thành cây `vi/` 47 file
+  (34 chương `vi/book/` + 9 bài `vi/docs/` + 4 file `vi/front/`); bảng đối chiếu
+  tham chiếu chuyển sang `vi/qa/bang-doi-chieu-tham-chieu.md`. Nội dung G0 tách
+  từ file đơn đã qua các đợt sửa sau 12/11 (vòng 1/2, hoàn thiện 7 nhóm, M34),
+  không phải từ trạng thái đã audit 12/11.
+- **Trạng thái push (01/12/2026)**: repo ahead `origin/main` 15 commit, chưa push;
+  push bị 403 (tài khoản `maptoan` chưa có quyền ghi). Câu «sẵn sàng đẩy lên
+  GitHub khi có lệnh» trong hồ sơ trên nay đã sai — cần có quyền ghi rồi mới
+  đẩy được.
+- **Liên kết (đo 30/11/2026, `vi/qa/report.md`)**: 3.458 liên kết nội bộ, 0 hỏng;
+  2.453 liên kết ngoài (không kiểm tra mạng). Khác số chốt 12/11 (2.727/2.637)
+  vì đo lại trên cây mới sau G0.
+- **Chênh lệch audit — nguyên nhân ĐÃ XÁC MINH (01/12/2026)**: hồ sơ 12/11 ghi
+  audit 0 thiếu số / 0 lệch nguồn; `vi/qa/audit.json` + `vi/manifest.json` +
+  `vi/qa/report.md` 30/11 ghi 23 thiếu số / 113 lệch nguồn. Cả hai đều đúng
+  trên trạng thái nội dung của từng thời điểm — không phải do công cụ đổi tiêu
+  chí (logic so khớp số/`Nguồn` của `tools/vi/audit.mjs` giống hệt nhau ở hai
+  thời điểm; thay đổi duy nhất ở G0 là thêm miễn trừ `phap-ly` 429 mục — chỉ
+  làm giảm số đếm — và quy tắc exit code; `vi/qa/audit.json` tại commit merge
+  `18cd56f` vẫn ghi `numMissing: 0, sourceMismatch: 0`).
+  - *Thiếu số (23 mục, 28 lượt số)*: 21/28 lượt là số điện thoại Trung Quốc
+    trong gốc bị bản địa hoá hoặc bỏ khi sửa sau 12/11 — «120» → «115»,
+    «110» → «113», «119» → «114», «12356» bỏ hẳn (vd ch.13 mục 4: «gọi 120» →
+    «gọi 115»; ch.1 mục 32: «số 12356» → «kênh hỗ trợ khẩn cấp»). 7 lượt còn
+    lại cũng là số trong gốc bị lược khi viết lại (ch.3 mục 18: «18»; ch.6 mục
+    6: «2», «300», «700»; ch.8 mục 14: «2025», «5»; ch.30 mục 8: «0»).
+    Audit đếm mọi số trong gốc phải xuất hiện trong bản dịch, không có ngoại
+    lệ cho số điện thoại đã bản địa hoá.
+  - *Lệch nguồn (113 mục)*: audit so sánh toàn bộ trường `Nguồn` theo chuỗi
+    tuyệt đối, nên mọi lần chạm — dù chỉ bỏ khoảng trắng quanh dấu `;`
+    (`> ; ` → `>;`, 14 mục chỉ khác đúng chỗ này), dịch tên cơ quan trong
+    `Nguồn` («国家统计局» → «Cục Thống kê Quốc gia Trung Quốc», «消費者庁» →
+    «Cục Người tiêu dùng Nhật Bản»), hay thêm chú giải — đều tính là lệch.
+    Đã kiểm 4/4 mục mẫu (ch.1 mục 1/3, ch.13 mục 5, ch.2 mục 36): trường
+    `Nguồn` bản Việt tại `18cd56f` byte-identical với gốc, hiện tại thì khác.
+    Độ giống sau khi chuẩn hoá dấu `;`: 28 mục >0,98; 53 mục 0,90–0,98;
+    23 mục 0,70–0,90; 9 mục <0,70.
+  - *Vì sao `report.md` 30/11 vẫn ghi «đạt»*: `audit.mjs` chỉ exit 1 khi
+    `missing + fieldMissing + urlMissing + cjkOutsideSource + titleCjk +
+    jargon > 0`; `numMissing` và `sourceMismatch` không nằm trong exit code
+    (chạy lại `audit.mjs` ngày 01/12/2026: exit 0, totals giống hệt
+    `audit.json` đã commit). `qa-all.mjs` chỉ kiểm exit code nên `report.md`
+    ghi «đạt các bước đã chạy». Đây là khe hở của cổng kiểm chứng:
+    `release-checklist.md` §1 yêu cầu `numMissing = 0` và
+    `sourceMismatch = 0`, nhưng exit code không bắt hai hạng mục này — lần
+    chạy 30/11 KHÔNG thoả §1 theo đúng chữ. Cần Saint quyết: hoặc sửa 23/113
+    về 0 (hoặc miễn trừ có lý do từng ca), hoặc sửa lại cổng kiểm chứng cho
+    khớp thực tế.
+  - `highRatio` cũng đổi theo cùng đợt sửa nội dung (2.637 → 2.328).
