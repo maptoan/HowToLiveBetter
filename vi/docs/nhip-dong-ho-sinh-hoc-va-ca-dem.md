@@ -30,7 +30,7 @@ Trong nếp sinh hoạt bình thường, hai thứ này chạy khớp với nhau
 
 ## IV. Vấn đề của ca đêm không phải là «thức», mà là hai chiếc đồng hồ bị tách khỏi nhau
 
-Người làm ca đêm ban ngày vẫn gặp ánh sáng, vẫn sống đời sống xã hội ban ngày. Nên đồng hồ chủ về cơ bản vẫn bám theo chu kỳ ngày đêm của thế giới bên ngoài.
+Người làm ca đêm ban ngày vẫn gặp ánh sáng, vẫn sống đời sống xã hội ban ngày, nên đồng hồ chủ về cơ bản vẫn bám theo chu kỳ ngày đêm của thế giới bên ngoài.
 
 Nhưng bạn lại ăn, làm việc và huy động chuyển hóa vào lúc mà về mặt sinh học là nửa đêm. Đồng hồ ngoại vi bị kéo về phía ngược lại.
 
@@ -40,9 +40,9 @@ Trạng thái này gọi là lệch nhịp sinh học ngày đêm. Vấn đề k
 
 Có người sẽ nghĩ: làm ca đêm cố định lâu dài thì kiểu gì cũng quen.
 
-Có một bài tổng quan gom sáu nghiên cứu, dùng nhịp tiết melatonin để đo ở những người làm ca đêm cố định lâu năm. Nhịp melatonin là chỉ số đáng tin nhất để đánh giá trạng thái đồng hồ sinh học nội tại.
+Có một bài tổng quan tổng hợp sáu nghiên cứu, dùng nhịp tiết melatonin để đo ở những người làm ca đêm cố định lâu năm. Nhịp melatonin là chỉ số đáng tin nhất để đánh giá trạng thái đồng hồ sinh học nội tại.
 
-Kết quả là: chưa đến 3% số người đạt được thích nghi «hoàn toàn». Số người đạt mức thích nghi «đáng kể» thì chưa tới một phần tư.
+Kết quả là: chưa đến 3% số người đạt mức thích nghi «hoàn toàn». Số người đạt mức thích nghi «đáng kể» thì chưa tới một phần tư.
 
 Làm bao nhiêu năm cũng vậy. Nguyên nhân nằm ngay ở đoạn trên: ban ngày bạn vẫn phải gặp ánh sáng, vẫn phải sống đời sống xã hội ban ngày, và những tín hiệu đó liên tục kéo đồng hồ chủ trở lại.
 
@@ -58,13 +58,13 @@ Nghiên cứu của Scheer và cộng sự năm 2009: 10 người trưởng thà
 
 Khi hành vi lệch với đồng hồ sinh học khoảng 12 giờ, kết quả là:
 
-- leptin giảm 17% (leptin là hoóc-môn tạo cảm giác no)
+- leptin giảm 17% (leptin là hormone tạo cảm giác no)
 - đường huyết tăng 6%, trong khi insulin đã tăng 22%
 - nhịp ngày của cortisol đảo ngược hoàn toàn
 - huyết áp động mạch trung bình tăng 3%
 - hiệu suất giấc ngủ giảm 20%
 
-Điều quan trọng nhất: trong 8 người có đủ số liệu, 3 người có đường huyết sau ăn rơi vào vùng tiền đái tháo đường, và cả quá trình đó chỉ mất 10 ngày.
+Điều quan trọng nhất: trong 8 người có đủ số liệu, 3 người có đường huyết sau ăn rơi vào vùng tiền tiểu đường, và cả quá trình đó chỉ mất 10 ngày.
 
 Vì lượng calo được giữ cố định và thí nghiệm diễn ra trong phòng thí nghiệm có kiểm soát, những thay đổi này không thể quy cho «thiếu ngủ» hay «ăn nhiều». **Chỉ riêng sự lệch nhịp đã đủ gây ra những thay đổi đó.**
 
@@ -74,7 +74,7 @@ Nguồn: Scheer FA, Hilton MF, Mantzoros CS, Shea SA (2009). Adverse metabolic a
 
 Vì đồng hồ ngoại vi lấy thời điểm ăn để chỉnh giờ, nên có một hướng có thể thử: vẫn làm ca đêm, nhưng không ăn vào ban đêm.
 
-Có một thử nghiệm đối chứng ngẫu nhiên làm đúng việc này (mã đăng ký NCT02291952). 20 người khỏe mạnh mô phỏng ca đêm, được chia ngẫu nhiên thành hai nhóm. Một nhóm ăn theo thói quen thường thấy ở người làm ca đêm: ăn cả ban đêm lẫn ban ngày. Nhóm kia chỉ ăn vào ban ngày.
+Có một thử nghiệm đối chứng ngẫu nhiên làm đúng việc này (mã đăng ký NCT02291952). 20 người khỏe mạnh tham gia mô phỏng ca đêm, được chia ngẫu nhiên thành hai nhóm. Một nhóm ăn theo thói quen thường thấy ở người làm ca đêm: ăn cả ban đêm lẫn ban ngày. Nhóm kia chỉ ăn vào ban ngày.
 
 Bài báo cáo kết quả chính cho biết: ở nhóm ăn đêm, nhịp trung tâm và nhịp đường huyết ngoại vi lệch nhau, khả năng dung nạp glucose xấu đi; nhóm chỉ ăn ban ngày không xuất hiện hai hiện tượng này.
 
@@ -82,9 +82,9 @@ Bài về tim mạch (phân tích thứ cấp của cùng thử nghiệm) cho bi
 
 **Nhưng thử nghiệm này chỉ có 20 người, và đây là ca đêm mô phỏng, không phải công nhân ca đêm thật.**
 
-Một bài tổng quan hệ thống chuyên tìm loại thử nghiệm ngẫu nhiên này, sau khi tra sáu cơ sở dữ liệu, chỉ tìm được 4 thử nghiệm. Kết quả cũng không đồng nhất: có thử nghiệm thấy insulin lúc đói và tình trạng đề kháng insulin cải thiện, có thử nghiệm không thấy; với lipoprotein mật độ cao, cả bốn thử nghiệm đều không thấy thay đổi; với đường huyết sau ăn, cách nhịn ăn ban đêm 10,75 giờ quả thật tốt hơn cách ăn đêm kèm bữa khuya. Chính tác giả bài tổng quan nói rằng số thử nghiệm quá ít, chưa thể khái quát ra được.
+Một bài tổng quan hệ thống chuyên tìm loại thử nghiệm ngẫu nhiên này, sau khi tra sáu cơ sở dữ liệu, chỉ tìm được 4 thử nghiệm. Kết quả cũng không đồng nhất: có thử nghiệm thấy insulin lúc đói và tình trạng đề kháng insulin cải thiện, có thử nghiệm không thấy; với lipoprotein tỷ trọng cao, cả bốn thử nghiệm đều không thấy thay đổi; với đường huyết sau ăn, cách nhịn ăn ban đêm 10,75 giờ quả thật tốt hơn cách ăn đêm kèm bữa khuya. Chính tác giả bài tổng quan nói rằng số thử nghiệm quá ít, chưa thể áp dụng rộng rãi được.
 
-Vì vậy hiện chỉ có thể nói đến thế này: **khi làm ca đêm, hãy cố dồn việc ăn vào ban ngày; cách này có thử nghiệm ngẫu nhiên ủng hộ, nhưng bằng chứng còn mỏng.** Cách này không tốn tiền, cũng không khó làm, muốn thử thì cứ thử. Còn một thứ nữa có thể thử, ở mục sau: dùng ánh sáng để dịch chuyển hẳn đồng hồ sinh học sang phía ca đêm.
+Vì vậy hiện chỉ có thể nói đến thế này: **khi làm ca đêm, cố dồn việc ăn vào ban ngày; cách này có thử nghiệm ngẫu nhiên ủng hộ, nhưng bằng chứng còn mỏng.** Cách này không tốn tiền, cũng không khó làm, muốn thử thì cứ thử. Còn một thứ nữa có thể thử, ở mục VIII: dùng ánh sáng để dịch chuyển hẳn đồng hồ sinh học sang phía ca đêm.
 
 Nguồn: Chellappa SL và cộng sự (2021). Daytime eating prevents internal circadian misalignment and glucose intolerance in night work. Science Advances. <https://doi.org/10.1126/sciadv.abg9910>; Chellappa SL và cộng sự (2025). Daytime eating during simulated night work mitigates changes in cardiovascular risk factors: secondary analyses of a randomized controlled trial. Nature Communications. <https://doi.org/10.1038/s41467-025-57846-y>; Wulandari F và cộng sự (2026). Cardiometabolic status among shift workers under meal time regulation: A systematic review of randomized controlled trials. Nutrition and Health. <https://doi.org/10.1177/02601060261464874>
 
@@ -112,7 +112,7 @@ Nguồn: Czeisler CA, Johnson MP, Duffy JF, Brown EN, Ronda JM, Kronauer RE (199
 
 Việc thứ ba quan trọng đến thế là vì cách ánh sáng tác động: cùng một lượng ánh sáng, rơi vào những thời điểm khác nhau thì đẩy đồng hồ sinh học theo hai hướng ngược nhau. Gặp ánh sáng **trước** điểm thấp nhất của nhiệt độ cơ thể thì đồng hồ bị đẩy về sau; gặp ánh sáng **sau** điểm đó thì đồng hồ bị kéo về trước.
 
-Bạn tan ca đêm đi về nhà, đúng vào lúc sau điểm thấp nhất của nhiệt độ cơ thể. **Đoạn ánh sáng ban mai ấy làm việc theo hướng ngược hẳn với việc bạn ngồi trước hộp đèn suốt cả đêm.**
+Bạn tan ca đêm đi về nhà, đúng vào lúc sau điểm thấp nhất của nhiệt độ cơ thể. **Ánh sáng ban mai lúc đó tác động theo hướng ngược hẳn với việc bạn ngồi trước hộp đèn suốt cả đêm.**
 
 ### Phòng thí nghiệm làm được, đời thường thì không
 
@@ -120,11 +120,11 @@ Mấy người trong phòng thí nghiệm suốt một tuần không ra khỏi c
 
 Vì vậy trong thế giới thật, người ta thường không đặt mục tiêu đảo ngược hoàn toàn, mà chỉ dịch một phần, để đồng hồ dừng ở vị trí giữa: đủ tỉnh táo khi đi làm, mà ngày nghỉ cũng không đến mức hỏng hết.
 
-### Ngoài đời thì giành được bao nhiêu
+### Ngoài đời thì đạt được bao nhiêu
 
 Một phân tích gộp 11 nghiên cứu: quang trị liệu làm tổng thời gian ngủ của người làm việc theo ca nhiều hơn khoảng 32,5 phút, hiệu suất giấc ngủ tăng khoảng 2,91. Liều có hiệu quả là 900 đến 6000 lux, mỗi đêm ít nhất 1 giờ.
 
-Một nghiên cứu phòng thí nghiệm khác dùng ánh sáng mạnh ngắt quãng. Ở nhóm can thiệp, thời gian tiết melatonin trùng với khung giờ ngủ được sắp xếp là 4,90 giờ; nhóm đối chứng chỉ có 2,62 giờ (P=0.002). Mức sụt điểm nhận thức mà nhóm đối chứng gặp ở ca đêm cuối cùng đã bị chặn lại ở nhóm can thiệp. Chính tác giả ghi rõ trong kết luận rằng cách làm này còn cần được kiểm chứng trên người làm ca đêm thật.
+Một nghiên cứu phòng thí nghiệm khác dùng ánh sáng mạnh ngắt quãng. Ở nhóm can thiệp, thời gian tiết melatonin trùng với khung giờ ngủ được sắp xếp là 4,90 giờ; nhóm đối chứng chỉ có 2,62 giờ (P=0,002). Mức sụt điểm nhận thức mà nhóm đối chứng gặp ở ca đêm cuối cùng đã bị chặn lại ở nhóm can thiệp. Chính tác giả ghi rõ trong kết luận rằng cách làm này còn cần được kiểm chứng trên người làm ca đêm thật.
 
 Nguồn: Zhao C, Li N, Miao W, He Y, Lin Y (2025). A systematic review and meta-analysis on light therapy for sleep disorders in shift workers. Scientific Reports. <https://doi.org/10.1038/s41598-024-83789-3>; Lammers-van der Holst HM và cộng sự (2021). Efficacy of intermittent exposure to bright light for treating maladaptation to night work on a counterclockwise shift work rotation. Scandinavian Journal of Work, Environment & Health. <https://doi.org/10.5271/sjweh.3953>
 

@@ -30,28 +30,36 @@ Phần thân sách cố gắng dùng lời thường, nhưng khi dẫn nghiên c
 | eGFR | Mức lọc cầu thận ước tính, đo khả năng lọc của thận, đơn vị mL/phút/1,73 m². Số càng thấp thì chức năng thận càng kém; giai đoạn bệnh thận mạn được chia theo chỉ số này. |
 | HBsAg | Kháng nguyên bề mặt viêm gan B, một mục trên phiếu xét nghiệm. Dương tính nghĩa là đã nhiễm virus viêm gan B. |
 | HPV | Virus papilloma ở người. Có nhiều tuýp; một số tuýp nhiễm lâu dài có thể gây ung thư cổ tử cung. |
-| LDCT | Chụp CT ngực liều thấp, liều phóng xạ khoảng 1/5 đến 1/10 CT thường. |
+| LDCT | Chụp CT lồng ngực liều thấp, liều phóng xạ khoảng 1/5 đến 1/10 CT thường. |
 | PM2.5 | Hạt bụi mịn lơ lửng trong không khí, đường kính dưới 2,5 micromet. |
 | NOVA | Cách phân loại thực phẩm theo mức độ chế biến, chia bốn nhóm; «thực phẩm siêu chế biến» là nhóm thứ tư. |
-| LPR | Lãi suất cho vay cơ sở (loan prime rate) của Trung Quốc, công bố vào ngày 20 hằng tháng. Lãi suất vay mua nhà và mức trần lãi vay dân sự đều tính theo LPR. |
-| Trọng tài chung thẩm | Kết quả trọng tài lao động có hiệu lực ngay, doanh nghiệp không được kiện lại ra tòa về việc đó. |
-| Tỷ lệ kết hôn thô, tỷ lệ ly hôn thô | Số cặp đăng ký kết hôn, đăng ký ly hôn trong năm tính trên 1.000 dân. Còn một chỉ số khác là tỷ lệ ly hôn/kết hôn (số cặp ly hôn chia số cặp kết hôn trong năm), không phải hai chỉ số trên; đừng lẫn. |
 | AED | Máy khử rung tim tự động. Hộp cấp cứu màu đỏ hoặc vàng ở nơi công cộng; bật máy rồi làm theo hướng dẫn bằng giọng nói, máy tự quyết định có cần sốc điện hay không. |
-| CPR | Hồi sinh tim phổi. Khi tim ngừng đập, ấn mạnh lên ngực để máu tiếp tục lưu thông. |
-| Chứng nhận 3C | Chứng nhận sản phẩm bắt buộc của Trung Quốc. Sản phẩm thuộc danh mục mà không có dấu này thì không được sản xuất, không được bán. |
-| Đăng ký ICP | Thủ tục đăng ký với hệ thống của Bộ Công nghiệp và Công nghệ thông tin Trung Quốc trước khi đưa website hoặc ứng dụng lên mạng. |
-| Bảo vệ an ninh mạng theo cấp | Hệ thống phân cấp mức bảo vệ an ninh mạng: hệ thống càng quan trọng thì cấp càng cao, yêu cầu biện pháp an ninh càng nhiều. |
+| CPR | Hồi sức tim phổi (ép tim ngoài lồng ngực và thổi ngạt). Khi tim ngừng đập, ép mạnh lên ngực để máu tiếp tục lưu thông. |
 | GPL | Một loại giấy phép mã nguồn mở. Sản phẩm tạo ra từ mã loại này thường phải công khai cả mã nguồn của mình khi phát hành. |
-| Hạn chế cạnh tranh | Thỏa thuận với công ty: sau khi nghỉ việc, trong một thời gian không làm cho đối thủ cùng ngành. Trong thời gian đó công ty phải trả tiền bù hằng tháng, tối đa 2 năm. |
-| Vốn cam kết góp | Số tiền cam kết góp khi đăng ký thành lập công ty. Đã cam kết thì phải thực sự góp trong thời hạn luật định, không phải chỉ ghi con số cho đẹp. |
-| Đặt cọc và tiền trả trước | Hai từ na ná nhau nhưng hiệu lực khác hẳn: «đặt cọc» có chế tài, bên nhận cọc mà đổi ý phải trả gấp đôi, mức tối đa 20% giá trị hợp đồng; «tiền trả trước» chỉ là trả trước, đổi ý không có chế tài đó. |
-| Sơ thẩm 6 tháng theo luật | Sách nói thời hạn luật định dành cho tòa, không phải thời gian thực tế phải chờ. Vụ án dân sự sơ thẩm theo thủ tục thông thường: tòa phải xử xong trong 6 tháng kể từ ngày thụ lý, có thể gia hạn khi có tình huống đặc biệt. Thủ tục rút gọn là 3 tháng. Thời gian giám định, thông báo công khai không tính vào đó, nên thực tế thường lâu hơn. |
+| Tỷ lệ kết hôn thô, tỷ lệ ly hôn thô | Số cặp đăng ký kết hôn, đăng ký ly hôn trong năm tính trên 1.000 dân. Khác với tỷ lệ ly hôn/kết hôn trong năm. |
+| Sơ thẩm 4 tháng (BLTTDS 2015) | Thời hạn chuẩn bị xét xử sơ thẩm tại Việt Nam theo Điều 203 BLTTDS 2015: vụ án dân sự, hôn nhân và gia đình tối đa 4 tháng (gia hạn tối đa 2 tháng nếu phức tạp); vụ án lao động và kinh doanh, thương mại tối đa 2 tháng (gia hạn tối đa 1 tháng); thủ tục rút gọn là 1 tháng (Điều 318). Không tính thời gian giám định, định giá, ủy thác tư pháp. |
+| TAND khu vực | Tòa án nhân dân cấp sơ thẩm mới tại Việt Nam theo Luật Tổ chức TAND sửa đổi 81/2025/QH15 (thay thế mô hình TAND cấp huyện từ 01/07/2025). |
+| 3 cấp chuyên môn BHYT | Cấp ban đầu, Cấp cơ bản và Cấp chuyên sâu theo Luật Khám bệnh, chữa bệnh 15/2023/QH15 và Luật BHYT 51/2024/QH15 (thay 4 tuyến xã/huyện/tỉnh/trung ương cũ). |
+| VNeID mức độ 2 | Tài khoản định danh điện tử mức độ 2 do Bộ Công an cấp, có giá trị xuất trình thay thẻ BHYT giấy, giấy phép lái xe và thực hiện dịch vụ công trực tuyến. |
+| LPR / 3C / ICP *(đối chiếu TQ)* | Thuật ngữ nguyên tác Trung Quốc (lãi suất cho vay cơ sở LPR, chứng nhận sản phẩm 3C, đăng ký website ICP) được giữ lại trong phần đối chiếu của các mục «Cảnh báo khác biệt PL Việt Nam» để người đọc nhận diện điểm khác biệt. |
 
-## Vài đơn vị và cách viết riêng của sách
+## Vài đơn vị, ký hiệu và phạm vi của bản tiếng Việt
 
-- **tệ**: nhân dân tệ (CNY). Sách giữ đơn vị gốc, không quy đổi sang đồng.
-- **vạn**: 10.000. Nguyên tác dùng `万`; bản dịch đã đổi sang cách viết Việt Nam, ví dụ «340 vạn» thành «3.400.000».
-- **Số thập phân** viết theo cách Việt Nam: dấu phẩy ngăn phần thập phân (0,65), dấu chấm ngăn hàng nghìn (248.099). Giá trị không đổi so với nguyên tác.
+- **đồng (VND) và tệ (CNY)**: Các mục đã quy đổi sang pháp luật Việt Nam dùng **đồng (VND)** theo mức quy định tại mốc 11/2026; các mục phổ quát hoặc đoạn đối chiếu nguyên tác giữ nguyên **tệ (CNY)** hoặc **vạn** đã đổi sang số đầy đủ (ví dụ 3.400.000).
+- **Số thập phân** viết theo chuẩn Việt Nam: dấu phẩy ngăn phần thập phân (0,65), dấu chấm ngăn hàng nghìn (248.099).
 - **Năm-bao**: xem mục «Năm-bao thuốc» ở trên.
-- **Điều, khoản, điểm** là cách gọi các phần của văn bản pháp luật Trung Quốc, không tương ứng một-một với cách gọi trong văn bản pháp luật Việt Nam.
-- **「Chỉ áp dụng ở Trung Quốc」**: ghi chú của người dịch, cho biết nội dung mục đó gắn với pháp luật hoặc thủ tục của Trung Quốc đại lục.
+- **Mức chứng cứ (A / B / C)** và **Nhãn phạm vi**: Các mục có quy đổi pháp luật ghi rõ phạm vi áp dụng ở đầu phần «Ghi chú»: «Pháp luật Việt Nam (mốc 11/2026):», «Cảnh báo khác biệt PL Việt Nam (mốc 11/2026):», hoặc «Chỉ áp dụng ở Trung Quốc:» (339 trên 772 mục mở đầu bằng một trong ba nhãn này; các mục còn lại mở đầu bằng nội dung khác).
+
+- **Bảng quy đổi tệ → đồng (chỉ để nhẩm nhanh):** tỉ giá bán ra của Vietcombank ngày 27/11/2026 là 1 tệ ≈ 3.939 đồng.
+
+| Tệ | ≈ Đồng |
+|---|---|
+| 1 | 4.000 |
+| 10 | 39.000 |
+| 50 | 197.000 |
+| 100 | 394.000 |
+| 500 | 1.970.000 |
+| 1.000 | 3.939.000 |
+| 10.000 | 39.391.000 |
+
+Giá tệ trong sách là giá thị trường Trung Quốc, chỉ để ước lượng độ lớn; giá bán cùng món tại Việt Nam có thể khác đáng kể. Bảng này chỉ để nhẩm nhanh, không dùng để suy ra mức phạt, trợ cấp hay phí theo quy định Việt Nam.

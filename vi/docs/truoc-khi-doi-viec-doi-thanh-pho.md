@@ -1,8 +1,7 @@
 [← Về mục lục](../README.md)
 
 # Trước khi đổi việc, đổi thành phố: mấy cuốn sổ phải tính và mấy thủ tục phải làm
-
-Chỉ áp dụng ở Trung Quốc: toàn bộ thủ tục, cơ quan, con số và căn cứ pháp lý trong bài là của Trung Quốc đại lục.
+<!-- pham-vi: phap-ly=vn moc-pl=2026-11 -->
 
 Những việc mà đổi việc và đổi thành phố kéo theo nằm rải ở phần 2, 4, 5, 7, 11, 15, 19 và vài phần khác của sách. Dưới đây, bài này xếp chúng thành bốn cuốn sổ để bạn đối chiếu trước khi quyết định: sức khỏe, người và quan hệ, thời gian, tiền. Tiếp theo, bài xếp theo thứ tự thời gian những thủ tục phải làm trước khi đi, lúc nhận việc và sau khi chuyển tới nơi mới. Mỗi mục chỉ ghi cần đối chiếu điều gì và làm gì. Con số cùng căn cứ nằm ở mục được nhắc ngay trước dấu ngoặc đơn. Đi hay ở, đi đâu là việc bạn tự tính, bài này không kết luận thay bạn. Người bị công ty cắt giảm nhân sự thì làm theo bài dài [Bị cắt giảm nhân sự rồi, làm gì trước](../docs/bi-cat-giam-roi-lam-gi-truoc.md).
 
@@ -10,8 +9,8 @@ Những việc mà đổi việc và đổi thành phố kéo theo nằm rải �
 
 1. Nếu vị trí mới phải làm ca đêm, bạn tính theo số năm. Cứ thêm 5 năm làm ca đêm thì bệnh tim mạch tăng thêm khoảng 7%. Bạn đưa khoản này vào ngay lúc chọn việc, mà không tốn gì. Xem mục 39 phần 2 (làm ca đêm càng lâu thì nguy cơ tim mạch càng cao).
 2. Bạn hỏi rõ mỗi tuần thực tế phải làm bao nhiêu giờ. Tuần làm 70 giờ và tuần làm 56 giờ cho ra lượng việc gần như nhau. Xem mục 13 phần 3 (đừng một mực tăng giờ làm mỗi tuần).
-3. Nếu vị trí phải tiếp xúc với bụi, tiếng ồn hoặc hóa chất, lúc phỏng vấn bạn hỏi ba câu: có nguy hại nghề nghiệp hay không, hợp đồng có ghi khoản đó hay không, và ai trả tiền khám sức khỏe trước khi vào làm. Xem mục 9 phần 19 (trước khi vào vị trí có bụi, tiếng ồn, hóa chất).
-4. Ba lần khám sức khỏe nghề nghiệp ở nơi làm mới, gồm trước khi vào làm, trong thời gian làm và khi rời việc, đều do đơn vị sắp xếp và trả tiền. Xem mục 9 phần 19 (ba lần khám sức khỏe nghề nghiệp do đơn vị sắp xếp và trả tiền).
+3. Nếu vị trí phải tiếp xúc với bụi, tiếng ồn, hóa chất hoặc yếu tố nặng nhọc, độc hại, lúc phỏng vấn bạn hỏi rõ: công việc có yếu tố nguy hiểm, có hại hay không, hợp đồng có ghi nhận chế độ bảo hộ hay không, và đơn vị có tổ chức khám sức khỏe trước khi bố trí việc làm hay không. Xem mục 9 phần 19.
+4. Theo Luật An toàn, vệ sinh lao động 2015, người sử dụng lao động phải trả chi phí khám sức khỏe trước khi bố trí công việc nặng nhọc, độc hại, khám sức khỏe định kỳ hằng năm và khám phát hiện bệnh nghề nghiệp cho người lao động. Xem mục 9 phần 19.
 
 ## Trước khi quyết định: sổ quan hệ con người
 
@@ -31,68 +30,64 @@ Những việc mà đổi việc và đổi thành phố kéo theo nằm rải �
 ## Trước khi quyết định: sổ tiền
 
 1. Nếu bạn nghỉ việc khi chưa chốt được việc tiếp theo, trước hết hãy xem trong tay có khoản dự phòng bằng 3 đến 6 tháng sinh hoạt phí hay chưa. Xem mục 27 phần 5 (khoản dự phòng 3 đến 6 tháng sinh hoạt phí).
-2. Bạn đừng lấy chuyện «trên mạng nói lương cao» làm bằng chứng rằng nghề đó đang thiếu người. Hãy tra danh mục nghề khan hiếm và danh mục trợ cấp của thành phố bạn định tới. Xem mục 12 phần 23 (danh mục nghề khan hiếm và danh mục trợ cấp).
-3. Trong mức tiêu dùng bình quân đầu người của cả nước năm 2025, tiền ăn chiếm 29,3% và tiền ở chiếm 21,7%. Khi tìm việc, bạn hỏi rõ vị trí có bao ăn ở hay không; vị trí bao ăn ở thì coi như xóa đi hai khoản lớn này. Xem mục 17 phần 7 (ép tiền ở và tiền ăn xuống mức thấp nhất).
-4. Nếu bạn định không vào làm ở đơn vị nào mà làm việc linh hoạt, bạn phải tự đóng toàn bộ bảo hiểm hưu trí và bảo hiểm y tế. Tính theo mức lương căn cứ đóng bảo hiểm của địa phương thì mỗi tháng hơn một nghìn tệ (nhân dân tệ). Xem mục 11 phần 31 (không vào đơn vị tức là làm việc linh hoạt).
+2. Bạn đừng lấy chuyện «trên mạng nói lương cao» làm bằng chứng rằng nghề đó đang thiếu người. Hãy tra Bản tin thị trường lao động và số liệu thu nhập thực tế của địa phương bạn định tới. Xem mục 12 phần 23 (Bản tin thị trường lao động và số liệu thu nhập thực tế của địa phương).
+3. Trong mức tiêu dùng bình quân đầu người của Trung Quốc năm 2025, tiền ăn chiếm 29,3% và tiền ở chiếm 21,7%. Khi tìm việc, bạn hỏi rõ vị trí có bao ăn ở hay không; vị trí bao ăn ở thì coi như xóa đi hai khoản lớn này. Xem mục 17 phần 7 (ép tiền ở và tiền ăn xuống mức thấp nhất).
+4. Nếu bạn định làm việc tự do không ký hợp đồng lao động với đơn vị nào, bạn tự tham gia bảo hiểm xã hội tự nguyện và bảo hiểm y tế hộ gia đình (mức đóng tính theo chuẩn nghèo nông thôn hoặc mức tham chiếu từng thời kỳ tại Việt Nam). Xem mục 11 phần 31.
 5. Nếu bạn muốn nghỉ việc để quay lại đi học, hãy tính việc này như một bài toán. Một bên là mấy năm lương kiếm sớm, bên kia là chênh lệch thu nhập hằng năm trong mấy chục năm sau. Xem mục 6 phần 23 (đưa chuyện đi học hay đi làm thành một bài toán).
-6. Nếu bạn đi vì công ty nợ lương hoặc không đóng bảo hiểm xã hội, thì dù chính bạn đề nghị nghỉ, bạn vẫn có thể được bồi thường kinh tế. Bạn đừng ký giấy «tự nguyện xin nghỉ vì lý do cá nhân». Xem mục 7 phần 19 (đừng ký giấy «tự nguyện xin nghỉ vì lý do cá nhân»).
+6. Nếu bạn nghỉ vì công ty nợ lương hoặc ngược đãi, bạn có quyền đơn phương chấm dứt hợp đồng lao động không cần báo trước (khoản 2 Điều 35 Bộ luật Lao động 2019) và vẫn được hưởng trợ cấp thôi việc cho thời gian chưa đóng bảo hiểm thất nghiệp. Đừng ký giấy «tự nguyện xin nghỉ vì lý do cá nhân» khi thực tế do lỗi của công ty. Xem mục 7 phần 19.
 
 ## Trước khi nộp đơn xin nghỉ việc
 
-1. Nếu bạn từng ký thỏa thuận hạn chế cạnh tranh, trước hết hãy xem nó có ràng buộc được bạn hay không. Thỏa thuận này chỉ ràng buộc được người quản lý cấp cao, nhân viên kỹ thuật cấp cao và người có nghĩa vụ giữ bí mật, thời hạn dài nhất 2 năm. Xem mục 12 phần 11 (đã ký thỏa thuận hạn chế cạnh tranh).
-2. Trong thời gian bị hạn chế cạnh tranh, công ty phải trả tiền bù hằng tháng. Nếu hai bên không thỏa thuận con số, công ty trả bằng 30% lương bình quân của 12 tháng trước khi bạn nghỉ việc. Xem mục 12 phần 11 (đã ký thỏa thuận hạn chế cạnh tranh).
-3. Nếu thỏa thuận có hiệu lực, công ty cũng đã trả tiền hằng tháng đầy đủ mà bạn vẫn sang làm cho đối thủ, bạn phải nộp tiền vi phạm hợp đồng. Xem mục 12 phần 11 (đã ký thỏa thuận hạn chế cạnh tranh).
-4. Số ngày phép năm chưa nghỉ, khi rời việc, công ty quy đổi theo thời gian bạn đã làm trong năm đó rồi thanh toán hết. Bạn đừng ký tờ «tự nguyện từ bỏ phép năm». Xem mục 2 phần 19 (phép năm tính theo thâm niên cộng dồn).
-5. Tiền làm thêm giờ còn nợ thì bạn tính cho xong cùng lúc. Đơn yêu cầu trọng tài lao động về tiền lương và tiền làm thêm giờ phải nộp trong vòng 1 năm sau khi bạn nghỉ việc. Xem mục 1 phần 19 (tiền làm thêm giờ) và mục 19 phần 8 (trọng tài lao động 1 năm).
+1. Nếu bạn từng ký thỏa thuận bảo mật hoặc không cạnh tranh liên quan đến bí mật kinh doanh, bí mật công nghệ (khoản 2 Điều 21 Bộ luật Lao động 2019), hãy xem kỹ phạm vi, thời hạn và mức bồi thường trước khi nhận việc mới. Việt Nam không áp trần 2 năm hay mức bù 30% lương như Trung Quốc. Xem mục 12 phần 11 và mục 22 phần 19.
+2. Ngoài thỏa thuận bảo mật, nếu bạn từng được công ty cho đi đào tạo nghề theo hợp đồng đào tạo có cam kết thời gian làm việc mà nghỉ trước hạn thì có thể phải hoàn trả chi phí đào tạo (Điều 62 Bộ luật Lao động 2019). Xem mục 22 phần 19.
+3. Khi nghỉ việc, hãy nhớ báo trước đúng thời hạn luật định (45 ngày, 30 ngày hoặc 03 ngày làm việc tùy loại hợp đồng) để không bị coi là đơn phương chấm dứt hợp đồng trái luật và phải bồi thường (Điều 40 Bộ luật Lao động 2019).
+4. Số ngày phép năm chưa nghỉ hết, khi thôi việc hoặc bị mất việc làm, công ty phải thanh toán tiền lương cho những ngày chưa nghỉ (mức 100% tiền lương theo Điều 113 Bộ luật Lao động 2019). Xem mục 2 phần 19.
+5. Tiền làm thêm giờ còn nợ thì bạn tính cho xong cùng lúc. Thời hiệu yêu cầu Hòa giải viên lao động là 06 tháng và thời hiệu khởi kiện tại Tòa án nhân dân khu vực là 01 năm kể từ ngày quyền lợi bị vi phạm (Điều 190 Bộ luật Lao động 2019). Xem mục 1 phần 19 và mục 19 phần 8.
 6. Trước khi trả máy tính và tài khoản, bạn lưu lại phiếu lương, bảng chấm công, hợp đồng lao động, hồ sơ bảo hiểm xã hội và tin nhắn. Xem mục 8 phần 19 (lưu lại trước khi rời việc).
 7. Với cuộc nói chuyện có thể khiến hai bên trở mặt, bạn cứ bật ghi âm. Cuộc nói chuyện mà chính bạn tham gia thì không cần xin phép bên kia trước. Xem mục 41 phần 8 (cứ bật ghi âm).
 
 ## Những ngày rời nơi làm cũ
 
-1. Bạn yêu cầu đơn vị cấp giấy xác nhận nghỉ việc, ghi rõ thời hạn hợp đồng, ngày nghỉ việc, vị trí công việc và số năm bạn đã làm ở đó. Đơn vị còn phải chuyển hồ sơ nhân sự và quan hệ bảo hiểm xã hội của bạn đi trong 15 ngày. Xem mục 17 phần 19 (giấy xác nhận nghỉ việc).
-2. Giấy xác nhận nghỉ việc là căn cứ bằng văn bản cho thấy bạn đã chấm dứt hợp đồng với đơn vị cũ. Nếu đơn vị mới tuyển người chưa chấm dứt hợp đồng và gây thiệt hại cho đơn vị cũ, đơn vị mới phải bồi thường liên đới. Xem mục 17 phần 19 (giấy xác nhận nghỉ việc).
+1. Bạn yêu cầu đơn vị hoàn tất thủ tục xác nhận thời gian đóng bảo hiểm xã hội, bảo hiểm thất nghiệp, trả lại bản chính giấy tờ đã giữ và cấp quyết định hoặc thông báo chấm dứt hợp đồng lao động (Điều 48 Bộ luật Lao động 2019). Xem mục 17 phần 19.
+2. Quyết định thôi việc hoặc thông báo chấm dứt hợp đồng là căn cứ pháp lý chứng minh bạn đã kết thúc quan hệ lao động với đơn vị cũ để làm thủ tục nhận việc ở nơi mới và đăng ký bảo hiểm thất nghiệp. Xem mục 17 phần 19.
 3. Bạn bàn giao sạch quyền sử dụng tài khoản, không xóa dữ liệu, không đổi mật khẩu, kể cả khi công ty còn nợ tiền bạn. Xem mục 6 phần 11 (bàn giao sạch quyền sử dụng tài khoản).
 4. Mã nguồn, danh sách khách hàng và tài liệu kỹ thuật của công ty thì bạn không mang đi, cũng không tải lên kho lưu trữ trực tuyến cá nhân. Xem mục 7 phần 11 (không mang theo mã nguồn).
-5. Nếu bạn làm vị trí có bụi, tiếng ồn, hóa chất, trước khi đi hãy khám sức khỏe lúc rời việc, rồi xin một bản sao hồ sơ theo dõi sức khỏe nghề nghiệp. Chưa khám lúc rời việc thì đơn vị không được chấm dứt hợp đồng với bạn. Xem mục 9 phần 19 (khám sức khỏe nghề nghiệp).
-6. Nếu bạn nhận khoản bồi thường một lần khi chấm dứt hợp đồng, trước hết hãy xem thuế thu nhập cá nhân. Phần nằm trong mức 3 lần tiền lương bình quân của người lao động địa phương năm trước thì được miễn thuế. Xem mục 18 phần 19 (nhận bồi thường nghỉ việc thì xem thuế trước).
-7. Nếu giữa hai công việc bạn phải nghỉ một quãng, mà không phải do bạn tự xin nghỉ, hãy đi đăng ký thất nghiệp và nhận tiền bảo hiểm thất nghiệp. Bạn phải đóng đủ 1 năm mới được nhận. Xem mục 1 phần 7 (tiền bảo hiểm thất nghiệp).
+5. Nếu bạn làm vị trí có bụi, tiếng ồn, hóa chất hoặc yếu tố độc hại, trước khi rời đi hãy yêu cầu đơn vị cung cấp bản sao hồ sơ sức khỏe, kết quả khám phát hiện bệnh nghề nghiệp (nếu có) để làm căn cứ đối chiếu về sau. Xem mục 9 phần 19.
+6. Nếu bạn nhận trợ cấp thôi việc hoặc trợ cấp mất việc làm theo quy định của Bộ luật Lao động 2019 và Luật Bảo hiểm xã hội, khoản trợ cấp đúng mức luật định được miễn thuế thu nhập cá nhân; phần chi trả thêm ngoài mức quy định mới phải tính thuế thu nhập cá nhân. Xem mục 18 phần 19.
+7. Nếu giữa hai công việc bạn phải nghỉ một quãng (không do đơn phương chấm dứt trái luật), hãy nộp hồ sơ hưởng trợ cấp thất nghiệp trong vòng 03 tháng tại Trung tâm Dịch vụ việc làm (Sở Nội vụ) hoặc qua Cổng Dịch vụ công Quốc gia theo Luật Việc làm số 74/2025/QH15 (điều kiện là đã đóng đủ 12 tháng trở lên trong 24 tháng trước khi nghỉ). Xem mục 1 phần 7 (thất nghiệp thì nộp đơn xin tiền bảo hiểm thất nghiệp).
 8. Trong quãng nghỉ đó, bạn cố định giờ giấc sinh hoạt, dậy đúng giờ và xếp việc tìm việc vào một lịch cố định. Xem mục 3 phần 29 (mất việc rồi thì cố định nếp sinh hoạt trước).
 
 ## Khi ký hợp đồng ở nơi làm mới
 
 1. Bạn đọc giấy tờ nhận việc từ đầu đến cuối, chỗ nào không hiểu thì hỏi ngay tại chỗ, rồi chụp ảnh giữ lại. Xem mục 17 phần 8 (trước khi ký thì đọc hết tờ giấy).
-2. Bạn đối chiếu lại thời gian thử việc. Hợp đồng từ 1 năm trở xuống thì thử việc tối đa 1 tháng, hợp đồng từ 1 đến 3 năm thì tối đa 2 tháng, hợp đồng từ 3 năm trở lên thì tối đa 6 tháng. Xem mục 3 phần 19 (thử việc có mức trần do luật định).
-3. Lương thử việc không được thấp hơn mức lương bậc thấp nhất của cùng vị trí hoặc 80% lương ghi trong hợp đồng, cũng không được thấp hơn mức lương tối thiểu của địa phương. Cùng một công ty chỉ được thử việc bạn một lần. Xem mục 3 phần 19 (thử việc có mức trần do luật định).
-4. Bảo hiểm xã hội đóng từ ngày đầu tiên bạn đi làm, không liên quan đến việc có thử việc hay không. Xem mục 3 phần 19 (thử việc có mức trần do luật định).
-5. Nếu bạn viết mã hoặc làm thiết kế, hãy đọc kỹ điều khoản sở hữu trí tuệ trong hợp đồng. Phần mềm viết chủ yếu bằng thiết bị, mạng nội bộ hoặc dữ liệu nghiệp vụ của công ty và do công ty chịu trách nhiệm thì quyền tác giả thuộc về công ty. Xem mục 13 phần 11 (mã viết bằng nguồn lực của công ty thì thuộc công ty).
-6. Nếu đơn vị mới yêu cầu bạn ký thỏa thuận hạn chế cạnh tranh ngay trong thời gian đang làm, thì dù công ty không trả thêm tiền, thỏa thuận vẫn có hiệu lực. Xem mục 12 phần 11 (đã ký thỏa thuận hạn chế cạnh tranh).
+2. Bạn đối chiếu lại thời gian thử việc theo Điều 25 Bộ luật Lao động 2019: tối đa 180 ngày với công việc của người quản lý doanh nghiệp; tối đa 60 ngày với chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên; tối đa 30 ngày với trình độ trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ; tối đa 06 ngày làm việc với công việc khác. Không áp dụng thử việc đối với hợp đồng dưới 01 tháng. Xem mục 3 phần 19.
+3. Lương thử việc ít nhất phải bằng 85% mức lương của công việc đó (không phải 80% như Trung Quốc) và không được thấp hơn mức lương tối thiểu vùng theo Nghị định 293/2025/NĐ-CP; chỉ được thử việc 01 lần đối với một công việc. Xem mục 3 phần 19.
+4. Khi ký hợp đồng lao động có thời hạn từ đủ 01 tháng trở lên (kể cả khi gộp thời gian thử việc trong hợp đồng lao động), đơn vị phải đóng bảo hiểm xã hội bắt buộc cho bạn. Xem mục 3 phần 19.
+5. Nếu bạn viết mã hoặc làm thiết kế, hãy đọc kỹ điều khoản sở hữu trí tuệ trong hợp đồng. Theo Luật Sở hữu trí tuệ, quyền tài sản đối với tác phẩm hoặc sáng chế tạo ra trong quá trình thực hiện nhiệm vụ được giao thuộc về tổ chức giao việc (trừ khi có thỏa thuận khác). Xem mục 13 phần 11.
+6. Nếu đơn vị mới yêu cầu ký thỏa thuận bảo mật hoặc không cạnh tranh liên quan đến bí mật kinh doanh, bí mật công nghệ (khoản 2 Điều 21 Bộ luật Lao động 2019), hãy đọc kỹ phạm vi và mức bồi thường trước khi ký. Xem mục 12 phần 11 và mục 22 phần 19.
 
 ## Tìm chỗ ở tại thành phố mới
 
 1. Khi chọn chỗ ở, bạn tính cả mảng xanh quanh đó, và khoản này không tốn tiền. Đừng hiểu thành cứ đi công viên là sống lâu hơn. Xem mục 10 phần 22 (tính cả mảng xanh quanh chỗ ở).
 2. Tiền đặt cọc bao nhiêu, khi nào trả lại, trường hợp nào được trừ, bạn yêu cầu ghi hết vào hợp đồng trước khi ký. Xem mục 1 phần 15 (số tiền đặt cọc, thời điểm trả lại và các trường hợp bị trừ).
-3. Trước khi ký, bạn đến trung tâm đăng ký bất động sản tra quyền sở hữu và tình trạng thế chấp. Mọi khoản tiền đều chuyển khoản, nội dung chuyển khoản ghi rõ tiền thuê nhà nào, của tháng nào. Xem mục 6 phần 15 (đối chiếu giấy chứng nhận quyền sở hữu và tình trạng thế chấp).
-4. Tiền thuê và tiền đặt cọc thì bạn trả thẳng cho chủ nhà, không qua tay môi giới. Xem mục 3 phần 15 (môi giới không được thu hộ, trả hộ tiền thuê và tiền đặt cọc).
-5. Nếu bạn thuê căn hộ thuộc loại cho thuê dài hạn, trước hết hãy tra xem bên cho thuê có công bố tài khoản giám sát vốn hay không, đừng ham rẻ mà trả một lần cả năm. Xem mục 4 phần 15 (tài khoản giám sát vốn).
-6. Bạn đừng thuê nhà ngăn phòng. Bếp, nhà vệ sinh, ban công và hầm chứa đồ không được dùng để ở. Xem mục 8 phần 15 (đừng thuê nhà ngăn phòng).
-7. Nhà bị bán trong thời hạn thuê thì hợp đồng thuê vẫn có hiệu lực, bạn không phải dọn đi. Xem mục 5 phần 15 (hợp đồng thuê vẫn có hiệu lực).
-8. Nếu chủ nhà cắt nước, cắt điện, thay khóa hoặc đến tận nơi đe dọa để đuổi bạn, trước hết bạn báo cảnh sát để giữ lại biên bản ghi việc cảnh sát đã đến hiện trường. Xem mục 2 phần 15 (báo cảnh sát giữ chứng cứ trước).
-9. Tiền trong quỹ dự trữ nhà ở rút ra được để trả tiền thuê. Bạn nộp đơn xong thì trung tâm quỹ phải trả lời trong 3 ngày. Xem mục 3 phần 5 (quỹ dự trữ nhà ở không chỉ để mua nhà).
-10. Người từ nơi khác đến phải có việc làm ổn định ở địa phương đủ số năm quy định mới được nộp đơn xin nhà ở xã hội cho thuê. Xếp hàng không mất tiền, đăng ký sớm thì tới lượt sớm. Xem mục 16 phần 7 (khó khăn về nhà ở thì xếp hàng nhà ở xã hội cho thuê trước).
-11. Nếu bạn mua nhà cũ ở thành phố mới mà để môi giới thu hộ tiền mua nhà, môi giới phải nhận qua tài khoản tiền gửi chuyên dụng cho vốn giao dịch do chính họ mở tại ngân hàng. Xem mục 7 phần 15 (tài khoản tiền gửi chuyên dụng cho vốn giao dịch).
-12. Nếu bạn có hộ khẩu thành thị và muốn về nông thôn ở lâu dài, hãy chỉ thuê nhà của nông dân, mỗi lần ký dài nhất 20 năm. Đừng mua đất làm nhà ở nông thôn và nhà xây trên đất đó. Xem mục 9 phần 15 (chỉ thuê nhà nông dân).
+3. Trước khi ký hợp đồng thuê hoặc mua, bạn kiểm tra Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất (sổ hồng/sổ đỏ) và tình trạng thế chấp; chuyển khoản tiền thuê, tiền cọc có ghi rõ nội dung. Xem mục 6 phần 15.
+4. Tiền thuê và tiền đặt cọc thì bạn trả thẳng cho chủ nhà (hoặc người được ủy quyền hợp pháp có văn bản), hạn chế giao tiền mặt qua môi giới. Xem mục 3 phần 15.
+5. Khi thuê nhà dài hạn, tránh ham rẻ mà đóng một lần cả năm nếu chưa kiểm chứng rõ tư cách pháp lý của bên cho thuê. Xem mục 4 phần 15.
+6. Đừng thuê phòng trọ cơi nới chật hẹp, thiếu lối thoát hiểm hoặc không bảo đảm an toàn phòng cháy chữa cháy. Xem mục 8 phần 15.
+7. Nhà bị bán trong thời hạn thuê thì bên mua vẫn phải tôn trọng hợp đồng thuê đang còn hiệu lực theo thỏa thuận/quy định của Luật Nhà ở và Bộ luật Dân sự 2015. Xem mục 5 phần 15.
+8. Nếu chủ nhà cắt nước, cắt điện, thay khóa hoặc đến tận nơi đe dọa để đuổi bạn trái hợp đồng, bạn gọi 113 hoặc trình báo Công an cấp xã/phường để lập biên bản giữ chứng cứ. Xem mục 2 phần 15.
+9. Kiểm tra xem địa phương có chính sách hỗ trợ nhà ở xã hội hoặc cho vay ưu đãi mua, thuê mua nhà ở xã hội qua Ngân hàng Chính sách xã hội hay không (theo Luật Nhà ở 2023). Xem mục 3 phần 5 và mục 16 phần 7.
+10. Khi mua nhà ở thành phố mới, giao dịch chuyển nhượng phải lập hợp đồng công chứng và đăng ký biến động tại Văn phòng đăng ký đất đai; thanh toán qua ngân hàng, không giao tiền mua nhà cho môi giới giữ hộ. Xem mục 7 phần 15.
+11. Nếu muốn về vùng ven hoặc nông thôn sinh sống, kiểm tra kỹ loại đất (đất ở hay đất nông nghiệp) và quy hoạch trước khi mua hoặc thuê dài hạn; không mua đất nông nghiệp chưa chuyển mục đích hoặc nhà xây không phép. Xem mục 9 phần 15.
 
 ## Sau khi chuyển tới: bảo hiểm xã hội, bảo hiểm y tế và khám bệnh
 
-1. Khi bạn đổi nơi làm việc, quan hệ hưu trí đi theo bạn và số năm đóng tiếp tục cộng dồn. Có đứt quãng thì số năm đã đóng cũng không bị xóa về không. Xem mục 18 phần 7 (bảo hiểm xã hội đứt đóng thì đừng hoảng).
-2. Sau khi bạn đã tham gia và đóng phí ở nơi mới, đơn vị mới hoặc chính bạn nộp đơn lên nơi tham gia mới để chuyển quan hệ hưu trí và bảo hiểm y tế sang. Xem mục 19 phần 19 (chuyển quan hệ hưu trí và bảo hiểm y tế).
-3. Chưa tới tuổi nhận lương hưu thì bạn không được làm thủ tục rút bảo hiểm để lấy tiền ra. Xem mục 19 phần 19 (đừng làm thủ tục rút bảo hiểm).
-4. Nếu bảo hiểm y tế của người lao động bị đứt đóng quá 3 tháng, ở nơi mới bạn có thể phải chờ tối đa 6 tháng mới được thanh toán, nên đừng để quãng trống kéo quá dài. Xem mục 19 phần 19 (chuyển quan hệ hưu trí và bảo hiểm y tế sang nơi tham gia mới).
-5. Nếu bạn chuyển sang tỉnh khác mà không phải tỉnh có hộ khẩu của bạn, lại thêm nam đã đủ 50 tuổi và nữ đã đủ 40 tuổi, thì quan hệ hưu trí sẽ ở lại nơi tham gia cũ. Nơi mới chỉ mở một tài khoản tạm. Xem mục 19 phần 19 (quan hệ hưu trí và bảo hiểm y tế).
-6. Việc đứt đóng chủ yếu ảnh hưởng tới những điều kiện đòi hỏi đóng liên tục ở địa phương, như mua nhà, nhập hộ khẩu và tích điểm. Quy tắc do mỗi nơi tự đặt, bạn tra ở thành phố mới. Xem mục 18 phần 7 (bảo hiểm xã hội đứt đóng thì đừng hoảng).
-7. Nếu bạn làm việc linh hoạt, bạn có thể tham gia bảo hiểm hưu trí và bảo hiểm y tế tại nơi làm việc, vì giới hạn về hộ khẩu đã được nới. Vài siêu đô thị vẫn đang nới dần, bạn hỏi ở địa phương. Xem mục 11 phần 31 (giới hạn hộ khẩu đã được nới).
-8. Nếu trong quãng giữa hai việc bạn phải tự đóng bảo hiểm y tế cư dân thì đừng để đứt. Đứt rồi đóng lại thì 3 tháng đi khám không được thanh toán. Xem mục 9 phần 7 (bảo hiểm y tế cư dân 400 tệ mỗi năm, đừng để đứt).
-9. Nếu bạn có bệnh mạn tính như tăng huyết áp hay đái tháo đường mà bảo hiểm y tế vẫn ở nơi tham gia cũ, bạn phải làm hai việc. Trước hết làm thủ tục công nhận bệnh mạn tính đặc thù điều trị ngoại trú tại nơi tham gia bảo hiểm, sau đó làm đăng ký khám chữa bệnh ngoại tỉnh. Xem mục 2 phần 16 (công nhận bệnh mạn tính đặc thù ngoại trú trước, rồi đăng ký ngoại tỉnh).
-10. «Đi khám tạm thời ở nơi khác» và «ở nơi khác dài hạn» là hai loại đăng ký khác nhau, mức thanh toán cũng khác nhau. Xem mục 4 phần 24 (trước khi khám ngoại tỉnh thì hỏi một câu ở địa phương).
-11. Trước khi đi, bạn tự lưu một bản bệnh án, phiếu xét nghiệm và phim chụp. Đổi bệnh viện hay tìm bác sĩ mới khám lại, tất cả đều dựa vào xấp tài liệu này. Xem mục 5 phần 24 (bệnh án, phiếu xét nghiệm và phim chụp tự lưu một bản).
-12. Nếu bạn đổi việc giữa năm, sang tháng 3 đến tháng 6 năm sau bạn làm một lần quyết toán thuế thu nhập cá nhân, thường sẽ được hoàn tiền. Xem mục 2 phần 5 (quyết toán thuế thu nhập cá nhân).
+1. Khi bạn đổi tỉnh, thành phố làm việc, quá trình đóng bảo hiểm xã hội được cộng dồn toàn quốc qua mã số bảo hiểm xã hội duy nhất trên VssID; có đứt quãng thì số năm đã đóng cũng không bị xóa về không. Xem mục 18 phần 7.
+2. Bạn không phải làm thủ tục xin chuyển quan hệ hưu trí hay bảo hiểm y tế giữa các tỉnh như Trung Quốc; chỉ cần đơn vị mới báo tăng lao động theo đúng mã số bảo hiểm xã hội của bạn (tra cứu qua VssID hoặc gọi 1900 9068). Xem mục 19 phần 19.
+3. Theo Điều 70 Luật Bảo hiểm xã hội số 41/2024/QH15 (hiệu lực từ ngày 01/07/2025), người mới bắt đầu tham gia bảo hiểm xã hội từ ngày 01/07/2025 trở đi không được rút bảo hiểm xã hội một lần theo diện thông thường; hiện chỉ cần đủ 15 năm đóng là đủ điều kiện hưởng lương hưu (Điều 64). Xem mục 19 phần 19 (đổi tỉnh làm việc không cần thủ tục chuyển quan hệ bảo hiểm).
+4. Theo Luật Bảo hiểm y tế sửa đổi số 51/2024/QH15 (hiệu lực từ ngày 01/07/2025), thẻ bảo hiểm y tế liên thông toàn quốc; thời gian gián đoạn không quá 03 tháng vẫn được tính liên tục để giữ quyền lợi tham gia 5 năm liên tục. Xem mục 19 phần 19.
+5. Nếu bạn làm việc tự do không ký hợp đồng lao động, bạn có thể đăng ký tham gia bảo hiểm xã hội tự nguyện và bảo hiểm y tế hộ gia đình tại nơi cư trú hoặc qua Cổng Dịch vụ công Quốc gia, không bị vướng rào cản hộ khẩu. Xem mục 11 phần 31.
+6. Trong quãng nghỉ giữa hai công việc, nếu chưa hưởng trợ cấp thất nghiệp, bạn nên mua ngay bảo hiểm y tế hộ gia đình để không bị gián đoạn quá 03 tháng. Xem mục 9 phần 7.
+7. Nếu bạn có bệnh mạn tính như tăng huyết áp hay tiểu đường, khi chuyển sang tỉnh mới, bạn mang hồ sơ bệnh án và làm thủ tục đăng ký nơi khám chữa bệnh ban đầu phù hợp (hoặc làm giấy chuyển cơ sở khám bệnh, chữa bệnh theo quy định của Luật Bảo hiểm y tế 51/2024/QH15). Xem mục 2 phần 16 và mục 4 phần 24 (đi khám ở tỉnh khác, kiểm tra cấp bệnh viện).
+8. Trước khi đi, bạn tự lưu một bản bệnh án, phiếu xét nghiệm và phim chụp (hoặc kiểm tra Sổ sức khỏe điện tử trên VNeID). Đổi bệnh viện hay tìm bác sĩ mới khám lại, tất cả đều dựa vào xấp tài liệu này. Xem mục 5 phần 24.
+9. Nếu bạn đổi việc giữa năm (có thu nhập từ hai nơi trở lên hoặc nộp thừa thuế), sang tháng 3 đến hết tháng 4 năm sau bạn tự làm quyết toán thuế thu nhập cá nhân qua ứng dụng eTax Mobile hoặc Cổng Thuế điện tử để được hoàn thuế nếu nộp thừa. Xem mục 2 phần 5.

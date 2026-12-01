@@ -11,9 +11,9 @@ Bản tiếng Việt: **Cẩm nang sống đáng giá — bản dịch tiếng V
 
 Bản dịch tiếng Việt kế thừa bản dịch cộng đồng của **chuanman2707** (CC BY 4.0), được đối chiếu lại với nguyên bản tiếng Trung, dịch bổ sung các mục mới, hiệu đính và thiết kế cho ấn bản này bởi **nhóm HowToLiveBetter-vi**.
 
-- Nguyên bản được dịch: bản tiếng Trung tại commit `{{COMMIT}}`.
-- Ngày dựng ấn bản: {{DATE}}.
-- Số mục: {{ENTRIES}}. Mức chứng cứ A: {{A}}; B: {{B}}; C: {{C}}. Số mục có ghi chú «còn tranh cãi»: {{DISPUTED}}.
+- Nguyên bản được dịch: bản tiếng Trung tại commit `f8cefdd`.
+- Ngày dựng ấn bản: 27/11/2026.
+- Số mục: 772. Mức chứng cứ A: 497; B: 223; C: 52. Số mục có ghi chú «còn tranh cãi»: 31.
 - Giấy phép: **Creative Commons Attribution 4.0 International (CC BY 4.0)**, <https://creativecommons.org/licenses/by/4.0/>.
 
 ## Ghi công
@@ -30,6 +30,6 @@ Nếu bạn sửa nội dung, hãy ghi rõ là đã sửa. Giấy phép CC BY 4.
 
 ## Miễn trừ
 
-Cuốn sách không phải là lời khuyên y khoa, tư vấn pháp lý, tư vấn tài chính hay chỉ dẫn đầu tư. Nội dung pháp luật và chính sách là của Trung Quốc đại lục và có thể đã thay đổi. Tác giả và nhóm dịch không chịu trách nhiệm cho bất kỳ thiệt hại nào phát sinh từ việc áp dụng nội dung trong sách. Khi liên quan đến sức khỏe, tiền bạc hoặc pháp luật, hãy hỏi bác sĩ, luật sư và cơ quan có thẩm quyền ở nơi bạn sống.
+Cuốn sách không phải là lời khuyên y khoa, tư vấn pháp lý, tư vấn tài chính hay chỉ dẫn đầu tư. Các nội dung pháp luật, chính sách và đầu số dịch vụ công trong ấn bản tiếng Việt đã được quy đổi và kiểm chứng theo pháp luật Việt Nam tại mốc 11/2026 (các chế định đặc thù của Trung Quốc đều được gắn nhãn riêng), tuy nhiên văn bản quy phạm pháp luật có thể tiếp tục được sửa đổi, bổ sung sau mốc này. Tác giả và nhóm biên tập không chịu trách nhiệm cho bất kỳ thiệt hại nào phát sinh từ việc áp dụng nội dung trong sách. Khi liên quan đến sức khỏe, tiền bạc hoặc pháp luật, hãy hỏi bác sĩ, luật sư và cơ quan có thẩm quyền ở nơi bạn sống.
 
 Bản dịch này là ấn bản không chính thức, không liên kết với nhà xuất bản của bản tiếng Trung.

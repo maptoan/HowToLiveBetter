@@ -221,3 +221,10 @@ Tên cơ quan, tên văn bản pháp luật trong cột `Nguồn` giữ nguyên 
 6. **「上头电子烟」** là «thuốc lá điện tử gây phê» — không dịch thành «thuốc lá điện tử phê» cụt nghĩa.
 7. Tiêu đề dài, nhiều mệnh đề: được phép rút gọn nhẹ nhưng phải giữ đủ điều kiện và đối tượng; không biến thành hai câu khẳng định khác nghĩa.
 8. Không dùng «cái gọi là» liên tục; không dùng «về phía cá nhân:» kiểu công văn.
+
+## 11. Quy tắc định dạng sau đợt hoàn thiện 7 nhóm (Quyết 15, Saint duyệt 27/11/2026)
+
+1. **«Nói dễ hiểu» không thêm dữ kiện mới.** Mọi số liệu, điều luật, mốc thời gian trong «Nói dễ hiểu» phải đã có trong «Lợi ích» hoặc «Ghi chú» của cùng mục; chỉ được diễn đạt lại bằng lời đời thường.
+2. **Cảnh báo khác biệt chế định đặt trong «Ghi chú», mở đầu bằng «Cảnh báo khác biệt PL Việt Nam (mốc …):».** Chỉ rủi ro hành vi (nguy hiểm, bị phạt, mất tiền) mới dùng nhãn «Cảnh báo:» trong «Nói dễ hiểu».
+3. **Không dùng nhãn «Lưu ý:» trong «Nói dễ hiểu».** Ngoại lệ duy nhất đã chốt: câu Lưu ý về đầu số 96110 ở mục chống lừa đảo qua điện thoại (giữ nguyên theo §3.2 đợt M28, đã ghi log).
+4. **Một dữ kiện chỉ xuất hiện một lần trong cùng một mục.** Nếu dữ kiện đã có trong «Ghi chú» thì không nhắc lại trong «Nói dễ hiểu» và ngược lại; khi cần nhắc lại, chỉ viết câu trỏ («xem Ghi chú») chứ không chép lại nội dung.

@@ -85,7 +85,7 @@ const cjk = s => (s.match(/[\u3400-\u9fff]/g) ?? []);
 
 const files = readdirSync(BOOK_ZH).filter(f => f.endsWith('.md')).sort();
 const report = { generatedAt: new Date().toISOString(), chapters: [], totals: {} };
-let tot = { zhEntries: 0, viEntries: 0, missing: 0, extra: 0, fieldMissing: 0, numMissing: 0, urlMissing: 0, cjkOutsideSource: 0, lowRatio: 0, highRatio: 0, sourceMismatch: 0, jargon: 0, introCjk: 0, titleCjk: 0 };
+let tot = { zhEntries: 0, viEntries: 0, missing: 0, extra: 0, fieldMissing: 0, numMissing: 0, urlMissing: 0, cjkOutsideSource: 0, lowRatio: 0, highRatio: 0, sourceMismatch: 0, jargon: 0, introCjk: 0, titleCjk: 0, phapLyExempt: 0 };
 
 for (const [i, zf] of files.entries()) {
   const vf = readdirSync(BOOK_VI).filter(f => f.endsWith('.md')).sort()[i];
@@ -94,17 +94,21 @@ for (const [i, zf] of files.entries()) {
   const viText = readFileSync(resolve(BOOK_VI, vf), 'utf8');
   const zh = parseEntries(zhText), vi = parseEntries(viText);
   const viByNo = new Map(vi.entries.map(e => [e.no, e]));
-  const ch = { zh: zf, vi: vf, zhEntries: zh.entries.length, viEntries: vi.entries.length, missing: [], fieldMissing: [], numMissing: [], urlMissing: [], cjkOutsideSource: [], lowRatio: [], highRatio: [], sourceMismatch: [], jargon: [], introCjk: 0, titleCjk: 0 };
+  const ch = { zh: zf, vi: vf, zhEntries: zh.entries.length, viEntries: vi.entries.length, missing: [], fieldMissing: [], numMissing: [], urlMissing: [], cjkOutsideSource: [], lowRatio: [], highRatio: [], sourceMismatch: [], jargon: [], introCjk: 0, titleCjk: 0, phapLyExempt: [] };
   ch.introCjk = cjk(vi.intro).length; tot.introCjk += ch.introCjk;
   tot.zhEntries += zh.entries.length; tot.viEntries += vi.entries.length;
 
   for (const ze of zh.entries) {
     const ve = viByNo.get(ze.no);
     if (!ve) { ch.missing.push(ze.no); tot.missing++; continue; }
+    const tagM = ve.body.match(/<!--\s*nhan-chi-phi:[^>]*-->/);
+    const phapLyM = tagM ? tagM[0].match(/(?:^|\s)phap-ly=([^\s>]+)/) : null;
+    const isPhapLyExempt = Boolean(phapLyM && ['vn', 'vn-canh-bao', 'hon-hop-vn'].includes(phapLyM[1]));
+    if (isPhapLyExempt) { ch.phapLyExempt.push(ze.no); tot.phapLyExempt++; }
     const zf2 = fieldMap(ze.body, FIELDS.map(f => f[0]));
     const vf2 = fieldMap(ve.body, FIELDS.map(f => f[1]));
     const zSrc = (zf2['来源'] ?? '').trim(), vSrc = (vf2['Nguồn'] ?? '').replace(/^Nguồn:\s*/, '').trim();
-    if (zSrc !== vSrc) { ch.sourceMismatch.push(ze.no); tot.sourceMismatch++; }
+    if (!isPhapLyExempt && zSrc !== vSrc) { ch.sourceMismatch.push(ze.no); tot.sourceMismatch++; }
     const plain = (vf2['Nói dễ hiểu'] ?? '');
     if (/\b(HR|RR|OR|IRR|SMR|CI|RCT)\b|hazard|meta-analysis|đoàn hệ|phân tích gộp|ý nghĩa thống kê/i.test(plain)) { ch.jargon.push(ze.no); tot.jargon++; }
     if (cjk(ve.title).length) { ch.titleCjk++; tot.titleCjk++; }
@@ -115,12 +119,14 @@ for (const [i, zf] of files.entries()) {
     const zAll = Object.values(zf2).join('\n');
     const vAll = Object.values(vf2).join('\n');
     const vNums = new Set(numbers(vAll));
-    const miss = [...new Set(numbers(zAll))].filter(n => !vNums.has(n));
-    if (miss.length) { ch.numMissing.push([ze.no, miss]); tot.numMissing++; }
-    // 链接：中文字段里的每个 URL 都要原样出现
-    const vUrl = new Set(urls(vAll));
-    const missU = [...new Set(urls(zAll))].filter(u => !vUrl.has(u));
-    if (missU.length) { ch.urlMissing.push([ze.no, missU]); tot.urlMissing++; }
+    if (!isPhapLyExempt) {
+      const miss = [...new Set(numbers(zAll))].filter(n => !vNums.has(n));
+      if (miss.length) { ch.numMissing.push([ze.no, miss]); tot.numMissing++; }
+      // 链接：中文字段里的每个 URL 都要原样出现
+      const vUrl = new Set(urls(vAll));
+      const missU = [...new Set(urls(zAll))].filter(u => !vUrl.has(u));
+      if (missU.length) { ch.urlMissing.push([ze.no, missU]); tot.urlMissing++; }
+    }
     // 中文字符只允许出现在来源栏
     const c = cjk(Object.entries(vf2).filter(([k]) => k !== 'Nguồn').map(([, v]) => v).join('\n'));
     if (c.length) { ch.cjkOutsideSource.push([ze.no, c.length]); tot.cjkOutsideSource += c.length; }
@@ -151,4 +157,7 @@ if (!process.argv.includes('--json')) {
     const flags = c.missing.length + c.numMissing.length + c.urlMissing.length + c.cjkOutsideSource.length + c.lowRatio.length + c.sourceMismatch.length + c.jargon.length;
     if (flags) console.log(`${c.zh} → ${c.vi}: 缺 ${c.missing.length}，数字 ${c.numMissing.length}，链接 ${c.urlMissing.length}，中文 ${c.cjkOutsideSource.length}，短 ${c.lowRatio.length}`);
   }
+  console.log(`Miễn trừ phap-ly (vn/vn-canh-bao/hon-hop-vn): ${tot.phapLyExempt} mục`);
 }
+const realErrors = tot.missing + tot.fieldMissing + tot.urlMissing + tot.cjkOutsideSource + tot.titleCjk + tot.jargon;
+if (realErrors > 0) process.exit(1);
