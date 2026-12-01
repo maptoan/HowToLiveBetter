@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T09:51:47.179Z",
+ "generatedAt": "2026-12-01T16:21:19.427Z",
  "chapters": [
   {
    "zh": "01-不要早死.md",
@@ -1176,8 +1176,7 @@
      10,
      12,
      13,
-     19,
-     20
+     19
     ],
     "srcByMap": [
      1,
@@ -1186,6 +1185,7 @@
      14,
      15,
      17,
+     20,
      25,
      26,
      34,
@@ -1202,6 +1202,7 @@
     "srcMapWithNormalization": [
      1,
      14,
+     20,
      25,
      26,
      39,
@@ -2269,7 +2270,15 @@
     "numByExemption": [],
     "srcByNormalization": [],
     "srcByMap": [
+     1,
+     4,
+     9,
+     18,
+     19,
+     26,
+     32,
      36,
+     45,
      47
     ],
     "srcMapWithNormalization": [],
@@ -2908,8 +2917,10 @@
     "numByExemption": [],
     "srcByNormalization": [],
     "srcByMap": [
+     9,
      18,
      19,
+     20,
      26
     ],
     "srcMapWithNormalization": [],
@@ -4405,7 +4416,9 @@
      5,
      11,
      14,
+     15,
      16,
+     17,
      18,
      24,
      27,
@@ -5269,10 +5282,17 @@
     "numByExemption": [],
     "srcByNormalization": [],
     "srcByMap": [
+     1,
+     2,
      3,
+     7,
      15,
      16,
      20,
+     24,
+     30,
+     31,
+     32,
      33,
      34,
      35
@@ -7820,6 +7840,8 @@
     "numByExemption": [],
     "srcByNormalization": [],
     "srcByMap": [
+     3,
+     6,
      9
     ],
     "srcMapWithNormalization": [],
@@ -11461,6 +11483,7 @@
      7,
      9,
      11,
+     12,
      13
     ],
     "srcMapWithNormalization": [],
@@ -14689,6 +14712,13 @@
     ],
     [
      2,
+     "Lợi ích",
+     "2.66",
+     689,
+     1831
+    ],
+    [
+     2,
      "Nói dễ hiểu",
      "2.98",
      121,
@@ -15472,7 +15502,9 @@
      8,
      9,
      17,
-     18
+     18,
+     19,
+     20
     ],
     "srcMapWithNormalization": [],
     "srcByExemption": []
@@ -16054,7 +16086,10 @@
     "numByMap": [],
     "numByExemption": [],
     "srcByNormalization": [],
-    "srcByMap": [],
+    "srcByMap": [
+     4,
+     9
+    ],
     "srcMapWithNormalization": [],
     "srcByExemption": []
    }
@@ -17980,7 +18015,7 @@
   "urlMissing": 0,
   "cjkOutsideSource": 0,
   "lowRatio": 0,
-  "highRatio": 2329,
+  "highRatio": 2330,
   "sourceMismatch": 0,
   "jargon": 0,
   "introCjk": 0,
@@ -17991,9 +18026,9 @@
    "numByMapNumbers": 20,
    "numByExemption": 2,
    "numByExemptionNumbers": 2,
-   "srcByNormalization": 14,
-   "srcByMap": 92,
-   "srcMapWithNormalization": 16,
+   "srcByNormalization": 13,
+   "srcByMap": 119,
+   "srcMapWithNormalization": 17,
    "srcByExemption": 7,
    "srcNormalizationContributed": 30
   }

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self' file:; script-src 'self' 'unsafe-inline' file:; style-src 'self' 'unsafe-inline' file:; img-src 'self' data: blob: file:; font-src 'self' data: file:; connect-src 'self' https://generativelanguage.googleapis.com; object-src 'none'; base-uri 'self'; form-action 'self';"
+    />
+    <title>Cẩm nang sống đáng giá · 772 quyết định có chứng cứ</title>
+    <meta
+      name="description"
+      content="Ứng dụng tra cứu 772 quyết định đời sống có chứng cứ khoa học, tự kiểm tra theo hoàn cảnh, checklist hành động cá nhân và hỏi AI Gemini tra trực tiếp trong sách."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:title" content="Cẩm nang sống đáng giá" />
+    <meta
+      property="og:description"
+      content="772 quyết định đời sống có chứng cứ A/B/C, tự kiểm tra lỗ hổng theo hoàn cảnh, checklist cá nhân & hỏi AI Gemini."
+    />
+    <meta property="og:image" content="./og-vi.png" />
+    <meta name="theme-color" content="#0F4C5C" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0C1418" media="(prefers-color-scheme: dark)" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Sống đáng giá" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('ldg_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = saved === 'dark' || (!saved && prefersDark) || (saved === 'system' && prefersDark);
+          if (isDark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -13,7 +13,7 @@ Bản dịch tiếng Việt kế thừa bản dịch cộng đồng của **chua
 
 - Nguyên bản được dịch: bản tiếng Trung tại commit `f8cefdd`.
 - Ngày dựng ấn bản: 27/11/2026.
-- Số mục: 772. Mức chứng cứ A: 497; B: 223; C: 52. Số mục có ghi chú «còn tranh cãi»: 31.
+- Số mục: {{ENTRIES}}. Mức chứng cứ A: {{A}}; B: {{B}}; C: {{C}}. Số mục có ghi chú «còn tranh cãi»: {{DISPUTED}}.
 - Giấy phép: **Creative Commons Attribution 4.0 International (CC BY 4.0)**, <https://creativecommons.org/licenses/by/4.0/>.
 
 ## Ghi công

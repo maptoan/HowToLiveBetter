@@ -107,10 +107,11 @@ xuyên phần tới nên không có mục riêng (đã kiểm lại trên bảng
 phần 32 chỉ xuất hiện trong nhóm «Tham chiếu chỉ phần», ví dụ «[P] xem phần 32»
 từ phần 31).
 
-Lưu ý: phần mở đầu bảng do script sinh vẫn ghi «sinh từ file đơn đã vá ngày
-27/11/2026» và viện dẫn `m34-log.md` (không còn trong repo) — hai chỗ đó đã
-sửa tay trong file bảng sau lần sinh 01/12/2026. Lần sinh sau sẽ ghi đè lại
-chữ cũ nếu không sửa chuỗi trong `buildTable()` của script trước.
+Lưu ý: từ 01/12/2026, `buildTable()` trong script phát khối nguồn gốc
+01/12/2026 (bảng sinh lại từ cây `vi/`, viện dẫn
+`tools/vi/check-refs-vi.exemptions.json`) thay cho tiêu đề cũ 27/11/2026 và
+viện dẫn `m34-log.md` không còn trong repo — lần sinh sau không còn ghi đè
+lại chữ cũ.
 
 ## Giới hạn đã biết
 

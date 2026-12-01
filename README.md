@@ -4,7 +4,7 @@
 
 # Cẩm nang sống đáng giá
 
-**Bản dịch tiếng Việt của《高性价比人生指南》 (*HowToLiveBetter*)**  
+**Bản dịch tiếng Việt của《高性价比人生指南》 (*HowToLiveBetter*)**
 Nguyên tác: **eternity4719** · Bản dịch: **nhóm HowToLiveBetter-vi**
 
 [![EPUB](https://img.shields.io/badge/EPUB-tải%20bản%20mới%20nhất-18794e?style=flat-square)](https://github.com/thuongtin/HowToLiveBetter/releases/latest/download/HowToLiveBetter-vi.epub)
@@ -12,7 +12,7 @@ Nguyên tác: **eternity4719** · Bản dịch: **nhóm HowToLiveBetter-vi**
 [![EPUBCheck](https://img.shields.io/badge/EPUBCheck-0%20lỗi%20%2F%200%20cảnh%20báo-18794e?style=flat-square)](vi/qa/epubcheck.txt)
 [![Giấy phép](https://img.shields.io/badge/giấy%20phép-CC%20BY%204.0-565a5f?style=flat-square)](https://creativecommons.org/licenses/by/4.0/)
 
-**[Tải EPUB](https://github.com/thuongtin/HowToLiveBetter/releases/latest/download/HowToLiveBetter-vi.epub)** · [Trang phát hành](https://github.com/thuongtin/HowToLiveBetter/releases) · [Nguồn và cách dựng](vi/README.md) · [Báo cáo kiểm tra](vi/qa/final-report.md)
+**[Tải EPUB](https://github.com/thuongtin/HowToLiveBetter/releases/latest/download/HowToLiveBetter-vi.epub)** · [Trang phát hành](https://github.com/thuongtin/HowToLiveBetter/releases) · [Nguồn và cách dựng](vi/README.md) · [Báo cáo kiểm tra](vi/qa/report.md)
 
 </div>
 
@@ -20,7 +20,7 @@ Nguyên tác: **eternity4719** · Bản dịch: **nhóm HowToLiveBetter-vi**
 
 ## Đây là sách gì
 
-Cuốn sách tính chuyện sống thế nào cho đáng: bỏ ra ít tiền, thời gian và sức lực để đổi lấy nhiều tuổi thọ, tiền bạc và tự do hơn. Sách gồm **34 chương, 772 mục** và **9 bài dài**, viết cho người sống ở Trung Quốc đại lục.
+Cuốn sách tính chuyện sống thế nào cho đáng: bỏ ra ít tiền, thời gian và sức lực để đổi lấy nhiều tuổi thọ, tiền bạc và tự do hơn. Sách gồm **34 chương, 772 mục** và **9 bài dài**. Nguyên tác viết cho người sống ở Trung Quốc đại lục; bản tiếng Việt (mốc 11/2026) đã **quy đổi 429/772 mục** liên quan đến pháp luật, hành chính, bảo hiểm, thuế, lao động, đất đai và đầu số khẩn cấp/dịch vụ công sang pháp luật Việt Nam hiện hành.
 
 Mỗi mục trả lời hai câu: phải bỏ ra gì, và được lại gì. Sáu trường được giữ đầy đủ trong bản dịch:
 
@@ -28,17 +28,29 @@ Mỗi mục trả lời hai câu: phải bỏ ra gì, và được lại gì. S�
 - **Nói dễ hiểu**
 - **Lợi ích**
 - **Mức chứng cứ** (A/B/C)
-- **Nguồn** (giữ nguyên tiếng Trung, URL, DOI, số hiệu văn bản để đối chiếu)
+- **Nguồn** (mục chưa quy đổi giữ nguyên URL/DOI và văn bản gốc để đối chiếu; mục đã quy đổi pháp luật Việt Nam dẫn trực tiếp văn bản và cổng `.gov.vn` / `vbpl.vn` / `quochoi.vn`)
 - **Ghi chú**
 
-Bản tiếng Việt không thay quy định Trung Quốc bằng quy định Việt Nam. Mục nào chỉ đúng ở Trung Quốc đại lục sẽ mở đầu phần «Ghi chú» bằng câu **«Chỉ áp dụng ở Trung Quốc:»**.
+Phạm vi áp dụng của mỗi mục được ghi bằng thẻ `phap-ly=` trong mã nguồn, theo hệ 5 tầng:
+
+- **Phổ quát** (333 mục, không ghi thẻ): khoa học và hành vi dùng được ở mọi nơi, giữ nguyên nội dung nguyên tác.
+- **Quy đổi pháp luật Việt Nam** (`phap-ly=vn`, 230 mục): phần «Ghi chú» mở đầu bằng «Pháp luật Việt Nam (mốc 11/2026):» hoặc một biến thể nhãn đã công nhận trong quy ước biên tập.
+- **Cảnh báo khác biệt** (`phap-ly=vn-canh-bao`, 170 mục): quy định Việt Nam khác bản chất so với nguyên tác; «Ghi chú» mở đầu bằng «Cảnh báo khác biệt PL Việt Nam (mốc 11/2026):» kèm một câu cảnh báo ngắn cuối phần «Nói dễ hiểu».
+- **Hỗn hợp** (`phap-ly=hon-hop-vn`, 29 mục): phần y khoa/kỹ năng phổ quát, phần pháp lý đã quy đổi sang Việt Nam.
+- **Đặc thù Trung Quốc** (10 mục): chế định không có tại Việt Nam; «Ghi chú» mở đầu bằng «Chỉ áp dụng ở Trung Quốc:» và giữ nguyên bối cảnh Trung Quốc.
+
+Ba tầng quy đổi cộng lại là 429/772 mục đã quy đổi sang pháp luật Việt Nam. Giá tiền trong sách hiện vẫn ghi bằng tệ như nguyên tác; pha chuyển đổi giá sang đồng chưa thực hiện (chính sách đã ghi trong quy ước biên tập, thi công ở pha riêng sau đồng bộ).
 
 ## Tải và đọc
 
-- **EPUB mới nhất**: [HowToLiveBetter-vi.epub](https://github.com/thuongtin/HowToLiveBetter/releases/latest/download/HowToLiveBetter-vi.epub) — EPUB 3, reflowable, ngôn ngữ `vi`.
-- **Bản phát hành hiện tại**: [v1.1.1](https://github.com/thuongtin/HowToLiveBetter/releases/tag/vi-v1.1.1) — xem `vi/qa/release-summary-2026-11-12.md`.
-- **Trạng thái kho (01/12/2026)**: G0 tách file đơn thành cây `vi/` 47 file (commit `4541964`); repo đang ahead `origin/main` 15 commit, chưa push — push bị 403 (tài khoản `maptoan` chưa có quyền ghi).
-- **Bản tiếng Trung gốc**: [README.zh.md](README.zh.md) và [kho nguyên tác](https://github.com/eternity4719/HowToLiveBetter).
+- **Đọc trực tuyến & cài App (PWA)**: mở [index.html](index.html) trong kho này — hỗ trợ tìm kiếm tiếng Việt có dấu/không dấu, tự kiểm tra theo hoàn cảnh, checklist cá nhân và hỏi AI (BYOK). Bản GitHub Pages dự kiến tại <https://thuongtin.github.io/HowToLiveBetter/>, kích hoạt sau khi push và xác nhận cài đặt Pages; trang chưa được xác nhận đã bật.
+- **Tải trực tiếp trong kho** (bản hiệu đính 11/2026, sinh từ kho này ngày 01/12/2026):
+  - **EPUB 3**: [ebook-vi-hieu-dinh-hoan-thien.epub](downloads/ebook-vi-hieu-dinh-hoan-thien.epub) (2.444.269 B, khoảng 2,4 MB — khuyến nghị cho máy đọc sách, Apple Books, điện thoại)
+  - **Word DOCX**: [ebook-vi-hieu-dinh-hoan-thien.docx](downloads/ebook-vi-hieu-dinh-hoan-thien.docx) (1.093.692 B, khoảng 1,1 MB — thuận tiện đọc trên máy tính, in ấn)
+  - **Markdown**: [ebook-vi-hieu-dinh-hoan-thien.md](downloads/ebook-vi-hieu-dinh-hoan-thien.md) (3.809.797 B, khoảng 3,8 MB — văn bản thuần đầy đủ thẻ máy đọc)
+- **Bản phát hành GitHub Releases**: [HowToLiveBetter-vi.epub](https://github.com/thuongtin/HowToLiveBetter/releases/latest/download/HowToLiveBetter-vi.epub) · bản phát hành hiện tại [v1.1.1](https://github.com/thuongtin/HowToLiveBetter/releases/tag/vi-v1.1.1) (12/11/2026).
+- **Trạng thái kho (01/12/2026)**: đồng bộ ngày 01/12/2026 đã gộp ứng dụng WebApp và nội dung sách vào kho này; đây là nguồn sự thật duy nhất (cây app cũ đóng băng lưu trữ, `book/` là bản tham chiếu đóng băng, sửa tiếng Trung ở kho nguyên tác). Việc còn chờ: commit đồng bộ chờ duyệt diff (chưa commit); push chờ cấp quyền ghi cho tài khoản `maptoan` và xác nhận cài đặt GitHub Pages (nhánh `main` đang hơn `origin/main` 16 commit); bản v1.2.0 dự kiến cắt sau commit theo lệnh riêng; pha chuyển đổi giá tệ sang đồng chưa làm.
+- **Bản tiếng Trung gốc**: [kho nguyên tác eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter); [README.zh.md](README.zh.md) trong kho này ghi trạng thái bản tham chiếu đóng băng.
 
 Thiết kế dùng chữ đen trên nền trắng, callout viền đen, không dùng chữ xám nhạt — để đọc rõ trên Boox màu và màn hình e-ink.
 
@@ -95,16 +107,39 @@ Thiết kế dùng chữ đen trên nền trắng, callout viền đen, không d
 
 ## Chất lượng và giới hạn
 
-- **772/772 mục**, 34/34 chương, 9/9 bài dài; audit 0 thiếu số, 0 lệch nguồn.
-- **EPUBCheck 5.4.0: 0 lỗi, 0 cảnh báo**; 3.458 liên kết nội bộ, 0 hỏng (đo 30/11/2026, xem `vi/qa/report.md`).
-- Đã soát độc lập 34 chương và 9 bài dài; sửa các lỗi ngưỡng điều luật, sai chủ thể, thuật ngữ y khoa và DOI.
-- **Chưa có người bản ngữ đọc toàn bộ.** Mới kiểm tra bằng EPUBCheck và Chromium; chưa thử trực tiếp Apple Books, Kindle, Kobo, Thorium, Calibre.
-- 2.453 liên kết ngoài chưa kiểm tra trực tuyến (đo 30/11/2026, xem `vi/qa/report.md`).
-- Nội dung y khoa/pháp luật là bản dịch trung thành của nguyên tác Trung Quốc, không phải lời khuyên độc lập cho Việt Nam.
+- **772/772 mục**, 34/34 chương, 9/9 bài dài; mức chứng cứ A = 497, B = 223, C = 52. Số mục còn tranh cãi là **89** theo định nghĩa chuẩn: bỏ tiền tố nhãn pháp lý ở đầu «Ghi chú», rồi xét marker ở đầu câu («Còn tranh cãi» / «Tranh cãi» / «Có tranh cãi», không phân biệt hoa thường) — mục 30-16 được đếm, mục 5-31 và 8-23 không được đếm.
+- **Kiểm định đối chiếu nguyên tác (`audit.mjs`)**: cổng thoát mã 1 khi còn mục thiếu số hoặc lệch nguồn (từ 01/12/2026); kết quả hiện tại 0 mục thiếu số, 0 lệch nguồn. Các ca dương tính giả đã biết được miễn trừ có ghi lý do trong `tools/vi/audit-exemptions.json` (ánh xạ đầu số khẩn cấp 18 mục/20 số, miễn trừ số 2 mục, chuẩn hoá nguồn 13 mục, ánh xạ tên nguồn 119 mục, miễn trừ theo hash nguồn 7 mục, và 429 mục đã quy đổi pháp luật Việt Nam đối chiếu theo hồ sơ riêng). Cổng đã được kiểm chứng bằng đột biến: sửa DOI, số liệu hoặc ghi chú nguồn đều bị audit báo lại.
+- **Kiểm định bản địa hoá (`audit-localization.mjs --strict`)**: tầng 1 của cổng hồi quy hệ biên tập (`gate.mjs`), đầu ra riêng tại `vi/qa/audit-localization.json`; kiểm tra số liệu và nguồn theo ba chế độ phổ quát / quy đổi pháp luật Việt Nam / hỗn hợp.
+- **Tham chiếu chéo (`check-refs-vi.mjs --check`)**: 1.897 tham chiếu, 0 chết, 0 tự trỏ; bảng đối chiếu gồm 1.072 tham chiếu có ghi số phần.
+- **Quy đổi pháp luật Việt Nam (mốc 11/2026)**: 429/772 mục đã quy đổi (230 quy đổi thuần, 170 cảnh báo khác biệt, 29 hỗn hợp); 10 mục đặc thù Trung Quốc giữ nguyên bối cảnh Trung Quốc. Trong 230 mục quy đổi thuần, 153 mục mở đầu bằng nhãn chuẩn, 42 mục mở đầu bằng biến thể nhãn đã công nhận, 35 mục chưa có nhãn mở đầu (nợ biên tập đã ghi nhận).
+- **EPUBCheck 5.4.0**: 0 lỗi, 0 cảnh báo trên bản EPUB dựng chuẩn; 2.691 liên kết nội bộ, 0 hỏng (báo cáo kiểm tra sinh ngày 01/12/2026).
+- **Giới hạn**: chưa có người bản ngữ đọc toàn bộ bản dịch; mới kiểm tra bằng EPUBCheck và Chromium, chưa thử trực tiếp Apple Books, Kindle, Kobo, Thorium, Calibre; 2.453 liên kết ngoài chưa kiểm tra trực tuyến; nội dung y khoa và pháp luật gắn với mốc Việt Nam 11/2026 ở các mục đã quy đổi, các mục đặc thù Trung Quốc giữ nguyên bối cảnh Trung Quốc — khi áp dụng vào tình huống thực tế vẫn cần đối chiếu quy định hiện hành.
 
-Chi tiết: [báo cáo phát hành](vi/qa/final-report.md) · [sổ lỗi](vi/qa/corrections.md) · [kiểm tra thị giác](vi/qa/visual.md) · [manifest](vi/manifest.json).
+Chi tiết: [tổng kết phát hành v1.1.1 (12/11/2026)](vi/qa/release-summary-2026-11-12.md) · [sổ hiệu chỉnh](vi/qa/corrections.md) · [báo cáo kiểm tra hiện hành](vi/qa/report.md) · [kiểm tra thị giác](vi/qa/visual.md) · [manifest](vi/manifest.json) · [hồ sơ pháp luật Việt Nam](vi/qa/legal-vn/).
 
-## Dựng lại
+## Ứng dụng WebApp (PWA tiếng Việt)
+
+Kho này đã được đóng gói thành ứng dụng **WebApp PWA tiếng Việt** tại `index.html` (mã nguồn tại `webapp/`), hỗ trợ cài đặt lên màn hình chính điện thoại và đọc ngoại tuyến. Dữ liệu ứng dụng sinh từ cây `vi/` (772 mục, 89 mục còn tranh cãi, 46 thuật ngữ glossary, 71 đoạn RAG từ 9 bài dài, 937 liên kết chéo cấu trúc bấm được; phân bố hạng đáng đồng tiền: rất cao 123, cao 343, bình thường 306). Bản publish ở thư mục gốc gồm 127 file, 17.676.100 B.
+
+- **Tra cứu & 9 bài chuyên sâu**: tìm kiếm tiếng Việt có dấu/không dấu trên 772 mục, bộ lọc theo hoàn cảnh (có nút ẩn thủ tục thuần thể chế Trung Quốc nhưng giữ nguyên lý chung), giải thích 46 thuật ngữ và liên kết chéo bấm được.
+- **Tự kiểm tra theo hoàn cảnh**: hồ sơ nhanh theo tuổi/giới tính/gia đình, phân tích lỗ hổng theo mảng, xếp ưu tiên tách riêng 4 loại lợi ích và chia 3 rổ theo mức ý chí.
+- **Checklist hành động cá nhân**: lưu trạng thái, ghi chú riêng cục bộ (IndexedDB), xuất/nhập tệp sao lưu JSON (không kèm API Key).
+- **Hỏi AI qua Google Gemini API (BYOK)**: tra cứu cục bộ theo quy tắc `SKILL.md` (71 đoạn RAG từ 9 bài dài + 772 mục) trước khi gọi Gemini streaming trực tiếp từ trình duyệt, tích hợp bộ chặn khẩn cấp Bước 0 (115/114/113) và hậu kiểm trích dẫn.
+- **Tải Ebook ngoại tuyến**: liên kết tải EPUB 3, Word DOCX và Markdown bản hiệu đính 11/2026 ngay trong trang Cài đặt (`downloads/`).
+
+```bash
+cd webapp
+npm ci                  # cài đúng theo package-lock.json
+npm run dev             # môi trường phát triển (tự chạy build:corpus trước)
+npm run build:corpus    # sinh dữ liệu ứng dụng từ vi/
+npm run verify:corpus   # kiểm định dữ liệu (772 mục, tranh cãi 89, glossary 46)
+npm run test:core       # 79 câu tự kiểm tra + 10 truy vấn Golden Q1–Q10 (Recall@5 ≥ 9/10, Top-3 ≥ 8/10), bộ chặn an toàn, hậu kiểm trích dẫn
+npm run typecheck       # kiểm tra kiểu TypeScript
+npm run build           # dựng bản PWA (tự chạy build:corpus trước)
+npm run publish:root    # xuất bản bản PWA tĩnh ra thư mục gốc của kho
+```
+
+## Dựng lại EPUB
 
 ```bash
 npm --prefix tools/vi ci
@@ -113,7 +148,7 @@ node tools/vi/build-epub.mjs
 java -jar /path/to/epubcheck.jar dist/HowToLiveBetter-vi.epub
 ```
 
-Hướng dẫn đầy đủ: [vi/README.md](vi/README.md).
+Ba file tải về trong `downloads/` sinh lại từ kho này bằng `tools/vi/build-downloads.py` (đóng gói Markdown, dựng DOCX, chép EPUB từ `dist/`). Hướng dẫn đầy đủ: [vi/README.md](vi/README.md).
 
 ## Giấy phép và ghi công
 
@@ -125,4 +160,4 @@ Hướng dẫn đầy đủ: [vi/README.md](vi/README.md).
 
 ---
 
-<sub>Bản tiếng Trung gốc của kho này: [README.zh.md](README.zh.md).</sub>
+<sub>Bản tiếng Trung xem tại [kho nguyên tác eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter); [README.zh.md](README.zh.md) trong kho này ghi trạng thái bản tham chiếu đóng băng.</sub>

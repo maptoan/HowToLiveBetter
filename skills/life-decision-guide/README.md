@@ -44,4 +44,4 @@ Clone nông một lần chỉ mất vài giây. Không có mạng thì nói th�
 
 ## Lưu ý khi sửa
 
-SKILL.md không giữ danh sách hay con số nào sẽ thay đổi theo nội dung sách: danh sách phần thì đọc bảng «Mục lục» trong README, thuật toán xếp hạng đáng đồng tiền thì đọc hai dòng `COST_W` và `e.ratio` trong `index.html`. Vì vậy thêm bớt phần hay đổi quy tắc xếp hạng đều không phải sửa thư mục này. Riêng bảng quy đổi nhãn chi phí tiếng Việt sang tiếng Trung trong SKILL.md thì phải sửa theo nếu `vi/STYLE.md` đổi tên nhãn.
+SKILL.md không giữ danh sách hay con số nào sẽ thay đổi theo nội dung sách: danh sách phần thì đọc bảng «Mục lục» trong README, hạng đáng đồng tiền thì đọc `ratio` và `costScore` của từng mục trong `data/corpus-index.json` do `build:corpus` sinh từ cây `vi/`. Vì vậy thêm bớt phần không phải sửa thư mục này; đổi quy tắc xếp hạng thì sửa ở phía sinh corpus rồi dựng lại corpus, không sửa SKILL.md. Riêng bảng nhãn chi phí và bảng giá trị `nhom=` trong SKILL.md thì phải sửa theo `vi/STYLE.md` §2 nếu quy ước đổi tên nhãn hay thêm giá trị.

@@ -9,3 +9,11 @@ vi/qa/doc-tasks/
 vi/qa/docs-out/
 vi/qa/intros/
 vi/qa/shots/
+webapp/.dist-stage/
+webapp/public/data/
+vi/qa/editorial-v2/backups/
+vi/qa/editorial-v2/check-refs-vi.json
+vi/qa/editorial-v2/review-scan.json
+vi/qa/editorial-v2/tier-a-patches.json
+webapp/scripts/.test-core.bundle.mjs
+vi/qa/editorial-v2/check-refs-quick.json

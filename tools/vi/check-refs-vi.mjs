@@ -447,10 +447,20 @@ function ctxShort(line, idx) {
 }
 function buildTable() {
   const out = [];
+  out.push('<!-- HỒ SƠ KIỂM TRA — KHÔNG PHẢI NỘI DUNG SÁCH. Không sửa tay. -->');
+  out.push('<!-- Chuyển từ cuối file vi/docs/danh-muc-do-dung-khan-cap-gia-dinh.md (dòng 107-1374) -->');
+  out.push('<!-- ngày 01/12/2026 theo quyết của Saint: bỏ bảng khỏi bài, lưu sang vi/qa làm hồ sơ. -->');
+  out.push('<!-- Đây là đường ra mặc định của tools/vi/check-refs-vi.mjs (DEFAULT_TABLE); -->');
+  out.push('<!-- script sinh lại bảng này mỗi lần chạy (ghi đè file này). Bản gốc trong bài -->');
+  out.push('<!-- được chèn theo Quyết 12; nay bài chỉ giữ 103 dòng nội dung, trùng bản zip đã publish. -->');
+  out.push('');
   out.push('# Bảng đối chiếu tham chiếu xuyên phần');
   out.push('');
-  out.push('Bảng này do `node tools/vi/check-refs-vi.mjs` sinh từ file đơn đã vá ngày 27/11/2026,');
-  out.push('không phải từ cây `vi/book/` (cây đó không chứa ghi chú thích ứng VN). Không sửa tay.');
+  out.push('Bảng này do `node tools/vi/check-refs-vi.mjs` sinh lại từ cây `vi/` (G0) ngày 01/12/2026.');
+  out.push('Không sửa tay. «(dòng N)» trong cột «Xuất xứ» là số dòng trong file gộp');
+  out.push('`vi/qa/out/check-refs-target.md` mà script sinh ra khi quét cây `vi/`.');
+  out.push('Lịch sử: bản 27/11/2026 sinh từ file đơn đã vá; sau G0 (30/11/2026) file đơn không còn,');
+  out.push('cây `vi/` là nguồn chính.');
   out.push('');
   out.push('Mỗi chỗ tham chiếu trong sách chỉ ghi số phần/số mục, không ghi nội dung. Chèn hay');
   out.push('xóa một mục sẽ làm các số mục phía sau lệch đi, mà số mục lệch vẫn nằm trong giới');
@@ -462,7 +472,7 @@ function buildTable() {
   out.push('«mục Y phần X»), cùng phần viết ở dạng xuyên phần («mục Y (của) phần này»,');
   out.push('«xem phần N, mục Y» khi N là phần hiện tại) và tham chiếu chỉ phần («xem phần N»).');
   out.push('Tham chiếu cùng phần trần («(mục N)», «xem mục N», «mục N» trần) không đưa vào');
-  out.push('bảng nhưng vẫn được `--check` kiểm neo đầy đủ; số liệu xem `m34-log.md`.');
+  out.push('bảng nhưng vẫn được `--check` kiểm neo đầy đủ; số liệu xem `tools/vi/check-refs-vi.exemptions.json`.');
   out.push('');
   out.push('Cột «Tham chiếu» có tiền tố loại: `[X]` xuyên phần, `[C]` cùng phần viết dạng');
   out.push('xuyên phần, `[P]` chỉ trỏ tới cả một phần. Cột «Xuất xứ»: mục viết tham chiếu,');
@@ -472,8 +482,9 @@ function buildTable() {
   out.push('tiêu đề mục đích (số/mã như 115, BHYT; cụm 2 từ đặc trưng; hoặc ≥ 2 từ nội dung');
   out.push('trong cùng một vế). Tham chiếu dạng khoảng («mục 8 đến 11») được miễn kiểm neo,');
   out.push('như bản gốc. Các ca nghi vấn đã phân loại theo chính sách miễn trừ E1–E6 (xem');
-  out.push('`tools/vi/README-check-refs-vi.md`); các ca trần thật chờ bổ sung neo ghi trong');
-  out.push('`m34-log.md`, không giấu trong bảng này.');
+  out.push('`tools/vi/README-check-refs-vi.md`). 27 ca DEFERRED cũ đã bổ sung neo ngày 27/11/2026');
+  out.push('và dọn khỏi danh sách miễn trừ; hiện 0 ca chờ bổ sung neo');
+  out.push('(xem `tools/vi/check-refs-vi.exemptions.json`).');
   out.push('');
   out.push(`Tổng cộng ${total} tham chiếu có ghi số phần (xuyên phần ${crossPartRows}, cùng phần dạng xuyên phần ${sameFormRows}, chỉ phần ${byKind.part}).`);
   out.push('');

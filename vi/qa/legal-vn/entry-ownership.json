@@ -1,0 +1,7214 @@
+{
+  "schemaVersion": "3.0",
+  "generatedAt": "2026-11-24T01:11:26.061Z",
+  "summary": {
+    "totalEntries": 772,
+    "totalChapterIntros": 34,
+    "totalDocs": 9,
+    "countsByMode": {
+      "TRACK_A_UNIVERSAL": 343,
+      "TRACK_B_FULL": 351,
+      "MIXED_HANDOFF": 26,
+      "TRACK_B_P2_HYBRID": 52
+    },
+    "countsByTier": {
+      "A": 343,
+      "P0": 144,
+      "P1": 233,
+      "P2": 52
+    },
+    "countsByLegalDomain": {
+      "L10": 60,
+      "L01": 66,
+      "L09": 80,
+      "L07": 38,
+      "L06": 31,
+      "L03": 33,
+      "L02": 18,
+      "L05": 43,
+      "L08": 42,
+      "L04": 18
+    }
+  },
+  "entries": {
+    "1-1": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 1,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-2": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 2,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-3": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 3,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-4": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 4,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "1-5": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 5,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-6": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 6,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "1-7": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 7,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-8": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 8,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-9": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 9,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L10",
+      "triageTier": "P0",
+      "wasChinaOnly": false
+    },
+    "1-10": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 10,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-11": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 11,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-12": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 12,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-13": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 13,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-14": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 14,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-15": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 15,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-16": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 16,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-17": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 17,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-18": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 18,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-19": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 19,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-20": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 20,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-21": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 21,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-22": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 22,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-23": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 23,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-24": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 24,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-25": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 25,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-26": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 26,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-27": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 27,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-28": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 28,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-29": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 29,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-30": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 30,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-31": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 31,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "1-32": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 32,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-33": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 33,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-34": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 34,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-35": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 35,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-36": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 36,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "1-37": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 37,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "1-38": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 38,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": true
+    },
+    "1-39": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 39,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-40": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 40,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-41": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 41,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-42": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 42,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-43": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 43,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": false
+    },
+    "1-44": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 44,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-45": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 45,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-46": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 46,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-47": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 47,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-48": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 48,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "1-49": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "ch": 1,
+      "no": 49,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-1": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 1,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-2": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 2,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-3": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 3,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "2-4": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 4,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-5": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 5,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "2-6": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 6,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L09",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "2-7": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 7,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-8": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 8,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-9": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 9,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-10": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 10,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-11": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 11,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-12": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 12,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "2-13": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 13,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-14": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 14,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-15": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 15,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-16": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 16,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-17": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 17,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-18": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 18,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-19": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 19,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-20": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 20,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-21": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 21,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-22": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 22,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-23": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 23,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-24": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 24,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-25": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 25,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-26": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 26,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-27": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 27,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-28": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 28,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-29": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 29,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-30": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 30,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-31": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 31,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-32": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 32,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-33": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 33,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-34": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 34,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-35": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 35,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-36": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 36,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-37": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 37,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-38": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 38,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-39": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 39,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-40": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 40,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "2-41": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 41,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-42": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 42,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-43": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 43,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-44": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 44,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-45": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 45,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-46": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 46,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "2-47": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "ch": 2,
+      "no": 47,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-1": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 1,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-2": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 2,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-3": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 3,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-4": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 4,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-5": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 5,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-6": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 6,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-7": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 7,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-8": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 8,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-9": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 9,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-10": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 10,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-11": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 11,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-12": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 12,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-13": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 13,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-14": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 14,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-15": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 15,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-16": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 16,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-17": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 17,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-18": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 18,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": true
+    },
+    "3-19": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 19,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": true
+    },
+    "3-20": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 20,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-21": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 21,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-22": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 22,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-23": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 23,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-24": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 24,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-25": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 25,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-26": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 26,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "3-27": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "ch": 3,
+      "no": 27,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "4-1": {
+      "file": "vi/book/04-dung-lang-phi-thoi-gian.md",
+      "ch": 4,
+      "no": 1,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "4-2": {
+      "file": "vi/book/04-dung-lang-phi-thoi-gian.md",
+      "ch": 4,
+      "no": 2,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "4-3": {
+      "file": "vi/book/04-dung-lang-phi-thoi-gian.md",
+      "ch": 4,
+      "no": 3,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "4-4": {
+      "file": "vi/book/04-dung-lang-phi-thoi-gian.md",
+      "ch": 4,
+      "no": 4,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "4-5": {
+      "file": "vi/book/04-dung-lang-phi-thoi-gian.md",
+      "ch": 4,
+      "no": 5,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "4-6": {
+      "file": "vi/book/04-dung-lang-phi-thoi-gian.md",
+      "ch": 4,
+      "no": 6,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "4-7": {
+      "file": "vi/book/04-dung-lang-phi-thoi-gian.md",
+      "ch": 4,
+      "no": 7,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "4-8": {
+      "file": "vi/book/04-dung-lang-phi-thoi-gian.md",
+      "ch": 4,
+      "no": 8,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "4-9": {
+      "file": "vi/book/04-dung-lang-phi-thoi-gian.md",
+      "ch": 4,
+      "no": 9,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "4-10": {
+      "file": "vi/book/04-dung-lang-phi-thoi-gian.md",
+      "ch": 4,
+      "no": 10,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "4-11": {
+      "file": "vi/book/04-dung-lang-phi-thoi-gian.md",
+      "ch": 4,
+      "no": 11,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "4-12": {
+      "file": "vi/book/04-dung-lang-phi-thoi-gian.md",
+      "ch": 4,
+      "no": 12,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "4-13": {
+      "file": "vi/book/04-dung-lang-phi-thoi-gian.md",
+      "ch": 4,
+      "no": 13,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "4-14": {
+      "file": "vi/book/04-dung-lang-phi-thoi-gian.md",
+      "ch": 4,
+      "no": 14,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "4-15": {
+      "file": "vi/book/04-dung-lang-phi-thoi-gian.md",
+      "ch": 4,
+      "no": 15,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "4-16": {
+      "file": "vi/book/04-dung-lang-phi-thoi-gian.md",
+      "ch": 4,
+      "no": 16,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "4-17": {
+      "file": "vi/book/04-dung-lang-phi-thoi-gian.md",
+      "ch": 4,
+      "no": 17,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "4-18": {
+      "file": "vi/book/04-dung-lang-phi-thoi-gian.md",
+      "ch": 4,
+      "no": 18,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "5-1": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 1,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "5-2": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 2,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "5-3": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 3,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L06",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "5-4": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 4,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "5-5": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 5,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": true
+    },
+    "5-6": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 6,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "5-7": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 7,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "5-8": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 8,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "5-9": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 9,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "5-10": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 10,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": false
+    },
+    "5-11": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 11,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": true
+    },
+    "5-12": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 12,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "5-13": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 13,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L06",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "5-14": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 14,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": true
+    },
+    "5-15": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 15,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "5-16": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 16,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "5-17": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 17,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "5-18": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 18,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "5-19": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 19,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "5-20": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 20,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L06",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "5-21": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 21,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "5-22": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 22,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "5-23": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 23,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "5-24": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 24,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "5-25": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 25,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "5-26": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 26,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "5-27": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 27,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": true
+    },
+    "5-28": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 28,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "5-29": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 29,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "5-30": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 30,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "5-31": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 31,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "5-32": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 32,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L07",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "5-33": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 33,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "5-34": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 34,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L07",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "5-35": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 35,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "5-36": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 36,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "5-37": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 37,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "5-38": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 38,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L06",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "5-39": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 39,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": true
+    },
+    "5-40": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 40,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": true
+    },
+    "5-41": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 41,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "5-42": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 42,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "5-43": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 43,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "5-44": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 44,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "5-45": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 45,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "5-46": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 46,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "5-47": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 47,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "5-48": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 48,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "5-49": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 49,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "5-50": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 50,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "5-51": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "ch": 5,
+      "no": 51,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "6-1": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 1,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-2": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 2,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-3": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 3,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-4": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 4,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-5": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 5,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-6": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 6,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-7": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 7,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-8": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 8,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-9": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 9,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-10": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 10,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "6-11": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 11,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-12": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 12,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-13": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 13,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-14": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 14,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-15": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 15,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-16": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 16,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-17": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 17,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "6-18": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 18,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true,
+      "note": "Reclassified Wave A2: medical screening core edited by A08, basic public health free >=35/>=65 package handed off to L09."
+    },
+    "6-19": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 19,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-20": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 20,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-21": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 21,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-22": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 22,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "6-23": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 23,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-24": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 24,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-25": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 25,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-26": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 26,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-27": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 27,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-28": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 28,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": true
+    },
+    "6-29": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 29,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-30": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 30,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-31": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 31,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-32": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 32,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-33": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 33,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-34": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 34,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "6-35": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "ch": 6,
+      "no": 35,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": true
+    },
+    "7-1": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 1,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "7-2": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 2,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "7-3": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 3,
+      "mode": "TRACK_B_FULL",
+      "owner": "L02",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "7-4": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 4,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L09",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "7-5": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 5,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": false
+    },
+    "7-6": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 6,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L09",
+      "triageTier": "P2",
+      "wasChinaOnly": false
+    },
+    "7-7": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 7,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L09",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "7-8": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 8,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "7-9": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 9,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "7-10": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 10,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "7-11": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 11,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "7-12": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 12,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L03",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "7-13": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 13,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L03",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "7-14": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 14,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "7-15": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 15,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "7-16": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 16,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "7-17": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 17,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "7-18": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 18,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "7-19": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 19,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "7-20": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 20,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "7-21": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 21,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L09",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "7-22": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 22,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "7-23": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "ch": 7,
+      "no": 23,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-1": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 1,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-2": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 2,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-3": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 3,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-4": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 4,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-5": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 5,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-6": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 6,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-7": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 7,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-8": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 8,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-9": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 9,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-10": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 10,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-11": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 11,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-12": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 12,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-13": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 13,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-14": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 14,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "8-15": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 15,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-16": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 16,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-17": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 17,
+      "mode": "TRACK_B_FULL",
+      "owner": "L02",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "8-18": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 18,
+      "mode": "TRACK_B_FULL",
+      "owner": "L02",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "8-19": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 19,
+      "mode": "TRACK_B_FULL",
+      "owner": "L02",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "8-20": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 20,
+      "mode": "TRACK_B_FULL",
+      "owner": "L02",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "8-21": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 21,
+      "mode": "TRACK_B_FULL",
+      "owner": "L02",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "8-22": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 22,
+      "mode": "TRACK_B_FULL",
+      "owner": "L02",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "8-23": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 23,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "8-24": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 24,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "8-25": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 25,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "8-26": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 26,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "8-27": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 27,
+      "mode": "TRACK_B_FULL",
+      "owner": "L02",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "8-28": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 28,
+      "mode": "TRACK_B_FULL",
+      "owner": "L02",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "8-29": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 29,
+      "mode": "TRACK_B_FULL",
+      "owner": "L02",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "8-30": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 30,
+      "mode": "TRACK_B_FULL",
+      "owner": "L02",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "8-31": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 31,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-32": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 32,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-33": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 33,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-34": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 34,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-35": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 35,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-36": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 36,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-37": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 37,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-38": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 38,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-39": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 39,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-40": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 40,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-41": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 41,
+      "mode": "TRACK_B_FULL",
+      "owner": "L02",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "8-42": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 42,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-43": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 43,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "8-44": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 44,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "8-45": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 45,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "8-46": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "ch": 8,
+      "no": 46,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": false
+    },
+    "9-1": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 1,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-2": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 2,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-3": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 3,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-4": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 4,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-5": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 5,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-6": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 6,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-7": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 7,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-8": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 8,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-9": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 9,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-10": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 10,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-11": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 11,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-12": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 12,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-13": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 13,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-14": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 14,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-15": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 15,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-16": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 16,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-17": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 17,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-18": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 18,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-19": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 19,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-20": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 20,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-21": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 21,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-22": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 22,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-23": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 23,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-24": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 24,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-25": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 25,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-26": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 26,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-27": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 27,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-28": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 28,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "9-29": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "ch": 9,
+      "no": 29,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "10-1": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 1,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "10-2": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 2,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "10-3": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 3,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "10-4": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 4,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "10-5": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 5,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "10-6": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 6,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "10-7": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 7,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": false
+    },
+    "10-8": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 8,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "10-9": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 9,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "10-10": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 10,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "10-11": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 11,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "10-12": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 12,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "10-13": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 13,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "10-14": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 14,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "10-15": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 15,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "10-16": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 16,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "10-17": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 17,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "10-18": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 18,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "10-19": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 19,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "10-20": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 20,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "10-21": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 21,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "10-22": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 22,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "10-23": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "ch": 10,
+      "no": 23,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-1": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 1,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-2": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 2,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-3": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 3,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-4": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 4,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-5": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 5,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-6": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 6,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-7": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 7,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-8": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 8,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-9": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 9,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-10": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 10,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-11": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 11,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-12": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 12,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-13": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 13,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-14": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 14,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-15": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 15,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-16": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 16,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-17": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 17,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-18": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 18,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-19": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 19,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-20": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 20,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "11-21": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "ch": 11,
+      "no": 21,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-1": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 1,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-2": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 2,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-3": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 3,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-4": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 4,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-5": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 5,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-6": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 6,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-7": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 7,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-8": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 8,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-9": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 9,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-10": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 10,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-11": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 11,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-12": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 12,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "12-13": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 13,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "12-14": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 14,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "12-15": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 15,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-16": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 16,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-17": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 17,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-18": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 18,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "12-19": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 19,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-20": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 20,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-21": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 21,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-22": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 22,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-23": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 23,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-24": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 24,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-25": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 25,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-26": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 26,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-27": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 27,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "12-28": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "ch": 12,
+      "no": 28,
+      "mode": "TRACK_B_FULL",
+      "owner": "L07",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "13-1": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 1,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": false
+    },
+    "13-2": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 2,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "13-3": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 3,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-4": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 4,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-5": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 5,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-6": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 6,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-7": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 7,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-8": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 8,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-9": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 9,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-10": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 10,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-11": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 11,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-12": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 12,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-13": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 13,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-14": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 14,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-15": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 15,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-16": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 16,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L02",
+      "triageTier": "P1",
+      "wasChinaOnly": false
+    },
+    "13-17": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 17,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-18": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 18,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-19": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 19,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-20": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 20,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-21": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 21,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L03",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "13-22": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 22,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-23": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 23,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-24": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 24,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-25": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 25,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-26": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 26,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-27": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 27,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-28": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 28,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-29": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 29,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-30": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 30,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-31": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 31,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-32": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 32,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-33": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 33,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-34": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 34,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-35": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 35,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-36": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 36,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "13-37": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 37,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "13-38": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 38,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "13-39": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 39,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "13-40": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 40,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-41": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 41,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-42": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 42,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "13-43": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 43,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-44": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 44,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-45": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 45,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-46": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 46,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L02",
+      "triageTier": "P1",
+      "wasChinaOnly": false
+    },
+    "13-47": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 47,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-48": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 48,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "13-49": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "ch": 13,
+      "no": 49,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "14-1": {
+      "file": "vi/book/14-tai-khoan-va-an-toan-thong-tin.md",
+      "ch": 14,
+      "no": 1,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "14-2": {
+      "file": "vi/book/14-tai-khoan-va-an-toan-thong-tin.md",
+      "ch": 14,
+      "no": 2,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "14-3": {
+      "file": "vi/book/14-tai-khoan-va-an-toan-thong-tin.md",
+      "ch": 14,
+      "no": 3,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "14-4": {
+      "file": "vi/book/14-tai-khoan-va-an-toan-thong-tin.md",
+      "ch": 14,
+      "no": 4,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "14-5": {
+      "file": "vi/book/14-tai-khoan-va-an-toan-thong-tin.md",
+      "ch": 14,
+      "no": 5,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "14-6": {
+      "file": "vi/book/14-tai-khoan-va-an-toan-thong-tin.md",
+      "ch": 14,
+      "no": 6,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "14-7": {
+      "file": "vi/book/14-tai-khoan-va-an-toan-thong-tin.md",
+      "ch": 14,
+      "no": 7,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "14-8": {
+      "file": "vi/book/14-tai-khoan-va-an-toan-thong-tin.md",
+      "ch": 14,
+      "no": 8,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "14-9": {
+      "file": "vi/book/14-tai-khoan-va-an-toan-thong-tin.md",
+      "ch": 14,
+      "no": 9,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "14-10": {
+      "file": "vi/book/14-tai-khoan-va-an-toan-thong-tin.md",
+      "ch": 14,
+      "no": 10,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "14-11": {
+      "file": "vi/book/14-tai-khoan-va-an-toan-thong-tin.md",
+      "ch": 14,
+      "no": 11,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "14-12": {
+      "file": "vi/book/14-tai-khoan-va-an-toan-thong-tin.md",
+      "ch": 14,
+      "no": 12,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "15-1": {
+      "file": "vi/book/15-thue-va-mua-nha.md",
+      "ch": 15,
+      "no": 1,
+      "mode": "TRACK_B_FULL",
+      "owner": "L04",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "15-2": {
+      "file": "vi/book/15-thue-va-mua-nha.md",
+      "ch": 15,
+      "no": 2,
+      "mode": "TRACK_B_FULL",
+      "owner": "L04",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "15-3": {
+      "file": "vi/book/15-thue-va-mua-nha.md",
+      "ch": 15,
+      "no": 3,
+      "mode": "TRACK_B_FULL",
+      "owner": "L04",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "15-4": {
+      "file": "vi/book/15-thue-va-mua-nha.md",
+      "ch": 15,
+      "no": 4,
+      "mode": "TRACK_B_FULL",
+      "owner": "L04",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "15-5": {
+      "file": "vi/book/15-thue-va-mua-nha.md",
+      "ch": 15,
+      "no": 5,
+      "mode": "TRACK_B_FULL",
+      "owner": "L04",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "15-6": {
+      "file": "vi/book/15-thue-va-mua-nha.md",
+      "ch": 15,
+      "no": 6,
+      "mode": "TRACK_B_FULL",
+      "owner": "L04",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "15-7": {
+      "file": "vi/book/15-thue-va-mua-nha.md",
+      "ch": 15,
+      "no": 7,
+      "mode": "TRACK_B_FULL",
+      "owner": "L04",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "15-8": {
+      "file": "vi/book/15-thue-va-mua-nha.md",
+      "ch": 15,
+      "no": 8,
+      "mode": "TRACK_B_FULL",
+      "owner": "L04",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "15-9": {
+      "file": "vi/book/15-thue-va-mua-nha.md",
+      "ch": 15,
+      "no": 9,
+      "mode": "TRACK_B_FULL",
+      "owner": "L04",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "15-10": {
+      "file": "vi/book/15-thue-va-mua-nha.md",
+      "ch": 15,
+      "no": 10,
+      "mode": "TRACK_B_FULL",
+      "owner": "L04",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "15-11": {
+      "file": "vi/book/15-thue-va-mua-nha.md",
+      "ch": 15,
+      "no": 11,
+      "mode": "TRACK_B_FULL",
+      "owner": "L04",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "15-12": {
+      "file": "vi/book/15-thue-va-mua-nha.md",
+      "ch": 15,
+      "no": 12,
+      "mode": "TRACK_B_FULL",
+      "owner": "L04",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "15-13": {
+      "file": "vi/book/15-thue-va-mua-nha.md",
+      "ch": 15,
+      "no": 13,
+      "mode": "TRACK_B_FULL",
+      "owner": "L04",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "15-14": {
+      "file": "vi/book/15-thue-va-mua-nha.md",
+      "ch": 15,
+      "no": 14,
+      "mode": "TRACK_B_FULL",
+      "owner": "L04",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "15-15": {
+      "file": "vi/book/15-thue-va-mua-nha.md",
+      "ch": 15,
+      "no": 15,
+      "mode": "TRACK_B_FULL",
+      "owner": "L04",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "15-16": {
+      "file": "vi/book/15-thue-va-mua-nha.md",
+      "ch": 15,
+      "no": 16,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L04",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "15-17": {
+      "file": "vi/book/15-thue-va-mua-nha.md",
+      "ch": 15,
+      "no": 17,
+      "mode": "TRACK_B_FULL",
+      "owner": "L04",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "15-18": {
+      "file": "vi/book/15-thue-va-mua-nha.md",
+      "ch": 15,
+      "no": 18,
+      "mode": "TRACK_B_FULL",
+      "owner": "L04",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "16-1": {
+      "file": "vi/book/16-song-sau-khi-mac-benh-man-tinh.md",
+      "ch": 16,
+      "no": 1,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "16-2": {
+      "file": "vi/book/16-song-sau-khi-mac-benh-man-tinh.md",
+      "ch": 16,
+      "no": 2,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "16-3": {
+      "file": "vi/book/16-song-sau-khi-mac-benh-man-tinh.md",
+      "ch": 16,
+      "no": 3,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": false
+    },
+    "16-4": {
+      "file": "vi/book/16-song-sau-khi-mac-benh-man-tinh.md",
+      "ch": 16,
+      "no": 4,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "16-5": {
+      "file": "vi/book/16-song-sau-khi-mac-benh-man-tinh.md",
+      "ch": 16,
+      "no": 5,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "16-6": {
+      "file": "vi/book/16-song-sau-khi-mac-benh-man-tinh.md",
+      "ch": 16,
+      "no": 6,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "16-7": {
+      "file": "vi/book/16-song-sau-khi-mac-benh-man-tinh.md",
+      "ch": 16,
+      "no": 7,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "16-8": {
+      "file": "vi/book/16-song-sau-khi-mac-benh-man-tinh.md",
+      "ch": 16,
+      "no": 8,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "16-9": {
+      "file": "vi/book/16-song-sau-khi-mac-benh-man-tinh.md",
+      "ch": 16,
+      "no": 9,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "16-10": {
+      "file": "vi/book/16-song-sau-khi-mac-benh-man-tinh.md",
+      "ch": 16,
+      "no": 10,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "16-11": {
+      "file": "vi/book/16-song-sau-khi-mac-benh-man-tinh.md",
+      "ch": 16,
+      "no": 11,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "16-12": {
+      "file": "vi/book/16-song-sau-khi-mac-benh-man-tinh.md",
+      "ch": 16,
+      "no": 12,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "16-13": {
+      "file": "vi/book/16-song-sau-khi-mac-benh-man-tinh.md",
+      "ch": 16,
+      "no": 13,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "16-14": {
+      "file": "vi/book/16-song-sau-khi-mac-benh-man-tinh.md",
+      "ch": 16,
+      "no": 14,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "17-1": {
+      "file": "vi/book/17-nha-co-nguoi-gia.md",
+      "ch": 17,
+      "no": 1,
+      "mode": "TRACK_B_FULL",
+      "owner": "L02",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "17-2": {
+      "file": "vi/book/17-nha-co-nguoi-gia.md",
+      "ch": 17,
+      "no": 2,
+      "mode": "TRACK_B_FULL",
+      "owner": "L02",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "17-3": {
+      "file": "vi/book/17-nha-co-nguoi-gia.md",
+      "ch": 17,
+      "no": 3,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": false
+    },
+    "17-4": {
+      "file": "vi/book/17-nha-co-nguoi-gia.md",
+      "ch": 17,
+      "no": 4,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "17-5": {
+      "file": "vi/book/17-nha-co-nguoi-gia.md",
+      "ch": 17,
+      "no": 5,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "17-6": {
+      "file": "vi/book/17-nha-co-nguoi-gia.md",
+      "ch": 17,
+      "no": 6,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "17-7": {
+      "file": "vi/book/17-nha-co-nguoi-gia.md",
+      "ch": 17,
+      "no": 7,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L05",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "17-8": {
+      "file": "vi/book/17-nha-co-nguoi-gia.md",
+      "ch": 17,
+      "no": 8,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "17-9": {
+      "file": "vi/book/17-nha-co-nguoi-gia.md",
+      "ch": 17,
+      "no": 9,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "17-10": {
+      "file": "vi/book/17-nha-co-nguoi-gia.md",
+      "ch": 17,
+      "no": 10,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "17-11": {
+      "file": "vi/book/17-nha-co-nguoi-gia.md",
+      "ch": 17,
+      "no": 11,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "17-12": {
+      "file": "vi/book/17-nha-co-nguoi-gia.md",
+      "ch": 17,
+      "no": 12,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L05",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "17-13": {
+      "file": "vi/book/17-nha-co-nguoi-gia.md",
+      "ch": 17,
+      "no": 13,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "18-1": {
+      "file": "vi/book/18-nuoi-con-co-dang-khong.md",
+      "ch": 18,
+      "no": 1,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L05",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "18-2": {
+      "file": "vi/book/18-nuoi-con-co-dang-khong.md",
+      "ch": 18,
+      "no": 2,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "18-3": {
+      "file": "vi/book/18-nuoi-con-co-dang-khong.md",
+      "ch": 18,
+      "no": 3,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "18-4": {
+      "file": "vi/book/18-nuoi-con-co-dang-khong.md",
+      "ch": 18,
+      "no": 4,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "18-5": {
+      "file": "vi/book/18-nuoi-con-co-dang-khong.md",
+      "ch": 18,
+      "no": 5,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "18-6": {
+      "file": "vi/book/18-nuoi-con-co-dang-khong.md",
+      "ch": 18,
+      "no": 6,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "18-7": {
+      "file": "vi/book/18-nuoi-con-co-dang-khong.md",
+      "ch": 18,
+      "no": 7,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": false
+    },
+    "19-1": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 1,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-2": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 2,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-3": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 3,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-4": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 4,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-5": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 5,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-6": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 6,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-7": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 7,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-8": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 8,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-9": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 9,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-10": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 10,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-11": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 11,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-12": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 12,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-13": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 13,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-14": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 14,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-15": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 15,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-16": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 16,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-17": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 17,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-18": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 18,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-19": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 19,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-20": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 20,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-21": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 21,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-22": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 22,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-23": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 23,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-24": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 24,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "19-25": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "ch": 19,
+      "no": 25,
+      "mode": "TRACK_B_FULL",
+      "owner": "L03",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "20-1": {
+      "file": "vi/book/20-cham-tre-so-sinh.md",
+      "ch": 20,
+      "no": 1,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "20-2": {
+      "file": "vi/book/20-cham-tre-so-sinh.md",
+      "ch": 20,
+      "no": 2,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "20-3": {
+      "file": "vi/book/20-cham-tre-so-sinh.md",
+      "ch": 20,
+      "no": 3,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "20-4": {
+      "file": "vi/book/20-cham-tre-so-sinh.md",
+      "ch": 20,
+      "no": 4,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "20-5": {
+      "file": "vi/book/20-cham-tre-so-sinh.md",
+      "ch": 20,
+      "no": 5,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "20-6": {
+      "file": "vi/book/20-cham-tre-so-sinh.md",
+      "ch": 20,
+      "no": 6,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "20-7": {
+      "file": "vi/book/20-cham-tre-so-sinh.md",
+      "ch": 20,
+      "no": 7,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": true
+    },
+    "20-8": {
+      "file": "vi/book/20-cham-tre-so-sinh.md",
+      "ch": 20,
+      "no": 8,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "20-9": {
+      "file": "vi/book/20-cham-tre-so-sinh.md",
+      "ch": 20,
+      "no": 9,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "20-10": {
+      "file": "vi/book/20-cham-tre-so-sinh.md",
+      "ch": 20,
+      "no": 10,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "20-11": {
+      "file": "vi/book/20-cham-tre-so-sinh.md",
+      "ch": 20,
+      "no": 11,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "20-12": {
+      "file": "vi/book/20-cham-tre-so-sinh.md",
+      "ch": 20,
+      "no": 12,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "20-13": {
+      "file": "vi/book/20-cham-tre-so-sinh.md",
+      "ch": 20,
+      "no": 13,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": true
+    },
+    "20-14": {
+      "file": "vi/book/20-cham-tre-so-sinh.md",
+      "ch": 20,
+      "no": 14,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "20-15": {
+      "file": "vi/book/20-cham-tre-so-sinh.md",
+      "ch": 20,
+      "no": 15,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "20-16": {
+      "file": "vi/book/20-cham-tre-so-sinh.md",
+      "ch": 20,
+      "no": 16,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "20-17": {
+      "file": "vi/book/20-cham-tre-so-sinh.md",
+      "ch": 20,
+      "no": 17,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "21-1": {
+      "file": "vi/book/21-du-lich-va-an-toan-nuoc-ngoai.md",
+      "ch": 21,
+      "no": 1,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "21-2": {
+      "file": "vi/book/21-du-lich-va-an-toan-nuoc-ngoai.md",
+      "ch": 21,
+      "no": 2,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "21-3": {
+      "file": "vi/book/21-du-lich-va-an-toan-nuoc-ngoai.md",
+      "ch": 21,
+      "no": 3,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "21-4": {
+      "file": "vi/book/21-du-lich-va-an-toan-nuoc-ngoai.md",
+      "ch": 21,
+      "no": 4,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "21-5": {
+      "file": "vi/book/21-du-lich-va-an-toan-nuoc-ngoai.md",
+      "ch": 21,
+      "no": 5,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "21-6": {
+      "file": "vi/book/21-du-lich-va-an-toan-nuoc-ngoai.md",
+      "ch": 21,
+      "no": 6,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "21-7": {
+      "file": "vi/book/21-du-lich-va-an-toan-nuoc-ngoai.md",
+      "ch": 21,
+      "no": 7,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "21-8": {
+      "file": "vi/book/21-du-lich-va-an-toan-nuoc-ngoai.md",
+      "ch": 21,
+      "no": 8,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "21-9": {
+      "file": "vi/book/21-du-lich-va-an-toan-nuoc-ngoai.md",
+      "ch": 21,
+      "no": 9,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "21-10": {
+      "file": "vi/book/21-du-lich-va-an-toan-nuoc-ngoai.md",
+      "ch": 21,
+      "no": 10,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "21-11": {
+      "file": "vi/book/21-du-lich-va-an-toan-nuoc-ngoai.md",
+      "ch": 21,
+      "no": 11,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "21-12": {
+      "file": "vi/book/21-du-lich-va-an-toan-nuoc-ngoai.md",
+      "ch": 21,
+      "no": 12,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": false
+    },
+    "21-13": {
+      "file": "vi/book/21-du-lich-va-an-toan-nuoc-ngoai.md",
+      "ch": 21,
+      "no": 13,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "22-1": {
+      "file": "vi/book/22-thu-gian-the-nao.md",
+      "ch": 22,
+      "no": 1,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "22-2": {
+      "file": "vi/book/22-thu-gian-the-nao.md",
+      "ch": 22,
+      "no": 2,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "22-3": {
+      "file": "vi/book/22-thu-gian-the-nao.md",
+      "ch": 22,
+      "no": 3,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "22-4": {
+      "file": "vi/book/22-thu-gian-the-nao.md",
+      "ch": 22,
+      "no": 4,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "22-5": {
+      "file": "vi/book/22-thu-gian-the-nao.md",
+      "ch": 22,
+      "no": 5,
+      "mode": "TRACK_B_FULL",
+      "owner": "L01",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "22-6": {
+      "file": "vi/book/22-thu-gian-the-nao.md",
+      "ch": 22,
+      "no": 6,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "22-7": {
+      "file": "vi/book/22-thu-gian-the-nao.md",
+      "ch": 22,
+      "no": 7,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "22-8": {
+      "file": "vi/book/22-thu-gian-the-nao.md",
+      "ch": 22,
+      "no": 8,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "22-9": {
+      "file": "vi/book/22-thu-gian-the-nao.md",
+      "ch": 22,
+      "no": 9,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "22-10": {
+      "file": "vi/book/22-thu-gian-the-nao.md",
+      "ch": 22,
+      "no": 10,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "22-11": {
+      "file": "vi/book/22-thu-gian-the-nao.md",
+      "ch": 22,
+      "no": 11,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "22-12": {
+      "file": "vi/book/22-thu-gian-the-nao.md",
+      "ch": 22,
+      "no": 12,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "22-13": {
+      "file": "vi/book/22-thu-gian-the-nao.md",
+      "ch": 22,
+      "no": 13,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "23-1": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 1,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "23-2": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 2,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "23-3": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 3,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "23-4": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 4,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "23-5": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 5,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "23-6": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 6,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "23-7": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 7,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "23-8": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 8,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "23-9": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 9,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "23-10": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 10,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "23-11": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 11,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "23-12": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 12,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "23-13": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 13,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "23-14": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 14,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "23-15": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 15,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "23-16": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 16,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "23-17": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 17,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "23-18": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 18,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "23-19": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 19,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "23-20": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 20,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "23-21": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 21,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "23-22": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 22,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "23-23": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 23,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "23-24": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 24,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "23-25": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "ch": 23,
+      "no": 25,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "24-1": {
+      "file": "vi/book/24-di-kham-benh.md",
+      "ch": 24,
+      "no": 1,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "24-2": {
+      "file": "vi/book/24-di-kham-benh.md",
+      "ch": 24,
+      "no": 2,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "24-3": {
+      "file": "vi/book/24-di-kham-benh.md",
+      "ch": 24,
+      "no": 3,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "24-4": {
+      "file": "vi/book/24-di-kham-benh.md",
+      "ch": 24,
+      "no": 4,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "24-5": {
+      "file": "vi/book/24-di-kham-benh.md",
+      "ch": 24,
+      "no": 5,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "24-6": {
+      "file": "vi/book/24-di-kham-benh.md",
+      "ch": 24,
+      "no": 6,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "24-7": {
+      "file": "vi/book/24-di-kham-benh.md",
+      "ch": 24,
+      "no": 7,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "24-8": {
+      "file": "vi/book/24-di-kham-benh.md",
+      "ch": 24,
+      "no": 8,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "24-9": {
+      "file": "vi/book/24-di-kham-benh.md",
+      "ch": 24,
+      "no": 9,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "24-10": {
+      "file": "vi/book/24-di-kham-benh.md",
+      "ch": 24,
+      "no": 10,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "24-11": {
+      "file": "vi/book/24-di-kham-benh.md",
+      "ch": 24,
+      "no": 11,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "24-12": {
+      "file": "vi/book/24-di-kham-benh.md",
+      "ch": 24,
+      "no": 12,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "24-13": {
+      "file": "vi/book/24-di-kham-benh.md",
+      "ch": 24,
+      "no": 13,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L09",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "24-14": {
+      "file": "vi/book/24-di-kham-benh.md",
+      "ch": 24,
+      "no": 14,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "24-15": {
+      "file": "vi/book/24-di-kham-benh.md",
+      "ch": 24,
+      "no": 15,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "25-1": {
+      "file": "vi/book/25-viec-phai-lam-khi-nguoi-than-qua-doi.md",
+      "ch": 25,
+      "no": 1,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "25-2": {
+      "file": "vi/book/25-viec-phai-lam-khi-nguoi-than-qua-doi.md",
+      "ch": 25,
+      "no": 2,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "25-3": {
+      "file": "vi/book/25-viec-phai-lam-khi-nguoi-than-qua-doi.md",
+      "ch": 25,
+      "no": 3,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "25-4": {
+      "file": "vi/book/25-viec-phai-lam-khi-nguoi-than-qua-doi.md",
+      "ch": 25,
+      "no": 4,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "25-5": {
+      "file": "vi/book/25-viec-phai-lam-khi-nguoi-than-qua-doi.md",
+      "ch": 25,
+      "no": 5,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "25-6": {
+      "file": "vi/book/25-viec-phai-lam-khi-nguoi-than-qua-doi.md",
+      "ch": 25,
+      "no": 6,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "25-7": {
+      "file": "vi/book/25-viec-phai-lam-khi-nguoi-than-qua-doi.md",
+      "ch": 25,
+      "no": 7,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "25-8": {
+      "file": "vi/book/25-viec-phai-lam-khi-nguoi-than-qua-doi.md",
+      "ch": 25,
+      "no": 8,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "25-9": {
+      "file": "vi/book/25-viec-phai-lam-khi-nguoi-than-qua-doi.md",
+      "ch": 25,
+      "no": 9,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "25-10": {
+      "file": "vi/book/25-viec-phai-lam-khi-nguoi-than-qua-doi.md",
+      "ch": 25,
+      "no": 10,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "25-11": {
+      "file": "vi/book/25-viec-phai-lam-khi-nguoi-than-qua-doi.md",
+      "ch": 25,
+      "no": 11,
+      "mode": "TRACK_B_FULL",
+      "owner": "L02",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "25-12": {
+      "file": "vi/book/25-viec-phai-lam-khi-nguoi-than-qua-doi.md",
+      "ch": 25,
+      "no": 12,
+      "mode": "TRACK_B_FULL",
+      "owner": "L02",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "26-1": {
+      "file": "vi/book/26-lam-mot-website-hoac-nen-tang.md",
+      "ch": 26,
+      "no": 1,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "26-2": {
+      "file": "vi/book/26-lam-mot-website-hoac-nen-tang.md",
+      "ch": 26,
+      "no": 2,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "26-3": {
+      "file": "vi/book/26-lam-mot-website-hoac-nen-tang.md",
+      "ch": 26,
+      "no": 3,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "26-4": {
+      "file": "vi/book/26-lam-mot-website-hoac-nen-tang.md",
+      "ch": 26,
+      "no": 4,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "26-5": {
+      "file": "vi/book/26-lam-mot-website-hoac-nen-tang.md",
+      "ch": 26,
+      "no": 5,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "26-6": {
+      "file": "vi/book/26-lam-mot-website-hoac-nen-tang.md",
+      "ch": 26,
+      "no": 6,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "26-7": {
+      "file": "vi/book/26-lam-mot-website-hoac-nen-tang.md",
+      "ch": 26,
+      "no": 7,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "26-8": {
+      "file": "vi/book/26-lam-mot-website-hoac-nen-tang.md",
+      "ch": 26,
+      "no": 8,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "26-9": {
+      "file": "vi/book/26-lam-mot-website-hoac-nen-tang.md",
+      "ch": 26,
+      "no": 9,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "26-10": {
+      "file": "vi/book/26-lam-mot-website-hoac-nen-tang.md",
+      "ch": 26,
+      "no": 10,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "26-11": {
+      "file": "vi/book/26-lam-mot-website-hoac-nen-tang.md",
+      "ch": 26,
+      "no": 11,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "26-12": {
+      "file": "vi/book/26-lam-mot-website-hoac-nen-tang.md",
+      "ch": 26,
+      "no": 12,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "26-13": {
+      "file": "vi/book/26-lam-mot-website-hoac-nen-tang.md",
+      "ch": 26,
+      "no": 13,
+      "mode": "TRACK_B_FULL",
+      "owner": "L08",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "27-1": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "ch": 27,
+      "no": 1,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "27-2": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "ch": 27,
+      "no": 2,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "27-3": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "ch": 27,
+      "no": 3,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "27-4": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "ch": 27,
+      "no": 4,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "27-5": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "ch": 27,
+      "no": 5,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "27-6": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "ch": 27,
+      "no": 6,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "27-7": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "ch": 27,
+      "no": 7,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "27-8": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "ch": 27,
+      "no": 8,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "27-9": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "ch": 27,
+      "no": 9,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "27-10": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "ch": 27,
+      "no": 10,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "27-11": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "ch": 27,
+      "no": 11,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "27-12": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "ch": 27,
+      "no": 12,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "27-13": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "ch": 27,
+      "no": 13,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "27-14": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "ch": 27,
+      "no": 14,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "27-15": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "ch": 27,
+      "no": 15,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "27-16": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "ch": 27,
+      "no": 16,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "27-17": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "ch": 27,
+      "no": 17,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "27-18": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "ch": 27,
+      "no": 18,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "27-19": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "ch": 27,
+      "no": 19,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "27-20": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "ch": 27,
+      "no": 20,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "28-1": {
+      "file": "vi/book/28-dung-vi-ngoai-hinh-pha-hong-suc-khoe.md",
+      "ch": 28,
+      "no": 1,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "28-2": {
+      "file": "vi/book/28-dung-vi-ngoai-hinh-pha-hong-suc-khoe.md",
+      "ch": 28,
+      "no": 2,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "28-3": {
+      "file": "vi/book/28-dung-vi-ngoai-hinh-pha-hong-suc-khoe.md",
+      "ch": 28,
+      "no": 3,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "28-4": {
+      "file": "vi/book/28-dung-vi-ngoai-hinh-pha-hong-suc-khoe.md",
+      "ch": 28,
+      "no": 4,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "28-5": {
+      "file": "vi/book/28-dung-vi-ngoai-hinh-pha-hong-suc-khoe.md",
+      "ch": 28,
+      "no": 5,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "28-6": {
+      "file": "vi/book/28-dung-vi-ngoai-hinh-pha-hong-suc-khoe.md",
+      "ch": 28,
+      "no": 6,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": true
+    },
+    "28-7": {
+      "file": "vi/book/28-dung-vi-ngoai-hinh-pha-hong-suc-khoe.md",
+      "ch": 28,
+      "no": 7,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": true
+    },
+    "28-8": {
+      "file": "vi/book/28-dung-vi-ngoai-hinh-pha-hong-suc-khoe.md",
+      "ch": 28,
+      "no": 8,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "28-9": {
+      "file": "vi/book/28-dung-vi-ngoai-hinh-pha-hong-suc-khoe.md",
+      "ch": 28,
+      "no": 9,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": true
+    },
+    "28-10": {
+      "file": "vi/book/28-dung-vi-ngoai-hinh-pha-hong-suc-khoe.md",
+      "ch": 28,
+      "no": 10,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "29-1": {
+      "file": "vi/book/29-sau-khi-gap-cu-soc-lon.md",
+      "ch": 29,
+      "no": 1,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "29-2": {
+      "file": "vi/book/29-sau-khi-gap-cu-soc-lon.md",
+      "ch": 29,
+      "no": 2,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "29-3": {
+      "file": "vi/book/29-sau-khi-gap-cu-soc-lon.md",
+      "ch": 29,
+      "no": 3,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "29-4": {
+      "file": "vi/book/29-sau-khi-gap-cu-soc-lon.md",
+      "ch": 29,
+      "no": 4,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "29-5": {
+      "file": "vi/book/29-sau-khi-gap-cu-soc-lon.md",
+      "ch": 29,
+      "no": 5,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "29-6": {
+      "file": "vi/book/29-sau-khi-gap-cu-soc-lon.md",
+      "ch": 29,
+      "no": 6,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "29-7": {
+      "file": "vi/book/29-sau-khi-gap-cu-soc-lon.md",
+      "ch": 29,
+      "no": 7,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "29-8": {
+      "file": "vi/book/29-sau-khi-gap-cu-soc-lon.md",
+      "ch": 29,
+      "no": 8,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "29-9": {
+      "file": "vi/book/29-sau-khi-gap-cu-soc-lon.md",
+      "ch": 29,
+      "no": 9,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "29-10": {
+      "file": "vi/book/29-sau-khi-gap-cu-soc-lon.md",
+      "ch": 29,
+      "no": 10,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": false
+    },
+    "29-11": {
+      "file": "vi/book/29-sau-khi-gap-cu-soc-lon.md",
+      "ch": 29,
+      "no": 11,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "29-12": {
+      "file": "vi/book/29-sau-khi-gap-cu-soc-lon.md",
+      "ch": 29,
+      "no": 12,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": false
+    },
+    "29-13": {
+      "file": "vi/book/29-sau-khi-gap-cu-soc-lon.md",
+      "ch": 29,
+      "no": 13,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "29-14": {
+      "file": "vi/book/29-sau-khi-gap-cu-soc-lon.md",
+      "ch": 29,
+      "no": 14,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L03",
+      "triageTier": "P1",
+      "wasChinaOnly": false
+    },
+    "30-1": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 1,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "30-2": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 2,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "30-3": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 3,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "30-4": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 4,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "30-5": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 5,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "30-6": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 6,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "30-7": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 7,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "30-8": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 8,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "30-9": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 9,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "30-10": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 10,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "30-11": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 11,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "30-12": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 12,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "30-13": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 13,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "30-14": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 14,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": false,
+      "note": "Reclassified Wave A2: gaming disorder research edited by A14, NPPA 2021 minor 1-hour curfew handed off to L05."
+    },
+    "30-15": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 15,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": false,
+      "note": "Reclassified Wave A2: suicide risk & 12356 triage edited by A14, Art.17 Minor Protection Law & Art.2 Anti-Domestic Violence Law handed off to L05."
+    },
+    "30-16": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 16,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "30-17": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 17,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "30-18": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 18,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "30-19": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 19,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "30-20": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 20,
+      "mode": "TRACK_B_FULL",
+      "owner": "L05",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "30-21": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "ch": 30,
+      "no": 21,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "31-1": {
+      "file": "vi/book/31-nhung-con-duong-sau-tuoi-muoi-tam.md",
+      "ch": 31,
+      "no": 1,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "31-2": {
+      "file": "vi/book/31-nhung-con-duong-sau-tuoi-muoi-tam.md",
+      "ch": 31,
+      "no": 2,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "31-3": {
+      "file": "vi/book/31-nhung-con-duong-sau-tuoi-muoi-tam.md",
+      "ch": 31,
+      "no": 3,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "31-4": {
+      "file": "vi/book/31-nhung-con-duong-sau-tuoi-muoi-tam.md",
+      "ch": 31,
+      "no": 4,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "31-5": {
+      "file": "vi/book/31-nhung-con-duong-sau-tuoi-muoi-tam.md",
+      "ch": 31,
+      "no": 5,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "31-6": {
+      "file": "vi/book/31-nhung-con-duong-sau-tuoi-muoi-tam.md",
+      "ch": 31,
+      "no": 6,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "31-7": {
+      "file": "vi/book/31-nhung-con-duong-sau-tuoi-muoi-tam.md",
+      "ch": 31,
+      "no": 7,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "31-8": {
+      "file": "vi/book/31-nhung-con-duong-sau-tuoi-muoi-tam.md",
+      "ch": 31,
+      "no": 8,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "31-9": {
+      "file": "vi/book/31-nhung-con-duong-sau-tuoi-muoi-tam.md",
+      "ch": 31,
+      "no": 9,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "31-10": {
+      "file": "vi/book/31-nhung-con-duong-sau-tuoi-muoi-tam.md",
+      "ch": 31,
+      "no": 10,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "31-11": {
+      "file": "vi/book/31-nhung-con-duong-sau-tuoi-muoi-tam.md",
+      "ch": 31,
+      "no": 11,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "31-12": {
+      "file": "vi/book/31-nhung-con-duong-sau-tuoi-muoi-tam.md",
+      "ch": 31,
+      "no": 12,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "31-13": {
+      "file": "vi/book/31-nhung-con-duong-sau-tuoi-muoi-tam.md",
+      "ch": 31,
+      "no": 13,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "31-14": {
+      "file": "vi/book/31-nhung-con-duong-sau-tuoi-muoi-tam.md",
+      "ch": 31,
+      "no": 14,
+      "mode": "TRACK_B_FULL",
+      "owner": "L10",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "31-15": {
+      "file": "vi/book/31-nhung-con-duong-sau-tuoi-muoi-tam.md",
+      "ch": 31,
+      "no": 15,
+      "mode": "TRACK_B_FULL",
+      "owner": "L06",
+      "triageTier": "P0",
+      "wasChinaOnly": true
+    },
+    "31-16": {
+      "file": "vi/book/31-nhung-con-duong-sau-tuoi-muoi-tam.md",
+      "ch": 31,
+      "no": 16,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "31-17": {
+      "file": "vi/book/31-nhung-con-duong-sau-tuoi-muoi-tam.md",
+      "ch": 31,
+      "no": 17,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "32-1": {
+      "file": "vi/book/32-du-hoc-nuoc-ngoai.md",
+      "ch": 32,
+      "no": 1,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "32-2": {
+      "file": "vi/book/32-du-hoc-nuoc-ngoai.md",
+      "ch": 32,
+      "no": 2,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "32-3": {
+      "file": "vi/book/32-du-hoc-nuoc-ngoai.md",
+      "ch": 32,
+      "no": 3,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "32-4": {
+      "file": "vi/book/32-du-hoc-nuoc-ngoai.md",
+      "ch": 32,
+      "no": 4,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "32-5": {
+      "file": "vi/book/32-du-hoc-nuoc-ngoai.md",
+      "ch": 32,
+      "no": 5,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "32-6": {
+      "file": "vi/book/32-du-hoc-nuoc-ngoai.md",
+      "ch": 32,
+      "no": 6,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "32-7": {
+      "file": "vi/book/32-du-hoc-nuoc-ngoai.md",
+      "ch": 32,
+      "no": 7,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "32-8": {
+      "file": "vi/book/32-du-hoc-nuoc-ngoai.md",
+      "ch": 32,
+      "no": 8,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "32-9": {
+      "file": "vi/book/32-du-hoc-nuoc-ngoai.md",
+      "ch": 32,
+      "no": 9,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "32-10": {
+      "file": "vi/book/32-du-hoc-nuoc-ngoai.md",
+      "ch": 32,
+      "no": 10,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L10",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "32-11": {
+      "file": "vi/book/32-du-hoc-nuoc-ngoai.md",
+      "ch": 32,
+      "no": 11,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "32-12": {
+      "file": "vi/book/32-du-hoc-nuoc-ngoai.md",
+      "ch": 32,
+      "no": 12,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "33-1": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 1,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "33-2": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 2,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "33-3": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 3,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "33-4": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 4,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "33-5": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 5,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "33-6": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 6,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "33-7": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 7,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L09",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "33-8": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 8,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L09",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "33-9": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 9,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L09",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "33-10": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 10,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "33-11": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 11,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "33-12": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 12,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L09",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "33-13": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 13,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "33-14": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 14,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "33-15": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 15,
+      "mode": "TRACK_B_P2_HYBRID",
+      "owner": "L09",
+      "triageTier": "P2",
+      "wasChinaOnly": true
+    },
+    "33-16": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 16,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "33-17": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 17,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "33-18": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 18,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "33-19": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 19,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "33-20": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 20,
+      "mode": "TRACK_B_FULL",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": true
+    },
+    "33-21": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "ch": 33,
+      "no": 21,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "34-1": {
+      "file": "vi/book/34-thuoc-san-trong-nha-dung-de-uong-thanh-hoa.md",
+      "ch": 34,
+      "no": 1,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "34-2": {
+      "file": "vi/book/34-thuoc-san-trong-nha-dung-de-uong-thanh-hoa.md",
+      "ch": 34,
+      "no": 2,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": true
+    },
+    "34-3": {
+      "file": "vi/book/34-thuoc-san-trong-nha-dung-de-uong-thanh-hoa.md",
+      "ch": 34,
+      "no": 3,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "34-4": {
+      "file": "vi/book/34-thuoc-san-trong-nha-dung-de-uong-thanh-hoa.md",
+      "ch": 34,
+      "no": 4,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": true
+    },
+    "34-5": {
+      "file": "vi/book/34-thuoc-san-trong-nha-dung-de-uong-thanh-hoa.md",
+      "ch": 34,
+      "no": 5,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "34-6": {
+      "file": "vi/book/34-thuoc-san-trong-nha-dung-de-uong-thanh-hoa.md",
+      "ch": 34,
+      "no": 6,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": true
+    },
+    "34-7": {
+      "file": "vi/book/34-thuoc-san-trong-nha-dung-de-uong-thanh-hoa.md",
+      "ch": 34,
+      "no": 7,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "34-8": {
+      "file": "vi/book/34-thuoc-san-trong-nha-dung-de-uong-thanh-hoa.md",
+      "ch": 34,
+      "no": 8,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "34-9": {
+      "file": "vi/book/34-thuoc-san-trong-nha-dung-de-uong-thanh-hoa.md",
+      "ch": 34,
+      "no": 9,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "34-10": {
+      "file": "vi/book/34-thuoc-san-trong-nha-dung-de-uong-thanh-hoa.md",
+      "ch": 34,
+      "no": 10,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": true
+    },
+    "34-11": {
+      "file": "vi/book/34-thuoc-san-trong-nha-dung-de-uong-thanh-hoa.md",
+      "ch": 34,
+      "no": 11,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "34-12": {
+      "file": "vi/book/34-thuoc-san-trong-nha-dung-de-uong-thanh-hoa.md",
+      "ch": 34,
+      "no": 12,
+      "mode": "MIXED_HANDOFF",
+      "owner": "L09",
+      "triageTier": "P1",
+      "wasChinaOnly": false
+    },
+    "34-13": {
+      "file": "vi/book/34-thuoc-san-trong-nha-dung-de-uong-thanh-hoa.md",
+      "ch": 34,
+      "no": 13,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    },
+    "34-14": {
+      "file": "vi/book/34-thuoc-san-trong-nha-dung-de-uong-thanh-hoa.md",
+      "ch": 34,
+      "no": 14,
+      "mode": "TRACK_A_UNIVERSAL",
+      "owner": "TRACK_A",
+      "triageTier": "A",
+      "wasChinaOnly": false
+    }
+  },
+  "chapterIntros": {
+    "ch-01": {
+      "file": "vi/book/01-dung-chet-som.md",
+      "owner": "L10",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-02": {
+      "file": "vi/book/02-dung-chet-tu-tu.md",
+      "owner": "TRACK_A",
+      "mode": "TRACK_A_UNIVERSAL"
+    },
+    "ch-03": {
+      "file": "vi/book/03-dung-lang-phi-suc-luc.md",
+      "owner": "L10",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-04": {
+      "file": "vi/book/04-dung-lang-phi-thoi-gian.md",
+      "owner": "TRACK_A",
+      "mode": "TRACK_A_UNIVERSAL"
+    },
+    "ch-05": {
+      "file": "vi/book/05-dung-lang-phi-tien.md",
+      "owner": "L07",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-06": {
+      "file": "vi/book/06-danh-sach-nen-tranh.md",
+      "owner": "TRACK_A",
+      "mode": "TRACK_A_UNIVERSAL"
+    },
+    "ch-07": {
+      "file": "vi/book/07-song-khi-khong-co-tien.md",
+      "owner": "L03",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-08": {
+      "file": "vi/book/08-dung-tu-chuoc-hoa-vao-than.md",
+      "owner": "L01",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-09": {
+      "file": "vi/book/09-lan-san-do-phap-luat-de-vi-pham.md",
+      "owner": "L01",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-10": {
+      "file": "vi/book/10-yeu-va-cuoi-co-dang-khong.md",
+      "owner": "L05",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-11": {
+      "file": "vi/book/11-lan-san-do-cua-dan-ky-thuat.md",
+      "owner": "L08",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-12": {
+      "file": "vi/book/12-khoi-nghiep-va-lam-an.md",
+      "owner": "L07",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-13": {
+      "file": "vi/book/13-tinh-huong-khan-cap.md",
+      "owner": "L01",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-14": {
+      "file": "vi/book/14-tai-khoan-va-an-toan-thong-tin.md",
+      "owner": "L08",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-15": {
+      "file": "vi/book/15-thue-va-mua-nha.md",
+      "owner": "L04",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-16": {
+      "file": "vi/book/16-song-sau-khi-mac-benh-man-tinh.md",
+      "owner": "TRACK_A",
+      "mode": "TRACK_A_UNIVERSAL"
+    },
+    "ch-17": {
+      "file": "vi/book/17-nha-co-nguoi-gia.md",
+      "owner": "L02",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-18": {
+      "file": "vi/book/18-nuoi-con-co-dang-khong.md",
+      "owner": "L05",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-19": {
+      "file": "vi/book/19-di-lam-nghi-viec-va-tai-nan-lao-dong.md",
+      "owner": "L03",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-20": {
+      "file": "vi/book/20-cham-tre-so-sinh.md",
+      "owner": "TRACK_A",
+      "mode": "TRACK_A_UNIVERSAL"
+    },
+    "ch-21": {
+      "file": "vi/book/21-du-lich-va-an-toan-nuoc-ngoai.md",
+      "owner": "L10",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-22": {
+      "file": "vi/book/22-thu-gian-the-nao.md",
+      "owner": "TRACK_A",
+      "mode": "TRACK_A_UNIVERSAL"
+    },
+    "ch-23": {
+      "file": "vi/book/23-hoc-ky-nang-gi-dang.md",
+      "owner": "L10",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-24": {
+      "file": "vi/book/24-di-kham-benh.md",
+      "owner": "L09",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-25": {
+      "file": "vi/book/25-viec-phai-lam-khi-nguoi-than-qua-doi.md",
+      "owner": "L09",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-26": {
+      "file": "vi/book/26-lam-mot-website-hoac-nen-tang.md",
+      "owner": "L08",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-27": {
+      "file": "vi/book/27-mang-thai-va-sinh-con.md",
+      "owner": "TRACK_A",
+      "mode": "TRACK_A_UNIVERSAL"
+    },
+    "ch-28": {
+      "file": "vi/book/28-dung-vi-ngoai-hinh-pha-hong-suc-khoe.md",
+      "owner": "TRACK_A",
+      "mode": "TRACK_A_UNIVERSAL"
+    },
+    "ch-29": {
+      "file": "vi/book/29-sau-khi-gap-cu-soc-lon.md",
+      "owner": "L09",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-30": {
+      "file": "vi/book/30-con-cai-tuoi-di-hoc.md",
+      "owner": "TRACK_A",
+      "mode": "TRACK_A_UNIVERSAL"
+    },
+    "ch-31": {
+      "file": "vi/book/31-nhung-con-duong-sau-tuoi-muoi-tam.md",
+      "owner": "L10",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-32": {
+      "file": "vi/book/32-du-hoc-nuoc-ngoai.md",
+      "owner": "L10",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-33": {
+      "file": "vi/book/33-song-sau-khi-khuyet-tat.md",
+      "owner": "L09",
+      "mode": "TRACK_B_FULL"
+    },
+    "ch-34": {
+      "file": "vi/book/34-thuoc-san-trong-nha-dung-de-uong-thanh-hoa.md",
+      "owner": "TRACK_A",
+      "mode": "TRACK_A_UNIVERSAL"
+    }
+  },
+  "docs": {
+    "bi-cat-giam-roi-lam-gi-truoc.md": {
+      "file": "vi/docs/bi-cat-giam-roi-lam-gi-truoc.md",
+      "owner": "L03",
+      "mode": "TRACK_B_FULL",
+      "triageTier": "P0"
+    },
+    "cuoi-co-dang-khong.md": {
+      "file": "vi/docs/cuoi-co-dang-khong.md",
+      "owner": "L05",
+      "mode": "TRACK_B_FULL",
+      "triageTier": "P1"
+    },
+    "danh-muc-do-dung-khan-cap-gia-dinh.md": {
+      "file": "vi/docs/danh-muc-do-dung-khan-cap-gia-dinh.md",
+      "owner": "TRACK_A",
+      "mode": "TRACK_A_UNIVERSAL",
+      "triageTier": "A"
+    },
+    "gap-nguoi-la-bi-nan-co-nen-dung-lai.md": {
+      "file": "vi/docs/gap-nguoi-la-bi-nan-co-nen-dung-lai.md",
+      "owner": "L01",
+      "mode": "TRACK_B_FULL",
+      "triageTier": "P0"
+    },
+    "lam-nen-tang-can-nhung-giay-phep-gi.md": {
+      "file": "vi/docs/lam-nen-tang-can-nhung-giay-phep-gi.md",
+      "owner": "L08",
+      "mode": "TRACK_B_FULL",
+      "triageTier": "P1"
+    },
+    "nhip-dong-ho-sinh-hoc-va-ca-dem.md": {
+      "file": "vi/docs/nhip-dong-ho-sinh-hoc-va-ca-dem.md",
+      "owner": "TRACK_A",
+      "mode": "TRACK_A_UNIVERSAL",
+      "triageTier": "A"
+    },
+    "truoc-khi-doi-viec-doi-thanh-pho.md": {
+      "file": "vi/docs/truoc-khi-doi-viec-doi-thanh-pho.md",
+      "owner": "L03",
+      "mode": "TRACK_B_FULL",
+      "triageTier": "P0"
+    },
+    "viec-can-lam-truoc-va-sau-khi-sinh-con.md": {
+      "file": "vi/docs/viec-can-lam-truoc-va-sau-khi-sinh-con.md",
+      "owner": "L09",
+      "mode": "TRACK_B_FULL",
+      "triageTier": "P1"
+    },
+    "vua-chan-doan-benh-man-tinh.md": {
+      "file": "vi/docs/vua-chan-doan-benh-man-tinh.md",
+      "owner": "L09",
+      "mode": "MIXED_HANDOFF",
+      "triageTier": "P1"
+    }
+  }
+}

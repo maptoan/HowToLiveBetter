@@ -1,0 +1,39 @@
+{
+  "name": "cam-nang-song-dang-gia-webapp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:corpus": "node scripts/build-corpus.mjs",
+    "verify:corpus": "node scripts/verify-corpus.mjs",
+    "test:core": "node scripts/test-core.mjs",
+    "dev": "npm run build:corpus && vite",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run build:corpus && vite build",
+    "build:stage": "npm run build:corpus && vite build --outDir .dist-stage",
+    "publish:root": "npm run build:stage && node scripts/publish-root.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "^5.2.5",
+    "@tanstack/react-virtual": "^3.13.6",
+    "idb-keyval": "^6.2.1",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.6",
+    "@types/node": "^22.15.18",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "esbuild": "0.25.12",
+    "tailwindcss": "^4.1.6",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vite-plugin-pwa": "^1.0.0"
+  }
+}

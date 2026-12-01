@@ -44,7 +44,7 @@ const LABELS = ['Chi phí', 'Nói dễ hiểu', 'Lợi ích', 'Mức chứng c�
 function parseFields(body) {
   const out = [];
   let cur = null;
-  for (const line of body.split('\n')) {
+  for (const line of body.split(/\r?\n/)) {
     const m = line.match(/^- ([^:]+):\s*(.*)$/);
     if (m && LABELS.includes(m[1].trim())) { cur = { label: m[1].trim(), value: m[2] }; out.push(cur); continue; }
     if (m) { cur = null; continue; }
@@ -54,7 +54,7 @@ function parseFields(body) {
 }
 
 const chapters = bookFiles.map((f, i) => {
-  const text = readFileSync(resolve(VI, 'book', f), 'utf8').replace(/^\[[^\]]*\]\([^)]*\)\s*\n/, '');
+  const text = readFileSync(resolve(VI, 'book', f), 'utf8').replace(/\r\n/g, '\n').replace(/^\[[^\]]*\]\([^)]*\)\s*\n/, '');
   const hm = text.match(/^#\s+(\d+)\.\s*(.+)$/m);
   const no = hm ? Number(hm[1]) : i + 1;
   const title = hm ? hm[2].trim() : f;
@@ -115,7 +115,16 @@ const docPageByBasename = new Map();
 
 function renderMd(md) {
   const body = marked.parse(md);
-  return body.replace(/<!--[\s\S]*?-->/g, '');
+  // marked emits HTML void elements unclosed (<hr>, <br>, <img ...>), which is
+  // invalid in EPUB XHTML - self-close them here (single choke point for all
+  // md-derived HTML). The bare '---' line in
+  // vi/docs/danh-muc-do-dung-khan-cap-gia-dinh.md is the <hr> source.
+  return body
+    .replace(/<!--[\s\S]*?-->/g, '')
+    .replace(/<hr>/g, '<hr/>')
+    .replace(/<br>/g, '<br/>')
+    .replace(/<img((?:[^>"']|"[^"]*"|'[^']*')*)>/g, (m, attrs) =>
+      attrs.trimEnd().endsWith('/') ? m : `<img${attrs}/>`);
 }
 
 // Tham chiếu chéo trong bản dịch có bốn dạng:
@@ -134,7 +143,7 @@ const XREF_RE = new RegExp([
   String.raw`(?:phần|chương)\s+(\d{1,2})\s*,?\s*mục\s+(\d{1,3})\b`,
   String.raw`mục\s+(\d{1,3})((?:\s*(?:,|và|đến)\s*(?:mục\s+)?\d{1,3}\b)*)(\s*,?\s+(?:của\s+)?(?:phần|chương)\s+)(\d{1,2})\b`,
   String.raw`mục\s+(\d{1,3})\b`,
-].join('|'), 'g');
+].join('|'), 'gi');
 function xrefText(text, chNo) {
   return text.replace(XREF_RE, (m, c1, e1, e2, list, mid, c2, e3) => {
     if (c1) return xa(xhref(+c1, +e1), m);
@@ -191,6 +200,12 @@ const COST_LABEL = {
   'loi-ich': { lon: 'lợi ích lớn', vua: 'lợi ích vừa', nho: 'lợi ích nhỏ' },
   'quy-mo': { 'tu-vong': 'tuổi thọ', tien: 'tiền bạc', 'thoi-gian': 'thời gian', 'tu-do': 'tự do' },
 };
+const LAW_LABEL = {
+  vn: 'PL Việt Nam',
+  'vn-canh-bao': 'PL VN (khác bản gốc)',
+  'hon-hop-vn': 'Phổ quát · PL VN',
+  'tq-dac-thu': 'Đặc thù TQ',
+};
 function costLine(tag) {
   const kv = Object.fromEntries([...tag.matchAll(/([\w-]+)=([\w-]+)/g)].map(m => [m[1], m[2]]));
   const parts = [];
@@ -199,6 +214,9 @@ function costLine(tag) {
   if (kv['y-chi']) parts.push(COST_LABEL['y-chi'][kv['y-chi']]);
   if (kv['loi-ich']) parts.push(COST_LABEL['loi-ich'][kv['loi-ich']]);
   if (kv['quy-mo']) parts.push(COST_LABEL['quy-mo'][kv['quy-mo']]);
+  if (kv['phap-ly'] && LAW_LABEL[kv['phap-ly']]) {
+    parts.push(kv['moc-pl'] ? `${LAW_LABEL[kv['phap-ly']]} (${kv['moc-pl']})` : LAW_LABEL[kv['phap-ly']]);
+  }
   return parts.filter(Boolean).join(' · ');
 }
 
@@ -214,8 +232,8 @@ function entryHtml(e, chNo) {
   const cost = costLine(e.tag);
   const field = (cls, name, value, opts) => value ? `<div class="${cls}">\n${label(name)}\n${renderValue(value, chNo, opts)}\n</div>` : '';
   let note = f['Ghi chú'] ? renderValue(f['Ghi chú'], chNo) : '';
-  note = note.replace(/^<p>(Chỉ áp dụng ở Trung Quốc:|Chỉ tham khảo TQ:|Chỉ đúng ở Trung Quốc:)/, '<p><strong class="juris">$1</strong>');
-  note = note.replace(/^<p>(Còn tranh cãi|Tranh cãi)([:：.])/, '<p><strong class="disputed">$1$2</strong>');
+  note = note.replace(/^<p>(Chỉ áp dụng ở Trung Quốc:|Chỉ tham khảo TQ:|Chỉ đúng ở Trung Quốc:|Đặc thù Trung Quốc — không áp dụng tại VN:|Pháp luật Việt Nam(?:\s*\([^)]*\))?:|Cảnh báo khác biệt PL Việt Nam(?:\s*\([^)]*\))?:|Áp dụng tại Việt Nam(?: đối với phần pháp lý)?(?:\s*\([^)]*\))?\s*[:;]|Lưu ý pháp lý tại Việt Nam(?:\s*\([^)]*\))?:|Bối cảnh pháp luật Việt Nam(?:\s*\([^)]*\))?:|Bối cảnh thống kê Việt Nam(?:\s*\([^)]*\))?:|Lưu ý thực hành tại Việt Nam(?:\s*\([^)]*\))?:)/, '<p><strong class="juris">$1</strong>');
+  note = note.replace(/(<p>|<\/strong>\s*|[.;:]\s*)(Còn tranh cãi|Tranh cãi|Có tranh cãi)(?=[\s.,:;])/i, '$1<strong class="disputed">$2</strong>');
   return `<section class="entry" id="${id}">
 <h2 class="entry-title"><span class="entry-no">${e.no}.</span> ${esc(e.title)}</h2>
 <p class="entry-meta"><span class="grade ${evidenceClass(grade)}">Mức chứng cứ ${GRADE_LABEL[grade] ?? grade}</span>${cost ? `<span class="sep"> · </span><span class="cost">${esc(cost)}</span>` : ''}</p>
@@ -235,7 +253,10 @@ const STATS = {
   A: allEntries.filter(e => gradeOf(e) === 'A').length,
   B: allEntries.filter(e => gradeOf(e) === 'B').length,
   C: allEntries.filter(e => gradeOf(e) === 'C').length,
-  DISPUTED: allEntries.filter(e => /^\s*(Còn tranh cãi|Tranh cãi)/.test(e.fields.find(f => f.label === 'Ghi chú')?.value ?? '')).length,
+  DISPUTED: allEntries.filter(e => {
+    const n = (e.fields.find(f => f.label === 'Ghi chú')?.value ?? '').replace(/^(?:Chỉ áp dụng ở Trung Quốc|Đặc thù Trung Quốc — không áp dụng tại VN|Pháp luật Việt Nam(?:\s*\([^)]*\))?|Cảnh báo khác biệt PL Việt Nam(?:\s*\([^)]*\))?):\s*/i, '');
+    return /(?:^|[.;:]\s)(?:Còn tranh cãi|Tranh cãi|Có tranh cãi)(?=[\s.,:;]|$)/i.test(n);
+  }).length,
 };
 
 // ===== các trang =====
@@ -402,7 +423,7 @@ const opf = `<?xml version="1.0" encoding="UTF-8"?>
 <dc:contributor id="ed">nhóm HowToLiveBetter-vi</dc:contributor>
 <meta refines="#ed" property="role" scheme="marc:relators">edt</meta>
 <dc:language>vi</dc:language>
-<dc:description>Sách phi hư cấu về sống lâu, sức khỏe, tiền bạc, pháp luật, gia đình và công việc: 767 mục lời khuyên, mỗi mục ghi chi phí, lợi ích, mức chứng cứ và nguồn gốc. Bản dịch tiếng Việt của 《高性价比人生指南》.</dc:description>
+<dc:description>Sách phi hư cấu về sống lâu, sức khỏe, tiền bạc, pháp luật, gia đình và công việc: ${STATS.entries} mục lời khuyên, mỗi mục ghi chi phí, lợi ích, mức chứng cứ và nguồn gốc. Bản tiếng Việt của 《高性价比人生指南》.</dc:description>
 <dc:subject>sức khỏe</dc:subject>
 <dc:subject>tài chính cá nhân</dc:subject>
 <dc:subject>pháp luật</dc:subject>

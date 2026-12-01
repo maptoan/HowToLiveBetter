@@ -183,3 +183,181 @@ báo cáo xử lý: `bao-cao-xu-ly-audit-2026-12-01.md` cùng thư mục).
   quyết (c) và gói xử lý trên. Hai điểm mù của cơ chế đếm ghi vào hồ sơ:
   hàm `numbers` không đọc số viết bằng chữ; số trùng số mục tham chiếu có
   thể che dữ kiện thật sự thiếu (ch.8 mục 14 trước khi sửa).
+
+## 5d. Cập nhật 01/12/2026 — đồng bộ Gói 1: chuyển 43 sửa ghi chú + hoà giải audit 33 ca
+
+Saint duyệt kế hoạch đồng bộ repo (phương án (a) gộp toàn diện, panel 2 vòng
+ĐẠT CÓ ĐIỀU KIỆN; kế hoạch: `goals/howtolivebetter-vietnamese-edition-epub/hidden_files/app-zip-review/ke-hoach-dong-bo-repo-2026-12-01.md`).
+Gói 1 bước 1–2 là một khối nguyên tử:
+
+- *Bước 1 — chuyển nội dung*: chép 11 file chương của cây app (01, 02, 03, 05,
+  06, 10, 13, 16, 20, 27, 29) đè repo, chuẩn hoá LF. Diff trước/sau = đúng 35
+  dòng, cả 35 đều là dòng `Nguồn` (43 sửa ghi chú biên tập của gói sửa app
+  01/12: 14 lượt xóa + 29 lượt dịch); file 08 và 30 không đổi byte (4 sửa
+  audit 01/12 đã chung hai cây). Ngoặc toàn giác chứa chữ Hán trong trường
+  `Nguồn` (regex `（[^）]*[CJK][^）]*）`): 211 → 168. Cổng diff 35 dòng là cổng
+  chính; con số 168 không có nghĩa «Nguồn đã sạch tiếng Trung biên tập» — xem
+  danh sách nợ dưới đây.
+- *Bước 2 — hoà giải cổng audit*: chuyển 43 sửa làm audit báo 33
+  `sourceMismatch` mới (0 `numMissing` mới; 2 mục bị chạm 2-3 và 10-20 mang
+  `phap-ly=hon-hop-vn` nên không phát sinh ca). Hoà giải bằng đúng **28 cặp**
+  bổ sung vào `sourceNameMap` của `tools/vi/audit-exemptions.json`: 11 cặp xóa
+  phân biệt (→ chuỗi rỗng, phủ 13 lượt) + 17 cặp dịch phân biệt (phủ 27 lượt:
+  8 nhãn vai trò/hai ca lai + 9 ghi chú nội dung). Mọi cặp là **toàn văn ghi
+  chú kèm ngoặc toàn giác** — tiếng Trung nguyên văn từ `book/`, tiếng Việt
+  nguyên văn phía app; dạng trần/lõi bị cấm (dạng trần «反方» làm hỏng
+  6-20/6-31/6-33, lõi «备注里那项» làm hỏng 6-30 — panel vòng 2 đã chứng
+  minh). Chuỗi «（贴片减量那一句）» không có cặp vì chỉ thuộc mục miễn trừ
+  2-3. Ba ca lai ghi rõ mệnh đề con trỏ bị bỏ, không ghi là dịch nguyên vẹn:
+  20-14 bỏ «收益栏里的 B12 来源也出自这里», 6-31 bỏ «备注里那项» giữ
+  «预印本» → «bản tiền ấn phẩm», 27-18/19/20 bỏ «备注里的» giữ «nghiên cứu
+  phản biện». Lý do từng nhóm ghi ở `sourceNameMapNote` (kèm ngày 01/12/2026).
+  Sau hoà giải: `sourceMismatch` 33 → 0, tầng mapping 86 → 119, audit exit 0
+  (`numMissing = 0`, 772/772 mục).
+- *Cổng đột biến bước 2* (bản sao scratch, hoàn nguyên từ backup, so SHA-256):
+  đổi DOI ngoài cặp ở 5-17 (`jofi.13123` → `jofi.13124`) → exit 1, báo lệch
+  nguồn + thiếu số của DOI gốc; đổi số trong cặp 2-26 (0,79 → 0,78) → exit 1,
+  báo lệch nguồn đúng mục 26 ch.2; thêm lại một phần ghi chú đã xóa ở 1-20
+  («（备注里说的那份）») → exit 1, báo lệch nguồn đúng mục 20 ch.1. Sau hoàn
+  nguyên cả ba: exit 0. Ghi nhận: thêm lại **toàn văn** ghi chú đã xóa thì
+  audit qua tầng chuẩn hoá (nguồn lại khớp nguyên tác) — việc hoàn nguyên một
+  quyết định biên tập như vậy thuộc rà soát diff, không thuộc cổng audit.
+- *Nợ biên tập — ghi chú tiếng Trung còn sót ngoài 43 sửa* (sinh bằng script
+  trên trạng thái sau bước 1; phép đếm: ngoặc toàn giác chứa CJK trong trường
+  `Nguồn`, tổng 168; phân loại từng lượt):
+  - **Dịch (21 ngoặc quy trình/truy vết/giới hạn chứng cứ/định vị — dịch giữ
+    thông tin, kèm cặp mapping mới khi xử lý; ca giới hạn chứng cứ không
+    xóa)**: 1-26 «（荷兰食品与消费品安全局检查报告，原页面已下线，链接为
+    2021 年 10 月 20 日的网页存档）»; 1-46 ×2 «（原页面已移入 CDC 存档站，
+    链接为 …的网页存档：<web.archive.org>）» (2023-03-08, 2023-06-11);
+    1-47 «（附件全文转载：…<cdcp.gd.gov.cn>）»; 1-49 «（estimates、
+    mdr_rr_estimates、outcomes 三个数据集，中国 2022 到 2024 年，
+    2026-11-04 下载）»; 2-3 «（恶心、失眠的相对风险在全文 Results 的
+    Adverse events 一节）»; 2-36 «（页面没写发布日期，数字引自…2024 年
+    人口动态统计）»; 6-20 «（全文需订阅，未取得）» (giới hạn chứng cứ —
+    dịch, không xóa); 6-28 ×2 «（网页存档 <web.archive.org>）»; 6-33
+    «（全文 <cmab.yiigle.com>）»; 13-18 «（First aid 一节）»; 13-33
+    «（2024 更新）»; 16-8 «（第 4.1、4.1.2 节，Table 4.5）» và «（高危结石
+    患者名单见同一指南 Table 3.3：<uroweb.org>）»; 28-9 «（页面 2026 年
+    9 月 9 日更新）»; 29-12 «（「Postpone major decisions if possible」
+    一段，页面 2026-01-26 更新）»; 30-8 «（Screening Intervals 一段）»;
+    32-12 ×2 «（页面 2026-09-02 修改）», «（页面 2026-10-06 修改）»;
+    34-8 «（中文版《腹泻治疗…手册》第 2.6 节，同一页面下载）» (giữ tên
+    tài liệu, dịch mệnh đề tải về). Nhãn cấu trúc ngoài ngoặc xếp dịch:
+    «反方：» ×5 (6-20, 6-28, 6-29, 6-31, 6-33) → «Phản biện:»;
+    «加糖：»/«房颤：» (2-26) → «Thêm đường:»/«Rung nhĩ:».
+  - **Giữ (147 ngoặc nội dung trích dẫn hợp lệ theo STYLE §3b: số hiệu văn
+    bản, tên cơ quan/tài liệu, bảng/điều khoản/tái bản/lưu trữ kèm URL, năm
+    và bản)** — theo mục (×N = số lượt): 1-1, 1-8, 1-14×2, 1-15×3, 1-17,
+    1-28, 1-30, 1-33, 1-38×2, 1-39, 1-42, 1-44, 1-45×4, 1-46×3, 1-47×6,
+    1-48×2, 1-49×6, 2-12×4, 2-26, 2-45×3, 2-46, 2-47×4, 3-9, 3-19×2, 4-8,
+    5-5×3, 5-10, 5-11, 5-14×3, 5-16×2, 5-17, 5-18, 5-24, 5-27×2, 5-39,
+    5-40, 6-15×2, 6-16, 6-19, 6-20×2, 6-28×3, 6-30×2, 6-32×2, 6-33×2,
+    6-34, 6-35×2, 8-14, 13-2, 13-13, 13-24, 13-27, 13-30×2, 13-31,
+    13-44×2, 13-46×5, 13-48×2, 13-49, 16-11×2, 16-14, 17-3, 17-4×2,
+    17-9, 17-13, 18-7, 20-4×2, 20-17×2, 21-12, 28-5, 28-6×4, 28-7,
+    28-9×2, 29-14×2, 30-8, 32-2, 32-11, 33-5, 33-21, 34-1×2, 34-2×2,
+    34-4, 34-6, 34-9, 34-10×3, 34-11.
+  - **Xóa (0)**: rà soát không còn ghi chú con trỏ thuần túy ngoài 43 sửa đã
+    xử lý; mọi ghi chú quy trình còn lại đều mang thông tin (giới hạn chứng
+    cứ, xuất xứ lưu trữ, định vị) nên xếp dịch thay vì xóa.
+  - Tồn đọng này có sẵn giống hệt ở repo trước đồng bộ, đồng bộ không tạo
+    mới; xử lý ở đợt biên tập sau kèm cặp mapping mới và cổng đột biến.
+
+### 5e. Đồng bộ Gói 1 — Bước 3–5 (01/12/2026)
+
+- Bước 3: `vi/STYLE.md` lấy bản bows làm nền (LF); §3 thay hàng ICP bằng 5
+  hàng D4(iii) + glose «chỉ nộp để cơ quan ghi nhận, không phải xin phép» ở
+  mục 26-2 («đăng ký ICP» giữ 6 lượt); §2 bảng 9 khóa `nhom=`; §3c ghim
+  định nghĩa dispute 89; §4b công nhận 42 biến thể nhãn; §4c chính sách
+  tiền tệ D9 (thi công pha riêng sau đồng bộ); §10 mục 2 sửa thành «giam
+  giữ hình sự ngắn hạn». Audit exit 0.
+- Bước 4: chép builder EPUB bows; DISPUTED theo regex corpus = 89; tô đậm
+  nhãn pháp lý biến thể (juris 385) + marker tranh cãi tới đầu câu (đủ 89,
+  30-16 vào, 5-31/8-23 ngoài); colophon đổi số ghi cứng 31 sang placeholder
+  (ghi 89 thật). EPUBCheck 0/0/0; check-content/links exit 0.
+- Bước 5: chép `vi/qa/legal-vn/` (LF, deep-equal JSON, registry 457
+  APPROVED_R2 bất biến, không chạy build-ownership); sửa `buildTable()`
+  phát khối nguồn gốc 01/12; relabel mục 7-20 (D10) → vn-canh-bao 170/170,
+  vn 153/42/35; manifest + sinh bảng (diff trống) + `--check` + qa-all đều
+  exit 0; 429 mục phap-ly ⊆ registry. EPUBCheck chạy sau lần dựng cuối:
+  0 fatals/0 errors/0 warnings. Báo cáo:
+  `hidden_files/app-zip-review/bao-cao-dong-bo-goi1-2026-12-01.md`.
+
+### 5f. Đồng bộ repo 01/12/2026 (gói 1–3)
+
+- *Sự kiện*: kho này thành nguồn sự thật duy nhất — nội dung sách, builder
+  EPUB, hệ biên tập và ứng dụng WebApp gộp về một cây `vi/` nuôi cả EPUB,
+  ứng dụng và file tải về; cây app cũ đóng băng lưu trữ; `book/` giữ làm
+  bản tham chiếu đóng băng (sửa tiếng Trung ở kho nguyên tác). Phần đã ghi
+  ở §5d (43 sửa ghi chú + 28 cặp hoà giải audit) và §5e (bước 3–5) không
+  lặp lại; mục này ghi phần còn lại của gói 1–3.
+- *Hoà giải STYLE và hai quyết kéo theo sửa sách* (chi tiết §5e): STYLE lấy
+  bản phía app làm nền, §2 thêm bảng 9 khóa `nhom=`, §3c ghim định nghĩa
+  dispute 89, §4b công nhận 42 biến thể nhãn (đếm theo phạm vi: vn 153
+  chuẩn / 42 biến thể / 35 không nhãn), §4c ghi chính sách tiền tệ D9;
+  D4(iii) giữ «đăng ký ICP» và khôi phục glose «chỉ nộp để cơ quan ghi
+  nhận, không phải xin phép» ở mục 26-2; D10 relabel mục 7-20 sang
+  «Cảnh báo khác biệt…» (vn-canh-bao 170/170).
+- *Builder EPUB và số tranh cãi*: builder phía app thay builder repo;
+  DISPUTED căn theo đúng định nghĩa corpus (§3c) = 89 (30-16 được đếm,
+  5-31 và 8-23 không); tô đậm nhãn pháp lý mở rộng theo biến thể và tô đậm
+  marker tranh cãi tới đầu câu, đủ 89/89; colophon bỏ số ghi cứng 31, in
+  số thật qua placeholder (89). EPUBCheck 5.4.0 trên bản dựng chuẩn:
+  0 fatals / 0 errors / 0 warnings; 2.691 liên kết nội bộ, 0 hỏng; 2.453
+  liên kết ngoài chưa kiểm tra trực tuyến (`vi/qa/report.md` sinh
+  01/12/2026). Check-refs kinh điển: 1.897 tham chiếu, 0 chết/tự trỏ; bảng
+  đối chiếu 1.072 tham chiếu có ghi số phần.
+- *Gộp WebApp và hệ biên tập* (bước 6–7): `webapp/` vào kho (loại trừ
+  `node_modules`, `dist`, `.dist-stage`), chuẩn hoá LF, thêm
+  `.gitattributes`; script `dev` tự chạy `build:corpus` trước; `esbuild`
+  khai báo devDependency trực tiếp. Hệ biên tập mang sang với hai file đổi
+  tên tránh va chạm (`audit.mjs` → `audit-localization.mjs`,
+  `check-refs-vi.mjs` → `check-refs-quick.mjs`); audit bản địa hoá ghi đầu
+  ra riêng `vi/qa/audit-localization.json`, không ghi đè `vi/qa/audit.json`
+  của audit kinh điển; disposition `editorial-v2` chốt trước khi chạy gate
+  (file sinh lại được đưa vào `.gitignore`). Cổng: `verify:corpus` đạt
+  (772 mục, tranh cãi 89, glossary 46, `who` nằm trong 7 slug),
+  `test:core` đạt (79 câu tự kiểm tra, 10 truy vấn Golden Q1–Q10 với
+  Recall@5 ≥ 9/10 và Top-3 ≥ 8/10), typecheck và build exit 0.
+- *Publish và trang gốc* (bước 8, quyết D2b(ii) + D3(i)): web đọc tiếng
+  Trung nghỉ hưu ở kho này — gỡ job split/stats/selfcheck và bước offline,
+  giữ EPUB/PDF/Anki phía Trung và `og.png` làm bìa; app tiếng Việt chiếm
+  thư mục gốc, sản phẩm publish được track (127 file, 17.676.100 B, đối
+  chiếu theo manifest, không file mồ côi). Sitemap sửa theo app tiếng
+  Việt; địa chỉ GitHub Pages dự kiến
+  `https://thuongtin.github.io/HowToLiveBetter/` chưa xác nhận đã bật.
+- *Downloads sinh lại từ kho*: ba file tải về không mang nguyên trạng từ
+  cây app cũ mà sinh lại bằng `tools/vi/build-downloads.py` (đóng gói MD →
+  dựng DOCX → chép EPUB từ `dist/`), vì bản cũ còn colophon ghi số tranh
+  cãi 31 và đóng gói bảng đối chiếu QA cũ. Dung lượng đo 01/12/2026: EPUB
+  2.444.269 B, DOCX 1.093.692 B, MD 3.809.797 B.
+- *Khoá build-ownership*: `tools/vi/build-ownership.mjs` từ chối chạy khi
+  chưa chủ đích đặt `ALLOW_BUILD_OWNERSHIP=1` sau rà soát, vì nó dựng lại
+  registry 457 mục `APPROVED_R2`; SHA-256 của
+  `vi/qa/legal-vn/localized-registry.json` giữ bất biến suốt đợt đồng bộ.
+- *Phép đo độ trễ test:core*: sửa cách đo P95 truy hồi — chạy warmup một
+  lượt không tính giờ rồi lấy 50 mẫu (5 vòng × 10 truy vấn) thay cho 10
+  mẫu, vì P95 trên 10 mẫu thực chất là mẫu chậm nhất và bị lần gọi nguội
+  đầu tiên chi phối; ngưỡng 50 ms và các khẳng định recall giữ nguyên.
+- *Hoà giải tài liệu* (bước 9): README gốc viết lại theo cây đã gộp (bản
+  phát hành hiện tại v1.1.1 ngày 12/11/2026; số check-refs 1.897/1.072; mô
+  tả đúng hai hệ audit; định nghĩa dispute khớp §3c), `vi/README.md` hoà
+  giải hai bản, AGENTS.md thêm dòng WebApp và trạng thái đồng bộ,
+  CLAUDE.md sửa 34 chương và ghi chú nghỉ hưu web Trung, skill
+  life-decision-guide chuyển xếp hạng sang `ratio`/`costScore` trong
+  `data/corpus-index.json`. Cổng bước 9: quét liên kết nội bộ trong các
+  file đã sửa cho 0 liên kết chết.
+- *Cổng*: audit kinh điển exit 0 (`numMissing = 0`, `sourceMismatch = 0`;
+  miễn trừ có lý do trong `tools/vi/audit-exemptions.json`: ánh xạ đầu số
+  18 mục/20 số, miễn trừ số 2 mục, chuẩn hoá nguồn 13 mục, ánh xạ tên 119
+  mục, miễn trừ hash 7 mục, phap-ly 429 mục; đột biến cổng đã kiểm chứng
+  ở §5d), qa-all exit 0, check-refs `--check` exit 0, EPUBCheck 0/0/0,
+  verify:corpus/test:core/typecheck/build đạt, publish đối chiếu manifest
+  khớp. Cổng cuối toàn bộ theo kế hoạch §4 chạy ở bước 10, trước khi trình
+  commit.
+- *Việc còn mở*: commit đồng bộ chờ Saint duyệt diff (chưa commit); bản
+  v1.2.0 dự kiến cắt sau commit theo lệnh riêng; push chờ cấp quyền ghi cho
+  tài khoản `maptoan` và xác nhận cài đặt GitHub Pages (`main` đang hơn
+  `origin/main` 16 commit); pha chuyển đổi giá tệ sang đồng chưa làm (giá
+  trong sách hiện vẫn ghi tệ, chính sách ở STYLE §4c).

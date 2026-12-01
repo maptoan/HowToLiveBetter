@@ -3,11 +3,11 @@
 // 读的时候是一整块，找不到哪句讲哪条路。
 //
 // 只改版式，不动正文的字：拆出来的块按顺序拼回去和原文逐字相同（来源栏丢掉的只是分隔用的「；」）。
-// 正文 md 仍然一个字段一行，index.html 的按行解析、sync-stats 的链接计数都不受影响。
+// 正文 md 仍然一个字段一行，EPUB、PDF 的按行解析都不受影响。
 //
 // 四个出口用同一套规则：EPUB、PDF 在构建时调 splitLongItems；检索网页和离线单文件在 index.html 里
 // 有一份同样的 splitGain / splitSrc。**改这里的规则要同步改 index.html 里那份**，
-// `node tools/check-split.mjs` 会拿全书逐条比对两边拆出来的结果。
+// 本文件是拆分规则的唯一一份（中文网页版在本仓库已退役，不再有第二份镜像）。
 
 export const GAIN_MIN_LEN = 300;  // 收益、备注短于这个字数的不拆
 export const GAIN_MIN_CHUNK = 25; // 拆出来太短的块并回上一块

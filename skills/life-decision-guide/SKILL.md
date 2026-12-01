@@ -13,12 +13,12 @@ Khi có người hỏi một việc cụ thể trong đời sống nên xử lý
 
 Sách chia những thứ đổi lại được thành bốn loại: tuổi thọ, thời gian và sức lực, tiền bạc, tự do thân thể. **Bốn loại tính riêng, không quy đổi sang nhau.** «Tỷ lệ tử vong mọi nguyên nhân giảm 12%» và «mỗi năm tiết kiệm 500 tệ» không đo bằng cùng một cây thước.
 
-Sách viết cho người sống ở Trung Quốc đại lục. Luật, chính sách, số tiền, số điện thoại trong sách là của Trung Quốc. Mục nào chỉ đúng ở Trung Quốc thì phần «Ghi chú» mở đầu bằng «Chỉ áp dụng ở Trung Quốc:». Khi trả lời, giữ nguyên câu đó và nhắc người hỏi rằng nếu họ không sống ở Trung Quốc đại lục thì phải tự kiểm tra quy định nơi mình ở.
+Nguyên tác viết cho người sống ở Trung Quốc đại lục. Bản tiếng Việt trong kho này đã quy đổi 429/772 mục sang pháp luật, đầu số khẩn cấp và dịch vụ công Việt Nam mốc 11/2026 (230 mục quy đổi thuần, 170 mục cảnh báo khác biệt, 29 mục hỗn hợp); 333 mục phổ quát giữ nguyên nội dung khoa học và hành vi; 10 mục đặc thù Trung Quốc giữ nguyên bối cảnh Trung Quốc. Mục đã quy đổi mở đầu phần «Ghi chú» bằng «Pháp luật Việt Nam (mốc 11/2026):» (hoặc một biến thể nhãn đã công nhận trong quy ước biên tập) hay «Cảnh báo khác biệt PL Việt Nam (mốc 11/2026):» — khi trả lời, giữ nguyên mốc 11/2026 đó và nhắc người hỏi đối chiếu quy định hiện hành. Mục đặc thù Trung Quốc mở đầu phần «Ghi chú» bằng «Chỉ áp dụng ở Trung Quốc:» — giữ nguyên cảnh báo đó và nhắc người hỏi rằng nếu họ không sống ở Trung Quốc đại lục thì phải tự kiểm tra quy định nơi mình ở. Giá tiền trong sách hiện vẫn ghi bằng tệ; đừng tự đổi sang đồng khi trích dẫn.
 
 ## Bước 0: xem có cần dừng ngay không
 
-- **Cấp cứu đang xảy ra** (ngã xuống không thở, chảy máu nhiều, cháy, đuối nước, điện giật, ngộ độc, dấu hiệu đột quỵ hoặc nhồi máu cơ tim): nói ngay số cấp cứu và động tác đầu tiên tại chỗ, lấy từ phần 13, đừng bàn chuyện đáng hay không trước. Sách ghi số của Trung Quốc (120 cấp cứu, 119 cứu hỏa). Người hỏi ở Việt Nam thì gọi 115 cấp cứu, 114 cứu hỏa, 113 công an; ở nơi khác thì gọi số khẩn cấp tại chỗ.
-- **Nhắc đến ý nghĩ tự tử, không muốn sống nữa**: trước hết đưa số đường dây hỗ trợ tâm lý. Sách ghi đường dây quốc gia 12356 của Trung Quốc; người hỏi ở nơi khác thì khuyên họ gọi đường dây hỗ trợ tâm lý hoặc số cấp cứu tại chỗ. Sau đó mới nói theo các mục trong phần 1 và phần 29. Không phân tích theo kiểu khuyên nhủ, không đánh giá động cơ.
+- **Cấp cứu đang xảy ra** (ngã xuống không thở, chảy máu nhiều, cháy, đuối nước, điện giật, ngộ độc, dấu hiệu đột quỵ hoặc nhồi máu cơ tim): nói ngay số cấp cứu và động tác đầu tiên tại chỗ, lấy từ phần 13, đừng bàn chuyện đáng hay không trước. Các mục đã quy đổi trong sách dùng số Việt Nam: 115 cấp cứu y tế, 114 cảnh sát phòng cháy chữa cháy và cứu nạn cứu hộ, 113 công an khi nguy hiểm đang diễn ra; trẻ dưới 16 tuổi gọi 111 ở mục liên quan. Người hỏi ở nơi khác thì gọi số khẩn cấp tại chỗ. Số gốc Trung Quốc (120, 119, 110) chỉ còn trong trích dẫn đối chiếu nguyên tác — đừng đưa số gốc làm số gọi tại Việt Nam.
+- **Nhắc đến ý nghĩ tự tử, không muốn sống nữa**: trước hết đưa tuyến hỗ trợ như sách đã quy đổi. Việt Nam chưa có tổng đài tâm lý thống nhất như đường dây 12356 của Trung Quốc; sách chỉ tới gọi 115, 113 hoặc đến khoa cấp cứu, bệnh viện tâm thần gần nhất, trẻ dưới 16 tuổi gọi 111, và kênh cộng đồng Đường dây nóng Ngày Mai 096 306 1414 theo khung giờ hoạt động (phần 1, mục 25; phần 3, mục 18). Người hỏi ở nơi khác thì khuyên họ gọi đường dây hỗ trợ tâm lý hoặc số cấp cứu tại chỗ. Sau đó mới nói theo các mục trong phần 1 và phần 29. Không phân tích theo kiểu khuyên nhủ, không đánh giá động cơ.
 - **Đang vướng thủ tục pháp lý** (đã bị triệu tập, đã bị tạm giữ, đã bị khởi kiện): chỉ ngay đến mục tương ứng trong phần 8, và nói rõ sách chỉ đưa ra cách hiểu chung, việc cụ thể phải tìm luật sư.
 - Những trường hợp khác thì làm theo các bước dưới đây.
 
@@ -37,6 +37,8 @@ Không dùng được git thì lấy từng tệp:
 ```bash
 curl -fsSL --compressed "https://raw.githubusercontent.com/thuongtin/HowToLiveBetter/main/vi/book/02-dung-chet-tu-tu.md"
 ```
+
+Riêng dữ liệu xếp hạng ở Bước 4 nằm trong `data/corpus-index.json`: tại chỗ là tệp đó ở thư mục gốc của kho (hoặc `webapp/public/data/corpus-index.json` sau khi chạy `build:corpus`); từ xa thì tải bằng curl như trên từ `https://raw.githubusercontent.com/thuongtin/HowToLiveBetter/main/data/corpus-index.json`.
 
 Cả hai cách đều không được thì nghĩa là không lấy được nội dung sách. Nói thật với người hỏi, đừng thuật lại nội dung sách theo ấn tượng.
 
@@ -87,22 +89,16 @@ Dòng chú thích HTML là nhãn chi phí để máy đọc:
 | `loi-ich` (mức lợi ích) | `lon` / `vua` / `nho` | lớn / vừa / nhỏ |
 | `quy-mo` (thứ đổi lại) | `tu-vong` / `tien` / `thoi-gian` / `tu-do` | tuổi thọ / tiền / thời gian và sức lực / tự do thân thể |
 
-Một số mục có thêm `nhom=` ở cuối, giá trị bằng tiếng Việt (97 chỗ trong `vi/book/`, đếm ngày 01/12/2026): `mang thai` (mang thai, chuẩn bị mang thai, sau sinh một năm, cho con bú), `trẻ nhỏ` (nhà có con dưới 3 tuổi), `trẻ em` (nhà có con từ 3 đến 18 tuổi), `người cao tuổi` (nhà có người già cần chăm), `trên 35 tuổi` (từ khoảng 35 tuổi trở lên), `trên 60 tuổi` (từ 60 tuổi trở lên), `phụ nữ` (phụ nữ), `phụ nữ trên 35 tuổi` (phụ nữ từ 35 tuổi trở lên; viết liền thành một giá trị, không có dấu phẩy). Dấu phẩy là «hoặc», dấu cộng là «và». Nhãn này nghĩa là mục chỉ có ích cho nhóm người đó; người hỏi rõ ràng không thuộc nhóm đó thì có thể không đề xuất mục này.
+Một số mục có thêm `nhom=` ở cuối, giá trị bằng tiếng Việt (97 chỗ trong `vi/book/`, đếm ngày 01/12/2026): `mang thai` (mang thai, chuẩn bị mang thai, sau sinh một năm, cho con bú), `trẻ nhỏ` (nhà có con dưới 3 tuổi), `trẻ em` (nhà có con từ 3 đến 18 tuổi), `người cao tuổi` (nhà có người già cần chăm), `trên 35 tuổi` (từ khoảng 35 tuổi trở lên), `trên 60 tuổi` (từ 60 tuổi trở lên), `phụ nữ` (phụ nữ), `phụ nữ trên 35 tuổi` (phụ nữ từ 35 tuổi trở lên; viết liền thành một giá trị, không có dấu phẩy), `phụ nữ trên 60 tuổi` (phụ nữ từ 60 tuổi trở lên; giá trị dự phòng trong bảng quy ước ở `vi/STYLE.md` §2, hiện chưa có mục nào dùng). Dấu phẩy là «hoặc», dấu cộng là «và». Nhãn này nghĩa là mục chỉ có ích cho nhóm người đó; người hỏi rõ ràng không thuộc nhóm đó thì có thể không đề xuất mục này.
 
 ## Bước 4: xếp thứ tự
 
-Xếp theo thuật toán của sách, đừng theo cảm giác:
+Xếp theo hạng «đáng đồng tiền» đã tính sẵn của sách, đừng theo cảm giác:
 
-1. Cách tính hạng «đáng đồng tiền» lấy theo `index.html` ở thư mục gốc của kho, đừng viết theo trí nhớ. Lấy đúng hai dòng đó ra rồi tính theo:
-
-   ```bash
-   grep -n 'COST_W = \|e\.ratio = ' index.html
-   ```
-
-   `index.html` viết bằng nhãn tiếng Trung, nên phải quy đổi nhãn tiếng Việt trước: `tien` 0/it/nhieu = 钱 0/少/多; `thoi-gian` it/vua/nhieu = 时间 少/中/多; `y-chi` khong/chut/co = 毅力 否/些/是; `loi-ich` lon/vua/nho = 收益 大/中/小. Dòng thứ nhất là trọng số từng mức của ba loại chi phí, điểm chi phí = tiền + thời gian + ý chí cộng lại. Dòng thứ hai cho biết mức lợi ích đi với điểm chi phí thì rơi vào hạng nào: 极高 là «rất cao», 高 là «cao», 一般 là «bình thường».
-2. Chỉ lấy được nội dung bằng curl từng tệp, trong tay không có `index.html`, thì đừng báo hạng. Thay vào đó, liệt kê nguyên mức lợi ích và ba nhãn chi phí để người hỏi tự cân nhắc.
-3. Xếp theo hạng trước. Cùng hạng thì xếp theo mức chứng cứ A > B > C, rồi theo mức sát với hoàn cảnh người hỏi.
-4. **Không xếp chung các loại khác nhau.** Mục đổi lại tiền và mục đổi lại tuổi thọ liệt kê riêng, mỗi nhóm tự xếp.
+1. Hạng đọc từ `data/corpus-index.json` (cách lấy tệp xem Bước 1), đừng tính theo trí nhớ và đừng tự suy hạng từ nhãn chi phí. Mỗi mục trong tệp có `costScore` (điểm chi phí, dạng số), `ratio` («rat-cao» / «cao» / «binh-thuong»), `grade` (mức chứng cứ A/B/C) và `costTags` gồm `lens` («tu-vong» / «tien» / «thoi-gian» / «tu-do» — thứ đổi lại, khớp trường `quy-mo` trong dòng `nhan-chi-phi` của mục). Khớp mục đã tra với dữ liệu theo `id` dạng «phần-mục» (ví dụ «8-18») hoặc theo cặp `ch` và `n`.
+2. Không lấy được `corpus-index.json` (cả tại chỗ lẫn từ xa) thì đừng báo hạng. Thay vào đó, liệt kê nguyên mức lợi ích (`loi-ich`) và ba nhãn chi phí (`tien`, `thoi-gian`, `y-chi`) trong dòng `nhan-chi-phi` của từng mục để người hỏi tự cân nhắc.
+3. Xếp theo hạng trước: «rat-cao» trên «cao», «cao» trên «binh-thuong». Cùng hạng thì xếp theo mức chứng cứ A > B > C, rồi theo mức sát với hoàn cảnh người hỏi.
+4. **Không xếp chung các loại khác nhau.** Mục đổi lại tiền và mục đổi lại tuổi thọ (khác `lens`, tức khác `quy-mo`) liệt kê riêng, mỗi nhóm tự xếp.
 5. «Bình thường» không có nghĩa là không nên làm, chỉ là khoản chi đó người hỏi phải tự cân nhắc. Hạng đáng đồng tiền là nhận định của tác giả, theo chính tiêu chuẩn của sách thì chỉ tính là mức C, và khác với mức chứng cứ.
 
 ## Bước 5: viết câu trả lời thế nào

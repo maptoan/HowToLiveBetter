@@ -1,5 +1,5 @@
 {
- "_comment": "Miễn trừ có lý do cho tools/vi/audit.mjs — 133 ca dương tính giả theo triage 01/12/2026 (báo cáo bao-cao-ra-soat-audit-23-113-2026-12-01.md §2–§3), Saint duyệt hướng (a): chuẩn hoá cổng audit thay vì sửa sách. Bốn cơ chế: (1) emergencyNumberMap — đầu số khẩn cấp TQ đã bản địa hoá sang VN, số ZH coi là có mặt nếu số VN tương ứng xuất hiện trong cùng mục VI; (2) sourceNameMap — cặp [chuỗi ZH, chuỗi VI] dịch tên cơ quan/tạp chí/văn bản/số hiệu đã duyệt, audit áp lên chuỗi nguồn ZH theo thứ tự dài-trước-ngắn rồi mới chuẩn hoá dấu câu kiểu chữ; (3) numMissingExemptions — chỉ bỏ qua đúng số liệt kê của đúng mục; (4) sourceExemptions — chỉ có hiệu lực khi zhHash/viHash (SHA-256 của chuỗi nguồn đã trim) khớp nội dung hiện tại, nguồn bị sửa thì audit báo lại để rà soát. Thêm mục mới phải kèm lý do + ngày; không miễn trừ lỗi thật.",
+ "_comment": "Miễn trừ có lý do cho tools/vi/audit.mjs — 133 ca dương tính giả theo triage 01/12/2026 (báo cáo bao-cao-ra-soat-audit-23-113-2026-12-01.md §2–§3), Saint duyệt hướng (a): chuẩn hoá cổng audit thay vì sửa sách. Bốn cơ chế: (1) emergencyNumberMap — đầu số khẩn cấp TQ đã bản địa hoá sang VN, số ZH coi là có mặt nếu số VN tương ứng xuất hiện trong cùng mục VI; (2) sourceNameMap — cặp [chuỗi ZH, chuỗi VI] dịch tên cơ quan/tạp chí/văn bản/số hiệu đã duyệt, audit áp lên chuỗi nguồn ZH theo thứ tự dài-trước-ngắn rồi mới chuẩn hoá dấu câu kiểu chữ; (3) numMissingExemptions — chỉ bỏ qua đúng số liệt kê của đúng mục; (4) sourceExemptions — chỉ có hiệu lực khi zhHash/viHash (SHA-256 của chuỗi nguồn đã trim) khớp nội dung hiện tại, nguồn bị sửa thì audit báo lại để rà soát. Thêm mục mới phải kèm lý do + ngày; không miễn trừ lỗi thật. Đợt đồng bộ Gói 1 (01/12/2026) bổ sung 28 cặp vào sourceNameMap cho 43 sửa ghi chú biên tập chuyển từ cây app (xem sourceNameMapNote + corrections.md §5d).",
  "generated": "2026-12-01",
  "emergencyNumberMap": {
   "110": [
@@ -334,9 +334,121 @@
   [
    "教育部等八部门",
    "Bộ Giáo dục và 7 bộ, ngành khác"
+  ],
+  [
+   "（备注里说的那份 Cochrane 汇总）",
+   ""
+  ],
+  [
+   "（二手烟那两个数字）",
+   ""
+  ],
+  [
+   "（骨折和手术那几个数字）",
+   ""
+  ],
+  [
+   "（提前用尼古丁替代品那一段）",
+   ""
+  ],
+  [
+   "（备注里那项癌症结果）",
+   ""
+  ],
+  [
+   "（备注里那项高纯度处方鱼油试验）",
+   ""
+  ],
+  [
+   "（同一份建议另有 USPSTF 官方页）",
+   ""
+  ],
+  [
+   "（备注里那项）",
+   ""
+  ],
+  [
+   "（备注里那项异地研究）",
+   ""
+  ],
+  [
+   "（备注里那项一般婴儿试验 EAT）",
+   ""
+  ],
+  [
+   "（备注里那份综述）",
+   ""
+  ],
+  [
+   "（反方）",
+   "(bằng chứng phản biện)"
+  ],
+  [
+   "（争议方）",
+   "(phía tranh cãi)"
+  ],
+  [
+   "（争议方 PURE）",
+   "(phía tranh cãi: nghiên cứu PURE)"
+  ],
+  [
+   "（争议方 NutriRECS 指南）",
+   "(phía tranh cãi: hướng dẫn NutriRECS)"
+  ],
+  [
+   "（备注里的争议方之一）",
+   "(một phía tranh cãi nêu trong Ghi chú)"
+  ],
+  [
+   "（备注里的争议方之二）",
+   "(phía tranh cãi còn lại nêu trong Ghi chú)"
+  ],
+  [
+   "（备注里的反方研究）",
+   "(nghiên cứu phản biện)"
+  ],
+  [
+   "（备注里的反方，收益栏里的 B12 来源也出自这里）",
+   "(bằng chứng phản biện)"
+  ],
+  [
+   "（摘要里总死亡率的可信范围由 0.83–0.88 改为 0.79–0.88）",
+   "(trong bản tóm tắt, khoảng tin cậy của tỷ lệ tử vong mọi nguyên nhân sửa từ 0,83–0,88 thành 0,79–0,88)"
+  ],
+  [
+   "（本条引用的具体数字按这一版逐字核对，刊出版的摘要不含数字）",
+   "(các con số cụ thể trích trong mục này đã đối chiếu từng chữ với bản này. Bản tóm tắt đã xuất bản không có số liệu)"
+  ],
+  [
+   "（2021 年 10 月，国内数字按它逐字核对）",
+   "(tháng 10/2021, các con số tại Trung Quốc đã đối chiếu từng chữ với bản này)"
+  ],
+  [
+   "（官网拒绝自动抓取，数字按 2025-05-12 的存档核对：<https://web.archive.org/web/20250512071051/https://www.spglobal.com/spdji/en/spiva/article/spiva-us/>）",
+   "(trang chính thức chặn thu thập tự động, các con số đã đối chiếu với bản lưu trữ ngày 12/05/2025: <https://web.archive.org/web/20250512071051/https://www.spglobal.com/spdji/en/spiva/article/spiva-us/>)"
+  ],
+  [
+   "（官网拒绝自动抓取，按存档核对）",
+   "(trang chính thức chặn thu thập tự động, đã đối chiếu với bản lưu trữ)"
+  ],
+  [
+   "（本条引用的表述与数量级按这一版逐字核对）",
+   "(cách diễn đạt và độ lớn số liệu trích trong mục này đã đối chiếu từng chữ với bản này)"
+  ],
+  [
+   "（预印本，备注里那项）",
+   "(bản tiền ấn phẩm)"
+  ],
+  [
+   "（28 岁男性那个例子出自这一版）",
+   "(ví dụ về người đàn ông 28 tuổi lấy từ bản này)"
+  ],
+  [
+   "（正文站点拒绝自动抓取，具体推荐按荒野医学会官网的更新摘要核对：「cold water immersion … is the most important method of treating severe heat illness」「If CWI is unavailable, evaporative cooling is the recommended second-line treatment. … generally half as fast as CWI」<https://wms.org/magazine/magazine/1540/Heat-Illness-CPG/default.aspx>）",
+   "(trang chính thức chặn thu thập tự động, khuyến nghị cụ thể đã đối chiếu với bản tóm tắt cập nhật trên trang web của Hiệp hội Y học Hoang dã: 「cold water immersion … is the most important method of treating severe heat illness」「If CWI is unavailable, evaporative cooling is the recommended second-line treatment. … generally half as fast as CWI」 <https://wms.org/magazine/magazine/1540/Heat-Illness-CPG/default.aspx>)"
   ]
  ],
- "sourceNameMapNote": "Mỗi cặp lấy nguyên văn từ trường Nguồn của sách (bản dịch đã biên tập, triage §3 kiểm chứng dịch đúng nghĩa, URL/DOI/số hiệu/năm giữ nguyên). Cụm số hiệu B4 dùng ngữ cảnh dài gồm cả tiêu đề văn bản: cụm «12356» với ngoặc kép thẳng chỉ khớp mục 25 phần 1 và mục 18 phần 3 (nơi số hiệu đã dịch thành «Công văn số 259/2024»), không khớp mục 14 phần 8 (tiêu đề dùng 「12356」 và số hiệu giữ nguyên văn). Cụm «教体艺〔2018〕3 号» ở mục 5 phần 30 đã được làn nội dung khôi phục nguyên văn 01/12/2026; cặp tương ứng giữ số hiệu nguyên văn hai phía, chỉ dịch tiêu đề (bản dịch có khoảng trắng trước ngoặc số hiệu).",
+ "sourceNameMapNote": "Mỗi cặp lấy nguyên văn từ trường Nguồn của sách (bản dịch đã biên tập, triage §3 kiểm chứng dịch đúng nghĩa, URL/DOI/số hiệu/năm giữ nguyên). Cụm số hiệu B4 dùng ngữ cảnh dài gồm cả tiêu đề văn bản: cụm «12356» với ngoặc kép thẳng chỉ khớp mục 25 phần 1 và mục 18 phần 3 (nơi số hiệu đã dịch thành «Công văn số 259/2024»), không khớp mục 14 phần 8 (tiêu đề dùng 「12356」 và số hiệu giữ nguyên văn). Cụm «教体艺〔2018〕3 号» ở mục 5 phần 30 đã được làn nội dung khôi phục nguyên văn 01/12/2026; cặp tương ứng giữ số hiệu nguyên văn hai phía, chỉ dịch tiêu đề (bản dịch có khoảng trắng trước ngoặc số hiệu). Đồng bộ repo 01/12/2026 (Gói 1 bước 2, panel 2 vòng, điều kiện V2-C1): bổ sung 28 cặp toàn văn kèm ngoặc toàn giác cho 43 sửa ghi chú biên tập chuyển từ cây app — 11 cặp xóa → chuỗi rỗng (con trỏ nội bộ thuần túy, phủ 13 lượt: các chuỗi «备注里…» trỏ về Ghi chú, «二手烟那两个数字», «骨折和手术那几个数字», «提前用尼古丁替代品那一段», «同一份建议另有 USPSTF 官方页» vì URL USPSTF đã có sẵn trong cùng mục); 17 cặp dịch gồm 8 nhãn vai trò/hai ca lai (20-14: bỏ mệnh đề truy vết «收益栏里的 B12 来源也出自这里», giữ nhãn «bằng chứng phản biện»; 6-31: bỏ con trỏ «备注里那项», giữ «预印本» → «bản tiền ấn phẩm»; 27-18/19/20: bỏ con trỏ «备注里的», giữ «nghiên cứu phản biện») và 9 ghi chú nội dung (khoảng tin cậy 2-26; đối chiếu từng chữ 3-20 và 6-24; bản thảo 5-15; lưu trữ 5-17 ×2; ví dụ người đàn ông 28 tuổi 6-32; Hiệp hội Y học Hoang dã 13-22) — số, ngày, URL giữ nguyên. Chuỗi «（贴片减量那一句）» không có cặp vì chỉ thuộc mục miễn trừ phap-ly 2-3. Cặp dạng trần/lõi bị cấm: dạng trần «反方» làm hỏng 6-20/6-31/6-33, lõi «备注里那项» làm hỏng 6-30 (panel vòng 2 đã chứng minh); mọi chuỗi ZH trong 28 cặp bắt đầu/kết thúc bằng ngoặc toàn giác, xuất hiện nguyên văn trong Nguồn nguyên tác và chỉ xuất hiện ở 35 mục bị chạm.",
  "numMissingExemptions": [
   {
    "chapter": 1,

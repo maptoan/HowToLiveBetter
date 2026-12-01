@@ -56,7 +56,8 @@ export function readBook() {
   return { readme, description, frontMd, contentsMd, bookFiles, docFiles };
 }
 
-// 性价比三档：和 index.html 的 COST_W、e.ratio 两行一致，sync-stats.mjs 每次运行都会比对一次。
+// 性价比三档：COST_W / ratioOf 是唯一的规范定义（中文网页版在本仓库已退役，
+// 上游网页版的那份镜像由上游仓库维护）。
 // 统计数字和 Anki 牌组的标签共用这一份。
 export const COST_W = {
   money: { '0': 0, '少': 1, '多': 2 },
