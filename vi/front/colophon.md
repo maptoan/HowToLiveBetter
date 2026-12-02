@@ -12,7 +12,7 @@ Bản tiếng Việt: **Cẩm nang sống đáng giá — bản dịch tiếng V
 Bản dịch tiếng Việt kế thừa bản dịch cộng đồng của **chuanman2707** (CC BY 4.0), được đối chiếu lại với nguyên bản tiếng Trung, dịch bổ sung các mục mới, hiệu đính và thiết kế cho ấn bản này bởi **nhóm HowToLiveBetter-vi**.
 
 - Nguyên bản được dịch: bản tiếng Trung tại commit `f8cefdd`.
-- Ngày dựng ấn bản: 27/11/2026.
+- Ngày dựng ấn bản: {{DATE}}.
 - Số mục: {{ENTRIES}}. Mức chứng cứ A: {{A}}; B: {{B}}; C: {{C}}. Số mục có ghi chú «còn tranh cãi»: {{DISPUTED}}.
 - Giấy phép: **Creative Commons Attribution 4.0 International (CC BY 4.0)**, <https://creativecommons.org/licenses/by/4.0/>.
 
