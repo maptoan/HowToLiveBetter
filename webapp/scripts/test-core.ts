@@ -9,7 +9,7 @@ import {
   SELFCHECK_QUESTIONS,
 } from '../src/core/selfcheck';
 import { DEFAULT_PROFILE, deriveNhomTags, matchesNhom } from '../src/core/profile';
-import { validateCitations } from '../src/core/gemini';
+import { buildGeminiModelChain, extractTextFromParts, validateCitations } from '../src/core/gemini';
 import { sanitizeUrl } from '../src/core/sanitize';
 import {
   createMemoryStorageAdapter,
@@ -248,6 +248,50 @@ async function run() {
     `validateCitations() accurately splits validInContext / validOutsideContext / hallucinated + detects chinaOnly`
   );
 
+  // 5b. Chuỗi model: đường proxy thêm Gemma ở cuối, đường khóa riêng thì không.
+  const proxyChain = buildGeminiModelChain('gemini-3.5-flash-lite', true);
+  const byokChain = buildGeminiModelChain('gemini-3.5-flash-lite', false);
+  const gemmaChain = buildGeminiModelChain('gemma-4-31b-it', false);
+  assert(
+    proxyChain.join(',') === 'gemini-3.5-flash-lite,gemini-4-hydrogen,gemini-3.1-flash-lite,gemma-4-31b-it' &&
+      byokChain.join(',') === 'gemini-3.5-flash-lite,gemini-4-hydrogen,gemini-3.1-flash-lite' &&
+      gemmaChain.join(',') === 'gemma-4-31b-it,gemini-4-hydrogen,gemini-3.1-flash-lite',
+    `buildGeminiModelChain() puts Gemma at proxy tail only, manual Gemma first without duplicates`
+  );
+
+  // 5c. Parser stream bỏ part suy luận nội bộ (thought) của Gemma.
+  assert(
+    extractTextFromParts([{ text: 'suy luận', thought: true }, { text: 'Câu trả lời' }, { text: ' tiếp' }]) ===
+      'Câu trả lời tiếp' &&
+      extractTextFromParts(undefined) === '' &&
+      extractTextFromParts([{ thought: true, text: 'chỉ suy luận' }]) === '',
+    `extractTextFromParts() filters thought parts out of streamed answers`
+  );
+
+  // 5d. Hậu kiểm mức chứng cứ: ghi sai hạng so với sách phải bị bắt, ghi đúng thì sạch.
+  const gradeBEntry = [...entryMap.values()].find((e) => e.grade === 'B');
+  if (gradeBEntry) {
+    const wrongGrade = validateCitations(
+      `Việc này mức chứng cứ A [[Phần ${gradeBEntry.ch}, Mục ${gradeBEntry.n}]].`,
+      [`${gradeBEntry.ch}-${gradeBEntry.n}`],
+      entryMap
+    );
+    const rightGrade = validateCitations(
+      `Việc này mức chứng cứ B [[Phần ${gradeBEntry.ch}, Mục ${gradeBEntry.n}]].`,
+      [`${gradeBEntry.ch}-${gradeBEntry.n}`],
+      entryMap
+    );
+    assert(
+      wrongGrade.gradeMismatches.length === 1 &&
+        wrongGrade.gradeMismatches[0].claimed === 'A' &&
+        wrongGrade.gradeMismatches[0].actual === 'B' &&
+        rightGrade.gradeMismatches.length === 0,
+      `validateCitations() grade post-check catches misstated evidence grades and passes correct ones`
+    );
+  } else {
+    assert(false, `validateCitations() grade post-check: corpus has no grade B entry to test with`);
+  }
+
   assert(
     sanitizeUrl('javascript:alert(1)') === null &&
       sanitizeUrl('  JaVaScRiPt:void(0)') === null &&
@@ -291,7 +335,7 @@ async function run() {
     apiKey: fakeKey,
     selfCheck: { answers: { '1-1': 'y', __proto__: 'n' }, disabledMods: [] },
     checklist: { '1-1': { entryId: '1-1', status: 'done', note: 'OK' }, '../hack': { status: 'done' } },
-    preferences: { theme: 'dark', fontScale: 'lg', geminiModel: 'gemini-2.5-flash' },
+    preferences: { theme: 'dark', fontScale: 'lg', geminiModel: 'gemini-4-hydrogen' },
   });
   const imported = importBackupJson(maliciousImport) as Record<string, unknown>;
   assert(
@@ -299,6 +343,20 @@ async function run() {
       !('../hack' in (imported.checklist as Record<string, unknown>)) &&
       '1-1' in (imported.checklist as Record<string, unknown>),
     `importBackupJson() strips unknown/malicious properties cleanly`
+  );
+
+  const removedModelImport = importBackupJson(
+    JSON.stringify({
+      schemaVersion: 1,
+      profile: {},
+      selfCheck: { answers: {}, disabledMods: [] },
+      checklist: {},
+      preferences: { geminiModel: 'gemini-2.5-pro' },
+    })
+  ) as Record<string, unknown>;
+  assert(
+    (removedModelImport.preferences as Record<string, unknown>).geminiModel === DEFAULT_PREFS.geminiModel,
+    `importBackupJson() maps removed Gemini models to the default`
   );
 
   if (failed > 0) {

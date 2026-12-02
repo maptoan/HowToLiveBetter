@@ -246,7 +246,7 @@ export const SettingsPage: React.FC = () => {
                 Cấu hình Google Gemini API (BYOK)
               </h2>
               <p className="mt-1 text-xs leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
-                Ứng dụng gọi trực tiếp từ trình duyệt tới Google Gemini qua header <code>x-goog-api-key</code>, không đi qua máy chủ trung gian.
+                Ứng dụng đã có khóa mặc định chạy qua máy chủ của ấn bản (<code>ai.toanm.ap.vn</code>) nên tính năng AI dùng được ngay. Nếu bạn nhập khóa riêng, ứng dụng gọi thẳng Google Gemini bằng khóa của bạn và không qua máy chủ ấn bản.
               </p>
             </div>
             <a
@@ -260,6 +260,18 @@ export const SettingsPage: React.FC = () => {
               <ExternalLink className="h-3 w-3" />
             </a>
           </div>
+
+          {!apiKey && (
+            <div
+              className="flex flex-wrap items-center gap-2 rounded-xl px-3.5 py-2.5 text-xs"
+              style={{ background: 'var(--bg-emerald-soft)', color: 'var(--emerald-text)' }}
+            >
+              <span className="inline-flex items-center gap-1.5 font-semibold">
+                <ShieldCheck className="h-4 w-4" />
+                Đang dùng khóa mặc định của ấn bản qua máy chủ <code className="font-mono">ai.toanm.ap.vn</code>.
+              </span>
+            </div>
+          )}
 
           {apiKey && (
             <div
@@ -410,13 +422,18 @@ export const SettingsPage: React.FC = () => {
               ))}
               <option value="__custom__">Model tùy chỉnh ({prefs.geminiModel})</option>
             </select>
+            <p className="text-xs leading-relaxed" style={{ color: 'var(--text-muted)' }}>
+              Nếu model đã chọn lỗi hoặc hết quota, ứng dụng tự chuyển sang Gemini 4 Hydrogen,
+              rồi Gemini 3.1 Flash-Lite. Khi dùng khóa mặc định của ấn bản, cuối chuỗi còn có
+              Gemma 4 31B (chậm hơn nhưng quota ngày cao) để giữ tính năng AI hoạt động.
+            </p>
 
             <div className="flex gap-2">
               <input
                 type="text"
                 value={customModel}
                 onChange={(e) => setCustomModel(e.target.value)}
-                placeholder="Hoặc nhập mã model khác (vd: gemini-2.5-flash-preview)…"
+                placeholder="Hoặc nhập mã model khác (vd: gemini-4-argon)…"
                 className="min-h-[42px] flex-1 rounded-xl border px-3 text-sm"
                 style={{
                   background: 'var(--bg-subtle)',

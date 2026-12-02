@@ -225,6 +225,9 @@ export interface ChatMessage {
   offlineRagOnly?: boolean;
   stopped?: boolean;
   error?: string;
+  /** Model thật sự đã trả lời tin nhắn này (nhãn hiển thị riêng, không nối vào text). */
+  modelUsed?: string;
+  fellBack?: boolean;
 }
 
 export const LENS_LABELS: Record<BenefitLens, string> = {

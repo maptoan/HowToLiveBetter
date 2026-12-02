@@ -9,18 +9,96 @@ import { isChinaOnlyScope, isVnLawScope, LENS_LABELS, RATIO_LABELS } from './typ
 import { formatWhoLabel } from './profile';
 import type { SafetyAssessment } from './safety';
 
+export const DEFAULT_GEMINI_MODEL = 'gemini-3.5-flash-lite';
+
+export const GEMMA_MODEL_ID = 'gemma-4-31b-it';
+
+/** Chuỗi dự phòng khi model đã chọn lỗi/hết quota: thử lần lượt theo thứ tự này. */
+export const GEMINI_FALLBACK_MODELS = ['gemini-4-hydrogen', 'gemini-3.1-flash-lite'] as const;
+
+/**
+ * Đuôi chuỗi riêng cho đường proxy (khóa chung của ấn bản): Gemma 4 31B đứng cuối.
+ * Quota ngày của Gemma rất cao nên cứu được ngày họ Gemini cạn, nhưng nó chậm và
+ * hay quá tải nên không làm mặc định (panel 2 vòng 02/12/2026).
+ */
+export const GEMINI_PROXY_TAIL_MODELS = [GEMMA_MODEL_ID] as const;
+
 export const GEMINI_PRESET_MODELS = [
-  { id: 'gemini-2.5-flash', label: 'Gemini 2.5 Flash (Mặc định · Nhanh & tiết kiệm)' },
-  { id: 'gemini-2.5-pro', label: 'Gemini 2.5 Pro (Phân tích sâu)' },
-  { id: 'gemini-2.5-flash-lite', label: 'Gemini 2.5 Flash-Lite (Siêu nhẹ · Tiết kiệm quota)' },
+  { id: 'gemini-3.5-flash-lite', label: 'Gemini 3.5 Flash-Lite (Mặc định · Nhanh & tiết kiệm)' },
+  { id: 'gemini-4-hydrogen', label: 'Gemini 4 Hydrogen (Dự phòng 1)' },
+  { id: 'gemini-3.1-flash-lite', label: 'Gemini 3.1 Flash-Lite (Dự phòng 2)' },
+  { id: 'gemini-4-argon', label: 'Gemini 4 Argon (Suy luận sâu nhất)' },
+  { id: 'gemini-4-carbon', label: 'Gemini 4 Carbon (Suy luận sâu)' },
+  { id: 'gemini-4-neon', label: 'Gemini 4 Neon' },
+  { id: 'gemma-4-31b-it', label: 'Gemma 4 31B (Dự phòng cuối · chậm, quota ngày cao)' },
 ] as const;
 
+/** Model đã bị loại khỏi danh sách: lựa chọn cũ lưu trong máy được chuyển về mặc định. */
+const REMOVED_GEMINI_MODELS = new Set(['gemini-2.5-flash', 'gemini-2.5-pro', 'gemini-2.5-flash-lite']);
+
+export function normalizeGeminiModel(model: string): string {
+  const m = model.trim();
+  return REMOVED_GEMINI_MODELS.has(m) ? DEFAULT_GEMINI_MODEL : m;
+}
+
+/**
+ * Chuỗi thử gọi: model đã chọn trước, rồi các model dự phòng (bỏ trùng).
+ * Đường proxy thêm Gemma ở cuối chuỗi; đường khóa riêng không tự thêm Gemma.
+ * Người đọc chọn tay Gemma thì chuỗi là [Gemma, Hydrogen, 3.1 Flash-Lite] ở cả hai đường.
+ */
+export function buildGeminiModelChain(selected: string, viaProxy = false): string[] {
+  const chain: string[] = [];
+  const tail = viaProxy ? GEMINI_PROXY_TAIL_MODELS : [];
+  for (const m of [normalizeGeminiModel(selected), ...GEMINI_FALLBACK_MODELS, ...tail]) {
+    if (m && !chain.includes(m)) chain.push(m);
+  }
+  return chain;
+}
+
 export const VALID_MODEL_ID_RE = /^[a-zA-Z0-9._-]+$/;
+
+/**
+ * Máy chủ proxy của ấn bản: giữ khóa mặc định phía máy chủ.
+ * Người đọc chưa nhập khóa riêng sẽ gọi qua proxy; có khóa riêng thì gọi thẳng Google.
+ */
+export const GEMINI_PROXY_BASE = 'https://ai.toanm.ap.vn';
+
+function geminiEndpoint(
+  apiKey: string,
+  model: string,
+  action: 'generateContent' | 'streamGenerateContent',
+  questionId?: string
+): { url: string; headers: Record<string, string> } {
+  const key = apiKey.trim();
+  const suffix = action === 'streamGenerateContent' ? '?alt=sse' : '';
+  if (key) {
+    return {
+      url: `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:${action}${suffix}`,
+      headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
+    };
+  }
+  const headers: Record<string, string> = { 'Content-Type': 'application/json' };
+  // Proxy đếm trần lượt theo câu hỏi (cùng một id qua các mắt xích dự phòng),
+  // không đếm theo từng lượt gọi HTTP.
+  if (questionId) headers['x-question-id'] = questionId;
+  return {
+    url: `${GEMINI_PROXY_BASE}/v1beta/models/${encodeURIComponent(model)}:${action}${suffix}`,
+    headers,
+  };
+}
+
+export interface GradeMismatch {
+  id: string;
+  claimed: string;
+  actual: string;
+}
 
 export interface CitationValidationResult {
   validInContext: string[];
   validOutsideContext: string[];
   hallucinated: string[];
+  /** Câu trả lời ghi mức chứng cứ khác với sách cho mục được trích dẫn kèm theo. */
+  gradeMismatches: GradeMismatch[];
   hasChinaOnlyCited: boolean;
   hasVnLawCited: boolean;
   hasVnLawAlertCited: boolean;
@@ -70,7 +148,34 @@ export function validateCitations(
     else validOutsideContext.push(id);
   }
 
-  return { validInContext, validOutsideContext, hallucinated, hasChinaOnlyCited, hasVnLawCited, hasVnLawAlertCited };
+  // Hậu kiểm mức chứng cứ: mỗi khẳng định "mức chứng cứ X" đứng trước một trích dẫn
+  // phải khớp trường grade của mục đó trong sách. Chỉ xét đoạn văn ngay trước trích dẫn.
+  const gradeMismatches: GradeMismatch[] = [];
+  const GRADE_CLAIM_RE = /(?:mức chứng cứ|chứng cứ mức|hạng chứng cứ|chứng cứ\s*:)\s*\**\s*([ABC])\b/gi;
+  CITATION_RE.lastIndex = 0;
+  let prevEnd = 0;
+  let cm: RegExpExecArray | null;
+  while ((cm = CITATION_RE.exec(responseText)) !== null) {
+    const ch = cm[1] || cm[3] || cm[5];
+    const n = cm[2] || cm[4] || cm[6];
+    const segment = responseText.slice(prevEnd, cm.index).slice(-400);
+    prevEnd = cm.index + cm[0].length;
+    if (!ch || !n) continue;
+    const id = `${+ch}-${+n}`;
+    const entry = corpusMap.get(id);
+    if (!entry) continue;
+    GRADE_CLAIM_RE.lastIndex = 0;
+    let gm: RegExpExecArray | null;
+    let claimed: string | null = null;
+    while ((gm = GRADE_CLAIM_RE.exec(segment)) !== null) claimed = gm[1];
+    if (claimed && claimed !== entry.grade) {
+      if (!gradeMismatches.some((g) => g.id === id && g.claimed === claimed)) {
+        gradeMismatches.push({ id, claimed, actual: entry.grade });
+      }
+    }
+  }
+
+  return { validInContext, validOutsideContext, hallucinated, gradeMismatches, hasChinaOnlyCited, hasVnLawCited, hasVnLawAlertCited };
 }
 
 export function packRagContext(
@@ -163,10 +268,10 @@ export function mapGeminiError(status: number, bodyText = ''): string {
     return 'API Key không hợp lệ hoặc không có quyền gọi model này (401/403). Vui lòng kiểm tra lại Key trong Cài đặt.';
   }
   if (status === 404) {
-    return 'Không tìm thấy model Gemini đã chọn (404). Hãy đổi sang «gemini-2.5-flash» trong Cài đặt.';
+    return 'Không tìm thấy model Gemini đã chọn (404). Hãy đổi sang «gemini-3.5-flash-lite» trong Cài đặt.';
   }
   if (status === 429) {
-    return 'Đã chạm giới hạn tốc độ/quota của Gemini API (429). Vui lòng đợi khoảng 60 giây hoặc chuyển sang «gemini-2.5-flash-lite».';
+    return 'Đã chạm giới hạn tốc độ/quota của Gemini API (429). Vui lòng đợi khoảng 60 giây rồi thử lại.';
   }
   if (status >= 500) {
     return `Máy chủ Google Gemini đang tạm bận (${status}). Bạn hãy bấm thử lại sau vài giây.`;
@@ -177,17 +282,13 @@ export function mapGeminiError(status: number, bodyText = ''): string {
 export async function testGeminiConnection(apiKey: string, model: string): Promise<{ ok: boolean; message: string }> {
   const key = apiKey.trim();
   const mdl = model.trim();
-  if (!key) return { ok: false, message: 'Vui lòng nhập Gemini API Key trước.' };
   if (!VALID_MODEL_ID_RE.test(mdl)) return { ok: false, message: 'Tên model không hợp lệ.' };
 
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(mdl)}:generateContent`;
+  const { url, headers } = geminiEndpoint(key, mdl, 'generateContent');
   try {
     const res = await fetch(url, {
       method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'x-goog-api-key': key,
-      },
+      headers,
       body: JSON.stringify({
         contents: [{ role: 'user', parts: [{ text: 'Trả lời đúng 1 chữ: OK' }] }],
         generationConfig: { maxOutputTokens: 16, temperature: 0 },
@@ -195,9 +296,18 @@ export async function testGeminiConnection(apiKey: string, model: string): Promi
     });
     if (!res.ok) {
       const errTxt = await res.text().catch(() => '');
-      return { ok: false, message: mapGeminiError(res.status, errTxt) };
+      const proxyErr = parseProxyError(errTxt);
+      return {
+        ok: false,
+        message: proxyErr.proxyCode && proxyErr.message ? proxyErr.message : mapGeminiError(res.status, errTxt),
+      };
     }
-    return { ok: true, message: `Kết nối thành công với ${mdl}.` };
+    return {
+      ok: true,
+      message: key
+        ? `Kết nối thành công với ${mdl} bằng khóa của bạn.`
+        : `Kết nối thành công với ${mdl} qua máy chủ ấn bản.`,
+    };
   } catch {
     return { ok: false, message: 'Không thể kết nối tới máy chủ Gemini. Kiểm tra lại kết nối mạng.' };
   }
@@ -210,21 +320,211 @@ export interface StreamGeminiOptions {
   history: ChatMessage[];
   userQuestion: string;
   ragContext: string;
+  /** Mã của câu hỏi hiện tại: proxy đếm trần lượt theo mã này qua mọi mắt xích dự phòng. */
+  questionId?: string;
   signal?: AbortSignal;
   onChunk: (fullTextSoFar: string) => void;
+}
+
+interface StreamAttemptResult {
+  text: string;
+  finishReason?: string;
+  safetyBlocked?: boolean;
+}
+
+class GeminiHttpError extends Error {
+  status: number;
+  proxyCode?: string;
+  constructor(status: number, message: string, proxyCode?: string) {
+    super(message);
+    this.status = status;
+    this.proxyCode = proxyCode;
+  }
+}
+
+/** Proxy ấn bản trả mã lỗi riêng để phân biệt trần của proxy với quota của Google. */
+function parseProxyError(bodyText: string): { proxyCode?: string; message?: string } {
+  try {
+    const d = JSON.parse(bodyText) as { proxyCode?: string; error?: { proxyCode?: string; message?: string }; message?: string };
+    return { proxyCode: d?.proxyCode || d?.error?.proxyCode, message: d?.error?.message || d?.message };
+  } catch {
+    return {};
+  }
+}
+
+/**
+ * Lỗi được phép chuyển sang model dự phòng: model không tồn tại, hết quota Google,
+ * máy chủ bận, hoặc proxy báo mắt xích này đang bận/cầu chì mở.
+ * Trần lượt của proxy (proxy_rate_limited) thì dừng chuỗi và báo thẳng cho người đọc,
+ * vì thử model khác qua cùng proxy cũng chạm cùng một trần.
+ */
+function isRetryableGeminiError(err: unknown): boolean {
+  if (err instanceof GeminiHttpError) {
+    if (err.proxyCode === 'proxy_rate_limited') return false;
+    if (err.proxyCode) return true;
+    return err.status === 404 || err.status === 429 || err.status >= 500;
+  }
+  // Lỗi mạng (fetch ném TypeError) trước khi nhận được chữ nào: cho phép dự phòng.
+  return err instanceof TypeError;
+}
+
+/** Gộp text của các part, bỏ part suy luận nội bộ (Gemma 4 sinh thought part mặc định). */
+export function extractTextFromParts(parts: unknown): string {
+  if (!Array.isArray(parts)) return '';
+  let out = '';
+  for (const p of parts) {
+    const part = p as { thought?: unknown; text?: unknown } | null;
+    if (part?.thought) continue;
+    if (typeof part?.text === 'string') out += part.text;
+  }
+  return out;
+}
+
+function generationConfigForModel(mdl: string): Record<string, unknown> {
+  if (mdl === GEMMA_MODEL_ID) {
+    // Token suy luận của Gemma ăn vào trần đầu ra: nâng trần và giảm suy luận,
+    // tránh câu trả lời rỗng do chạm trần trước khi viết được chữ nào.
+    return { temperature: 0.2, maxOutputTokens: 8192, thinkingConfig: { thinkingLevel: 'minimal' } };
+  }
+  return { temperature: 0.2, maxOutputTokens: 2048 };
+}
+
+/** Model họ Gemini quá 15 giây chưa có chữ đầu tiên thì bỏ mắt xích, chuyển dự phòng. Gemma được miễn vì nó vốn chậm. */
+const TTFT_DEADLINE_MS = 15000;
+
+async function streamGeminiAttempt(
+  opts: StreamGeminiOptions,
+  mdl: string,
+  contents: { role: string; parts: { text: string }[] }[]
+): Promise<StreamAttemptResult> {
+  const { url, headers } = geminiEndpoint(opts.apiKey, mdl, 'streamGenerateContent', opts.questionId);
+
+  const attemptController = new AbortController();
+  let ttftTimedOut = false;
+  const onUserAbort = () => attemptController.abort();
+  if (opts.signal) {
+    if (opts.signal.aborted) attemptController.abort();
+    else opts.signal.addEventListener('abort', onUserAbort, { once: true });
+  }
+  const ttftTimer =
+    mdl === GEMMA_MODEL_ID
+      ? null
+      : setTimeout(() => {
+          ttftTimedOut = true;
+          attemptController.abort();
+        }, TTFT_DEADLINE_MS);
+
+  try {
+    const res = await fetch(url, {
+      method: 'POST',
+      headers,
+      signal: attemptController.signal,
+      body: JSON.stringify({
+        systemInstruction: { parts: [{ text: opts.systemPrompt }] },
+        contents,
+        generationConfig: generationConfigForModel(mdl),
+      }),
+    });
+
+    if (!res.ok) {
+      const errTxt = await res.text().catch(() => '');
+      const proxyErr = parseProxyError(errTxt);
+      throw new GeminiHttpError(
+        res.status,
+        proxyErr.proxyCode && proxyErr.message ? proxyErr.message : mapGeminiError(res.status, errTxt),
+        proxyErr.proxyCode
+      );
+    }
+
+    if (!res.body) {
+      throw new Error('Trình duyệt không hỗ trợ đọc luồng phản hồi (ReadableStream).');
+    }
+
+    const reader = res.body.getReader();
+    const decoder = new TextDecoder('utf-8');
+    let buffer = '';
+    let fullText = '';
+    let finishReason: string | undefined;
+    let safetyBlocked = false;
+
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      buffer += decoder.decode(value, { stream: true });
+
+      const events = buffer.split(/\r?\n\r?\n/);
+      buffer = events.pop() || '';
+
+      for (const evt of events) {
+        const dataLines = evt
+          .split(/\r?\n/)
+          .filter((l) => l.startsWith('data:'))
+          .map((l) => l.slice(5).trim());
+        if (!dataLines.length) continue;
+        const jsonStr = dataLines.join('\n');
+        if (jsonStr === '[DONE]') continue;
+
+        try {
+          const parsed = JSON.parse(jsonStr);
+          if (parsed.promptFeedback?.blockReason) {
+            safetyBlocked = true;
+          }
+          const cand = parsed.candidates?.[0];
+          if (cand?.finishReason) {
+            finishReason = cand.finishReason;
+            if (cand.finishReason === 'SAFETY') safetyBlocked = true;
+          }
+          const added = extractTextFromParts(cand?.content?.parts);
+          if (added) {
+            if (ttftTimer) clearTimeout(ttftTimer);
+            fullText += added;
+            opts.onChunk(fullText);
+          }
+        } catch {
+          // Ignore partial non-JSON lines
+        }
+      }
+    }
+
+    // Luồng kết thúc mà không có chữ nào (chạm trần token, hoặc stream cụt):
+    // coi như lỗi của mắt xích này để chuỗi chuyển sang model dự phòng.
+    if (!fullText.trim() && !safetyBlocked) {
+      throw new GeminiHttpError(
+        503,
+        finishReason === 'MAX_TOKENS'
+          ? 'Model chạm trần token trước khi viết được nội dung.'
+          : 'Model không trả về nội dung.'
+      );
+    }
+
+    return { text: fullText, finishReason, safetyBlocked };
+  } catch (err) {
+    if (ttftTimedOut && !opts.signal?.aborted) {
+      throw new GeminiHttpError(503, `Model ${mdl} quá 15 giây chưa phản hồi.`);
+    }
+    throw err;
+  } finally {
+    if (ttftTimer) clearTimeout(ttftTimer);
+    if (opts.signal) opts.signal.removeEventListener('abort', onUserAbort);
+  }
 }
 
 /**
  * Stream answer from Gemini REST API using SSE line-buffered parser and x-goog-api-key header.
  * Sliding window keeps max 3 recent turns (6 messages) with pure Q&A text (never resending old RAG contexts).
+ * Nếu model đã chọn lỗi trước khi nhận được chữ nào (404/429/5xx/mạng), tự chuyển sang
+ * chuỗi dự phòng: gemini-4-hydrogen rồi gemini-3.1-flash-lite; đường proxy thêm
+ * gemma-4-31b-it ở cuối chuỗi.
  */
 export async function streamGeminiAnswer(opts: StreamGeminiOptions): Promise<{
   text: string;
   finishReason?: string;
   safetyBlocked?: boolean;
+  modelUsed: string;
+  fellBack: boolean;
 }> {
-  const mdl = opts.model.trim();
-  if (!VALID_MODEL_ID_RE.test(mdl)) {
+  const chain = buildGeminiModelChain(opts.model, !opts.apiKey.trim());
+  if (!chain.length || !VALID_MODEL_ID_RE.test(chain[0])) {
     throw new Error('Tên model Gemini không hợp lệ.');
   }
 
@@ -246,84 +546,33 @@ export async function streamGeminiAnswer(opts: StreamGeminiOptions): Promise<{
   ].join('\n');
 
   const contents = [...recentHistory, { role: 'user', parts: [{ text: currentTurnText }] }];
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(mdl)}:streamGenerateContent?alt=sse`;
 
-  const res = await fetch(url, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      'x-goog-api-key': opts.apiKey.trim(),
-    },
-    signal: opts.signal,
-    body: JSON.stringify({
-      systemInstruction: { parts: [{ text: opts.systemPrompt }] },
-      contents,
-      generationConfig: {
-        temperature: 0.2,
-        maxOutputTokens: 2048,
+  let lastError: unknown = null;
+  for (let i = 0; i < chain.length; i++) {
+    const mdl = chain[i];
+    let receivedText = false;
+    const attemptOpts: StreamGeminiOptions = {
+      ...opts,
+      onChunk: (fullText) => {
+        receivedText = true;
+        opts.onChunk(fullText);
       },
-    }),
-  });
-
-  if (!res.ok) {
-    const errTxt = await res.text().catch(() => '');
-    throw new Error(mapGeminiError(res.status, errTxt));
-  }
-
-  if (!res.body) {
-    throw new Error('Trình duyệt không hỗ trợ đọc luồng phản hồi (ReadableStream).');
-  }
-
-  const reader = res.body.getReader();
-  const decoder = new TextDecoder('utf-8');
-  let buffer = '';
-  let fullText = '';
-  let finishReason: string | undefined;
-  let safetyBlocked = false;
-
-  while (true) {
-    const { done, value } = await reader.read();
-    if (done) break;
-    buffer += decoder.decode(value, { stream: true });
-
-    const events = buffer.split(/\r?\n\r?\n/);
-    buffer = events.pop() || '';
-
-    for (const evt of events) {
-      const dataLines = evt
-        .split(/\r?\n/)
-        .filter((l) => l.startsWith('data:'))
-        .map((l) => l.slice(5).trim());
-      if (!dataLines.length) continue;
-      const jsonStr = dataLines.join('\n');
-      if (jsonStr === '[DONE]') continue;
-
-      try {
-        const parsed = JSON.parse(jsonStr);
-        if (parsed.promptFeedback?.blockReason) {
-          safetyBlocked = true;
-        }
-        const cand = parsed.candidates?.[0];
-        if (cand?.finishReason) {
-          finishReason = cand.finishReason;
-          if (cand.finishReason === 'SAFETY') safetyBlocked = true;
-        }
-        const parts = cand?.content?.parts;
-        if (Array.isArray(parts)) {
-          let added = '';
-          for (const p of parts) {
-            if (typeof p?.text === 'string') added += p.text;
-          }
-          if (added) {
-            fullText += added;
-            opts.onChunk(fullText);
-          }
-        }
-      } catch {
-        // Ignore partial non-JSON lines
-      }
+    };
+    try {
+      const result = await streamGeminiAttempt(attemptOpts, mdl, contents);
+      return { ...result, modelUsed: mdl, fellBack: i > 0 };
+    } catch (err) {
+      lastError = err;
+      if (opts.signal?.aborted) throw err;
+      // Đã nhận được một phần câu trả lời thì không khởi động lại bằng model khác.
+      if (receivedText) throw err;
+      if (!isRetryableGeminiError(err) || i === chain.length - 1) break;
     }
   }
 
-  return { text: fullText, finishReason, safetyBlocked };
+  const lastMsg = lastError instanceof Error ? lastError.message : 'Lỗi không xác định khi gọi Gemini API.';
+  if (chain.length > 1) {
+    throw new Error(`Đã thử các model ${chain.join(', ')} đều không thành công. ${lastMsg}`);
+  }
+  throw lastError instanceof Error ? lastError : new Error(lastMsg);
 }

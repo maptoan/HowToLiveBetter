@@ -1,4 +1,5 @@
 import { DEFAULT_PROFILE } from './profile';
+import { DEFAULT_GEMINI_MODEL, normalizeGeminiModel } from './gemini';
 import type {
   AppBackupPayload,
   ChatMessage,
@@ -40,7 +41,7 @@ export const THEME_FAST_KEY = 'ldg_theme';
 export const DEFAULT_PREFS: UserPreferences = {
   theme: 'system',
   fontScale: 'md',
-  geminiModel: 'gemini-2.5-flash',
+  geminiModel: DEFAULT_GEMINI_MODEL,
   keyStorageMode: 'local',
   hideWelcomeCard: false,
 };
@@ -260,7 +261,7 @@ export function exportBackupJson(data: {
       geminiModel:
         typeof data.preferences.geminiModel === 'string' &&
         /^[a-zA-Z0-9._-]+$/.test(data.preferences.geminiModel)
-          ? data.preferences.geminiModel
+          ? normalizeGeminiModel(data.preferences.geminiModel)
           : DEFAULT_PREFS.geminiModel,
       keyStorageMode: data.preferences.keyStorageMode === 'session' ? 'session' : 'local',
       hideWelcomeCard: Boolean(data.preferences.hideWelcomeCard),
@@ -354,7 +355,7 @@ export function importBackupJson(rawText: string): Omit<AppBackupPayload, 'expor
       : DEFAULT_PREFS.fontScale,
     geminiModel:
       typeof rawPrefs.geminiModel === 'string' && /^[a-zA-Z0-9._-]+$/.test(rawPrefs.geminiModel)
-        ? rawPrefs.geminiModel
+        ? normalizeGeminiModel(rawPrefs.geminiModel)
         : DEFAULT_PREFS.geminiModel,
     keyStorageMode: rawPrefs.keyStorageMode === 'session' ? 'session' : 'local',
     hideWelcomeCard: Boolean(rawPrefs.hideWelcomeCard),
