@@ -38,7 +38,7 @@ Các mục trong một chương không xếp theo mức độ quan trọng hay m
 
 ## Về tiền và đơn vị
 
-- Các mục đã quy đổi sang pháp luật Việt Nam dùng đơn vị **đồng (VND)** theo mức quy định hiện hành (mốc 11/2026). Một số mục phổ quát hoặc mục đối chiếu nguyên tác vẫn giữ đơn vị **nhân dân tệ (tệ, CNY)** từ bản gốc để tránh sai lệch tỷ giá; không tự nhân chia tỷ giá để suy ra mức phạt hay trợ cấp tại Việt Nam. Muốn nhẩm nhanh sang đồng, xem bảng quy đổi ở mục Bảng thuật ngữ.
+- Giá hành động được biểu diễn bằng **đồng (VND)** theo tỉ giá làm việc 4.000 đồng/tệ: số cụ thể kèm số tệ gốc trong ngoặc; số ước lượng bằng lời đổi theo thang. Số liệu sự kiện Trung Quốc giữ **tệ (CNY)**. Các mục đã quy đổi sang pháp luật Việt Nam dùng đồng theo mức quy định hiện hành (mốc 11/2026). Không tự nhân chia tỷ giá để suy ra mức phạt hay trợ cấp tại Việt Nam. Bảng quy đổi ở mục Bảng thuật ngữ.
 - «Tuổi» tính theo năm sinh dương lịch, không theo tuổi âm.
 - Các mốc thời gian như «từ ngày 01/07/2025» hay «mốc 11/2026» gắn với hiệu lực văn bản pháp luật Việt Nam được nêu rõ ngay trong phần «Nguồn» và «Ghi chú».
 

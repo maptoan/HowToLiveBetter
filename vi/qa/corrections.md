@@ -361,3 +361,38 @@ Gói 1 bước 1–2 là một khối nguyên tử:
   tài khoản `maptoan` và xác nhận cài đặt GitHub Pages (`main` đang hơn
   `origin/main` 16 commit); pha chuyển đổi giá tệ sang đồng chưa làm (giá
   trong sách hiện vẫn ghi tệ, chính sách ở STYLE §4c).
+
+### 5g. Pha chuyển đổi giá tệ → đồng (02/12/2026)
+
+- *Phạm vi*: thi công chính sách D9 ở STYLE §4c theo ranh giới (ii) — gắn
+  thẻ từng lượt trong bảng 299 lượt: **178 lượt đổi sang đồng** (64 lượt số
+  cụ thể A + 114 lượt số lời B) và **62 lượt giữ tệ** (số liệu sự kiện Trung
+  Quốc: tổng hợp/thống kê, số tiền vụ việc, ngưỡng chính sách Trung Quốc,
+  giá lịch sử làm sự kiện); phần còn lại là trường Nguồn (8), loại trừ (44)
+  và mặt tiền sách (7). Số cụ thể viết đồng làm số chính kèm tệ nguyên văn
+  trong ngoặc, bằng số tệ nhân tỉ giá làm việc **4.000 đồng/tệ** (cơ sở giá
+  bán Vietcombank 27/11/2026 = 3.939); số lời đổi theo thang viết bằng chữ.
+  Gloss ngược chọn lọc cho **4 mục** giữ tệ mà độ lớn gánh lập luận (5-45,
+  6-15, 13-46, 17-3; 8 lượt gloss, gồm ngoặc gộp 13-46 và sửa gloss 17-3
+  từ 7,56 thành 7,68 tỷ). Giá đã đổi là giá thị trường Trung Quốc biểu diễn
+  bằng đồng, không phải giá Việt Nam.
+- *Nguồn sự thật và cổng*: bộ ba trình kiểm ở `tools/vi/`
+  (`bang-chuyen-doi.json`, `thang_loi.py`, `kiem-chuyen-doi.py`), bản đọc
+  `vi/qa/bang-chuyen-doi-gia.md`, chính sách ở STYLE §4c. Thi công 3 gói
+  (Gói 1: ch.1/5/6 + STYLE/front + logic rút gọn chi phí; Gói 2: ch.2, 3, 4,
+  12, 13, 16, 17, 20, 22, 23; Gói 3: ch.27, 28, 30, 32, 33, 34 + downloads +
+  publish), sổ lỗi trình kiểm đi 460 → 196 → 46 → **0**. Cổng đóng pha
+  §10.6: trình kiểm xanh toàn sách; audit exit 0 (`numMissing = 0`,
+  `sourceMismatch = 0`, không miễn trừ mới); qa-all và check-refs
+  `--check` exit 0; corpus 772 mục/tranh cãi 89/glossary 46 bất biến phi
+  văn bản so với nền; EPUBCheck 0/0/0 trên cả bản `dist/` và bản tải về;
+  số dòng `vi/book/` không đổi; publish nhất quán và smoke đạt. Riêng độ
+  trễ `test:core` đo trên máy dùng chung cho P95 70–74 ms (ngưỡng 50 ms)
+  trong khi corpus nền trước pha cũng đo 67 ms cùng môi trường — trượt do
+  môi trường đo, không phải hồi quy của pha; mọi khẳng định chức năng đạt,
+  ngưỡng giữ nguyên, chờ đo lại trên máy yên tĩnh. Báo cáo từng gói ở
+  `hidden_files/app-zip-review/pha-gia-goi1/`, `pha-gia-goi2/`,
+  `pha-gia-goi3/`.
+- *Việc còn mở*: commit pha giá chờ Saint duyệt diff (chưa commit); bản
+  v1.2.0 cắt sau commit theo lệnh riêng; push vẫn chờ quyền ghi và xác
+  nhận GitHub Pages như §5f.

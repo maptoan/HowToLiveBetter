@@ -64,7 +64,7 @@ Khi ở nước ngoài gặp chuyện thì tìm đại sứ quán, lãnh sự qu
 
 ### 7. Úc: bảo hiểm OSHC phải phủ trọn thời gian lưu trú và không được gián đoạn; đến nơi không xuất trình được bảo hiểm có thể bị từ chối nhập cảnh
 <!-- nhan-chi-phi: tien=nhieu thoi-gian=it y-chi=khong loi-ich=vua quy-mo=tien -->
-- Chi phí: Tốn vài nghìn đến hơn mười nghìn tệ. Bạn mua một lần theo thời hạn visa, học mấy năm thì mua mấy năm.
+- Chi phí: Tốn mười mấy triệu đến hơn bốn chục triệu đồng. Bạn mua một lần theo thời hạn visa, học mấy năm thì mua mấy năm.
 - Nói dễ hiểu: Úc đưa bảo hiểm y tế du học sinh (OSHC) vào điều kiện cấp visa. Trừ trường hợp thuộc diện được miễn, đây không phải khoản tùy chọn muốn mua hay không. Bảo hiểm phải phủ toàn bộ thời gian lưu trú. Khi gia hạn hay đổi hợp đồng, ở giữa không được có khoảng trống. Nhập cảnh mà không xuất trình được giấy tờ bảo hiểm thì có thể bị từ chối ngay tại chỗ. Người nhà đi cùng cũng đều phải có bảo hiểm này.
 - Lợi ích: Bộ Nội vụ Úc quy định người xin visa sinh viên và người nhà đi kèm phải mua bảo hiểm y tế du học sinh (OSHC), và bảo hiểm phải có hiệu lực trong suốt thời gian lưu trú tại Úc, không được gián đoạn. Bảo hiểm phải do đơn vị bảo hiểm được Úc công nhận cung cấp, trừ trường hợp thuộc diện được miễn. Giữa bảo hiểm mới và bảo hiểm của visa trước không được có khoảng trống. Nhập cảnh mà không xuất trình được giấy tờ chứng minh đã mua bảo hiểm thì có thể bị từ chối nhập cảnh. Người nhập cảnh sớm hơn ngày khóa học bắt đầu thì ngày bắt đầu bảo hiểm phải ghi đúng ngày thực tế đến Úc.
 - Mức chứng cứ: A

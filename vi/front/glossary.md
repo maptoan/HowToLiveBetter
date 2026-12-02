@@ -45,21 +45,21 @@ Phần thân sách cố gắng dùng lời thường, nhưng khi dẫn nghiên c
 
 ## Vài đơn vị, ký hiệu và phạm vi của bản tiếng Việt
 
-- **đồng (VND) và tệ (CNY)**: Các mục đã quy đổi sang pháp luật Việt Nam dùng **đồng (VND)** theo mức quy định tại mốc 11/2026; các mục phổ quát hoặc đoạn đối chiếu nguyên tác giữ nguyên **tệ (CNY)** hoặc **vạn** đã đổi sang số đầy đủ (ví dụ 3.400.000).
+- **đồng (VND) và tệ (CNY)**: Giá người đọc phải trả được biểu diễn bằng **đồng (VND)** kèm số tệ gốc trong ngoặc, quy đổi theo tỉ giá làm việc **1 tệ = 4.000 đồng** (giá bán Vietcombank 27/11/2026 là 3.939 đồng). Số liệu sự kiện Trung Quốc (doanh thu, vụ việc, ngưỡng chính sách, giá lịch sử) giữ **tệ (CNY)**. Các mục đã quy đổi sang pháp luật Việt Nam dùng đồng theo mức quy định tại mốc 11/2026.
 - **Số thập phân** viết theo chuẩn Việt Nam: dấu phẩy ngăn phần thập phân (0,65), dấu chấm ngăn hàng nghìn (248.099).
 - **Năm-bao**: xem mục «Năm-bao thuốc» ở trên.
 - **Mức chứng cứ (A / B / C)** và **Nhãn phạm vi**: Các mục có quy đổi pháp luật ghi rõ phạm vi áp dụng ở đầu phần «Ghi chú»: «Pháp luật Việt Nam (mốc 11/2026):», «Cảnh báo khác biệt PL Việt Nam (mốc 11/2026):», hoặc «Chỉ áp dụng ở Trung Quốc:» (339 trên 772 mục mở đầu bằng một trong ba nhãn này; các mục còn lại mở đầu bằng nội dung khác).
 
-- **Bảng quy đổi tệ → đồng (chỉ để nhẩm nhanh):** tỉ giá bán ra của Vietcombank ngày 27/11/2026 là 1 tệ ≈ 3.939 đồng.
+- **Bảng quy đổi tệ → đồng (tỉ giá làm việc 4.000, chỉ để nhẩm độ lớn của số giữ tệ):**
 
 | Tệ | ≈ Đồng |
 |---|---|
 | 1 | 4.000 |
-| 10 | 39.000 |
-| 50 | 197.000 |
-| 100 | 394.000 |
-| 500 | 1.970.000 |
-| 1.000 | 3.939.000 |
-| 10.000 | 39.391.000 |
+| 10 | 40.000 |
+| 50 | 200.000 |
+| 100 | 400.000 |
+| 500 | 2.000.000 |
+| 1.000 | 4.000.000 |
+| 10.000 | 40.000.000 |
 
-Giá tệ trong sách là giá thị trường Trung Quốc, chỉ để ước lượng độ lớn; giá bán cùng món tại Việt Nam có thể khác đáng kể. Bảng này chỉ để nhẩm nhanh, không dùng để suy ra mức phạt, trợ cấp hay phí theo quy định Việt Nam.
+Giá đã đổi là giá thị trường Trung Quốc biểu diễn bằng đồng, chỉ để ước lượng độ lớn; giá bán cùng món tại Việt Nam có thể khác đáng kể. Bảng này không dùng để suy ra mức phạt, trợ cấp hay phí theo quy định Việt Nam.

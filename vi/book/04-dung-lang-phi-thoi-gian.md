@@ -114,7 +114,7 @@ Phần này chỉ tính sổ thời gian. Việc cần xem là mỗi ngày, mỗ
 
 ### 13. Trì hoãn đã ảnh hưởng đến sinh hoạt thì dùng tài liệu tự giúp có thử nghiệm ngẫu nhiên kiểm chứng, không nhất thiết phải tìm nhà trị liệu
 <!-- nhan-chi-phi: tien=0 thoi-gian=vua y-chi=chut loi-ich=vua quy-mo=thoi-gian -->
-- Chi phí: Một cuốn sách tự giúp vài chục tệ, có cuốn miễn phí. Bạn phải bỏ ra khoảng mười tuần, mỗi tuần đọc một chương và làm một bài tập.
+- Chi phí: Một cuốn sách tự giúp một hai trăm nghìn đồng, có cuốn miễn phí. Bạn phải bỏ ra khoảng mười tuần, mỗi tuần đọc một chương và làm một bài tập.
 - Nói dễ hiểu: Trì hoãn nặng đến mức khiến người ta khổ sở thì cải thiện được. Luyện theo tài liệu tự giúp nhận thức – hành vi trong mười tuần, dù có người hướng dẫn hay hoàn toàn tự làm, đều tốt hơn rõ rệt so với không làm gì. Có người kèm hay không thì không thấy khác nhau, nên tự làm theo cũng có tác dụng.
 - Lợi ích: 150 người được chia ngẫu nhiên thành ba nhóm: tự giúp có nhà trị liệu hướng dẫn, tự giúp không hướng dẫn, và nhóm đối chứng trong danh sách chờ. Sau mười tuần, trên thang đo trì hoãn thuần túy, mức độ ảnh hưởng giữa các nhóm là: nhóm có hướng dẫn d = 0,70 (KTC 95% 0,29–1,10, đây là khoảng tin cậy), nhóm không hướng dẫn d = 0,50 (0,10–0,90). Trên thang trì hoãn phi lý, hai nhóm lần lượt đạt 0,81 (0,40–1,22) và 0,69 (0,29–1,09). Tỷ lệ người đạt mức cải thiện có ý nghĩa lâm sàng: nhóm có hướng dẫn 31,3% đến 40,0%, nhóm không hướng dẫn 24,0% đến 36,0%. Hai nhóm tự giúp không khác nhau có ý nghĩa thống kê ở bất kỳ kết quả nào.
 - Mức chứng cứ: A

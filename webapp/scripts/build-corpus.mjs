@@ -581,7 +581,7 @@ function parseGlossary(filePath) {
       term: 'Tệ',
       aliases: ['Tệ', 'CNY', 'nhân dân tệ'],
       definition:
-        'Đơn vị tiền tệ Trung Quốc (nhân dân tệ, CNY). Bảng quy đổi làm tròn để nhẩm nhanh: 1 tệ ≈ 4.000 đồng (tỉ giá bán ra của Vietcombank ngày 27/11/2026 là 1 tệ ≈ 3.939 đồng).',
+        'Đơn vị tiền tệ Trung Quốc (nhân dân tệ, CNY). Quy đổi theo tỉ giá làm việc: 1 tệ = 4.000 đồng (cơ sở: giá bán ra của Vietcombank ngày 27/11/2026 là 1 tệ ≈ 3.939 đồng). Bảng quy đổi dùng để nhẩm độ lớn.',
     });
     for (let i = convStart + 2; i < lines.length; i++) {
       const row = /^\|\s*([\d.]+)\s*\|\s*([\d.]+)\s*\|$/.exec(lines[i].trim());
@@ -605,6 +605,95 @@ function writeJsDeterministic(filePath, jsCode) {
   fs.mkdirSync(path.dirname(filePath), { recursive: true });
   const safeJs = jsCode.replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
   fs.writeFileSync(filePath, safeJs, 'utf8');
+}
+
+// costShort v3 (pha giá Gói 1): quét độ sâu ngoặc, giữ trọn ngoặc khi đóng
+// trong trần 130, ngoặc mở sớm làm thân <60 thì ghép «(…)» với phần sau ngoặc,
+// không thêm «…» khi câu đã trọn, không bao giờ trả rỗng. Hai bảo vệ bổ sung:
+// (i) không cắt giữa cụm số lời — kéo tới hết đơn vị «đồng»/«tệ» nếu ≤130,
+// quá trần thì lùi về trước cụm số; (ii) tránh danh từ treo — thân cắt kết
+// thúc bằng «, X» một từ mở mệnh đề mới thì lùi về ranh giới mệnh đề gần nhất.
+function cutCostShort(s) {
+  if (s.length <= 105) return s;
+  const LIMIT = 102, MAX = 130;
+  const NUMWORD = '(?:một|hai|ba|bốn|năm|sáu|bảy|tám|chín|mười|mấy|vài|chục|trăm|nghìn|triệu|tỷ|khoảng|hơn|đến)';
+  const PHRASE_RE = new RegExp(`(?<![\\p{L}\\p{N}])${NUMWORD}(?:\\s+${NUMWORD})*\\s+(?:đồng|tệ)(?![\\p{L}\\p{N}])`, 'giu');
+  const phraseSpans = (text) => {
+    const spans = [];
+    PHRASE_RE.lastIndex = 0;
+    let m;
+    while ((m = PHRASE_RE.exec(text)) !== null) spans.push({ start: m.index, end: m.index + m[0].length });
+    return spans;
+  };
+  const adjustCut = (text, cut) => {
+    for (let guard = 0; guard < 10; guard++) {
+      let changed = false;
+      for (const sp of phraseSpans(text)) {
+        if (cut > sp.start && cut < sp.end) {
+          cut = sp.end <= MAX ? sp.end : sp.start;
+          changed = true;
+          break;
+        }
+      }
+      let end = cut;
+      while (end > 0 && text[end - 1] === ' ') end--;
+      const body = text.slice(0, end);
+      const m = /[,;]\s+(\S+)$/.exec(body);
+      if (m && /[\p{L}\p{N}]/u.test(m[1])) {
+        const commaIdx = body.length - m[0].length;
+        if (commaIdx > 0) { cut = commaIdx; changed = true; }
+      }
+      if (!changed) break;
+    }
+    return cut;
+  };
+  const stack = [];
+  for (let i = 0; i < LIMIT; i++) {
+    if (s[i] === '(') stack.push(i);
+    else if (s[i] === ')') stack.pop();
+  }
+  let cut = LIMIT, kept = false, closePos = -1, runStart = stack.length ? stack[0] : LIMIT;
+  if (stack.length > 0 || s[LIMIT] === '(') {
+    if (s[LIMIT] === ')' && stack.length > 0) {
+      closePos = LIMIT;
+    } else {
+      let d = stack.length + (s[LIMIT] === '(' ? 1 : 0);
+      for (let i = LIMIT + 1; i < s.length; i++) {
+        if (s[i] === '(') d++;
+        else if (s[i] === ')') { d--; if (d === 0) { closePos = i; break; } }
+      }
+    }
+    if (closePos !== -1 && closePos <= MAX) { cut = closePos + 1; kept = true; }
+    else cut = runStart;
+  }
+  if (!kept) {
+    const sp = s.lastIndexOf(' ', cut);
+    if (sp > 40) cut = sp;
+  }
+  cut = adjustCut(s, cut);
+  let body = s.slice(0, cut).trimEnd();
+  if (!kept && (stack.length > 0 || s[LIMIT] === '(') && body.length < 60 && closePos !== -1) {
+    const prefix = s.slice(0, runStart).trimEnd();
+    const suffix = s.slice(closePos + 1).trimStart();
+    const joiner = /^[.,;:!?]/.test(suffix) ? '' : ' ';
+    let cand = prefix ? `${prefix} (…)${joiner}${suffix}` : `(…)${joiner}${suffix}`;
+    cand = cand.replace(/[.!?。]+$/, '');
+    if (cand.length > MAX) {
+      const sp = cand.lastIndexOf(' ', MAX);
+      let ccut = sp > 40 ? sp : MAX;
+      ccut = adjustCut(cand, ccut);
+      cand = cand.slice(0, ccut).trimEnd();
+      let dd = 0; for (const c of cand) { if (c === '(') dd++; else if (c === ')') dd--; }
+      if (dd !== 0) cand = body;
+    }
+    if (/[\p{L}\p{N}]/u.test(suffix) && cand.length > body.length) body = cand;
+  }
+  if (body.length === 0) {
+    const sp = s.lastIndexOf(' ', LIMIT);
+    body = s.slice(0, sp > 0 ? sp : LIMIT).trimEnd().replace(/\(+$/, '').trimEnd();
+  }
+  if (s.startsWith(body) && /^[.!?。\s]*$/.test(s.slice(body.length))) return s;
+  return `${body}…`;
 }
 
 function main() {
@@ -651,7 +740,7 @@ function main() {
       ).filter((id) => id !== e.id);
 
       const firstSentence = e.cost.split(/(?<=[.!?。])\s+/)[0] || e.cost;
-      const costShort = firstSentence.length > 105 ? `${firstSentence.slice(0, 102)}…` : firstSentence;
+      const costShort = cutCostShort(firstSentence);
 
       const idxEntry = {
         id: e.id,
