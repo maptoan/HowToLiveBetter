@@ -21,10 +21,10 @@ Bản phát hành `vi-v1.2.0` của bản dịch tiếng Việt «Cẩm nang s�
 
 | Tệp | Dung lượng (byte) | SHA-256 |
 |---|---:|---|
-| `dist/HowToLiveBetter-vi.epub` | 2.444.926 | `9fbb60d95d0fda8340e7f88d1ce687110387682957a02a3b49c78b686cf2ed3b` |
-| `downloads/ebook-vi-hieu-dinh-hoan-thien.epub` | 2.444.925 | `bc4fe4d4bc5b8051860faa464ba4422546c038e1e003ba17f483d92e4228d57e` |
-| `downloads/ebook-vi-hieu-dinh-hoan-thien.md` | 3.813.650 | `a5877a48885eb5a6cc3c1b8584b80e2acb9781dc9e6a6fc349828e790ca29566` |
-| `downloads/ebook-vi-hieu-dinh-hoan-thien.docx` | 1.094.350 | `c69712a4f5a04537b4d187aaa084d44b362769363039e805765e962e8c79dfc1` |
+| `dist/HowToLiveBetter-vi.epub` | 2.444.924 | `079890cff0477e64bfff280640a958f6bba17058e980a9a910cc20b0208c310e` |
+| `downloads/ebook-vi-hieu-dinh-hoan-thien.epub` | 2.444.924 | `56d8ee5daf87c2733997f2fc26a7ca2e671a8cdb9503c4ff1a4fe9681b624566` |
+| `downloads/ebook-vi-hieu-dinh-hoan-thien.md` | 3.813.644 | `59d07299f9ed435193d24372e75c970ee0a12f9f2a88a35bdc56b7d69d9af760` |
+| `downloads/ebook-vi-hieu-dinh-hoan-thien.docx` | 1.094.347 | `c20d30a95588d9b7178ef87e03d647c75502b1a53c2ac5fd0bb89a57247f5e5e` |
 
 ## Giới hạn đã biết
 
@@ -34,4 +34,4 @@ Bản phát hành `vi-v1.2.0` của bản dịch tiếng Việt «Cẩm nang s�
 - Đây là ấn bản không chính thức, không phải bản dịch chính thức của tác giả hay nhà xuất bản.
 - Cổng độ trễ chỉ ghi số đo trên máy đã chạy, không tuyên bố đạt trên mọi môi trường.
 - PDF phía Trung chưa kiểm chứng cục bộ (máy thiếu pandoc/typst); kiểm chứng ở lần push/PR đầu trên CI.
-- Tag `vi-v1.2.0` cắt tại máy cục bộ ngày 02/12/2026; push và GitHub Release thực hiện khi tài khoản đẩy có quyền ghi và cài đặt GitHub Pages đã xác nhận.
+- Bản phát hành đăng tại kho `maptoan/HowToLiveBetter` (tag `vi-v1.2.0`, GitHub Release đính kèm EPUB); ứng dụng đọc sách tại <https://maptoan.github.io/HowToLiveBetter/>.

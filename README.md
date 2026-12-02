@@ -7,12 +7,12 @@
 **Bản dịch tiếng Việt của《高性价比人生指南》 (*HowToLiveBetter*)**
 Nguyên tác: **eternity4719** · Bản dịch: **nhóm HowToLiveBetter-vi**
 
-[![EPUB](https://img.shields.io/badge/EPUB-tải%20bản%20mới%20nhất-18794e?style=flat-square)](https://github.com/thuongtin/HowToLiveBetter/releases/latest/download/HowToLiveBetter-vi.epub)
+[![EPUB](https://img.shields.io/badge/EPUB-tải%20bản%20mới%20nhất-18794e?style=flat-square)](https://github.com/maptoan/HowToLiveBetter/releases/latest/download/HowToLiveBetter-vi.epub)
 [![Mục](https://img.shields.io/badge/mục-772%2F772-18794e?style=flat-square)](vi/manifest.json)
 [![EPUBCheck](https://img.shields.io/badge/EPUBCheck-0%20lỗi%20%2F%200%20cảnh%20báo-18794e?style=flat-square)](vi/qa/epubcheck.txt)
 [![Giấy phép](https://img.shields.io/badge/giấy%20phép-CC%20BY%204.0-565a5f?style=flat-square)](https://creativecommons.org/licenses/by/4.0/)
 
-**[Tải EPUB](https://github.com/thuongtin/HowToLiveBetter/releases/latest/download/HowToLiveBetter-vi.epub)** · [Trang phát hành](https://github.com/thuongtin/HowToLiveBetter/releases) · [Nguồn và cách dựng](vi/README.md) · [Báo cáo kiểm tra](vi/qa/report.md)
+**[Tải EPUB](https://github.com/maptoan/HowToLiveBetter/releases/latest/download/HowToLiveBetter-vi.epub)** · [Trang phát hành](https://github.com/maptoan/HowToLiveBetter/releases) · [Nguồn và cách dựng](vi/README.md) · [Báo cáo kiểm tra](vi/qa/report.md)
 
 </div>
 
@@ -43,13 +43,13 @@ Ba tầng quy đổi cộng lại là 429/772 mục đã quy đổi sang pháp l
 
 ## Tải và đọc
 
-- **Đọc trực tuyến & cài App (PWA)**: mở [index.html](index.html) trong kho này — hỗ trợ tìm kiếm tiếng Việt có dấu/không dấu, tự kiểm tra theo hoàn cảnh, checklist cá nhân và hỏi AI (BYOK). Bản GitHub Pages dự kiến tại <https://thuongtin.github.io/HowToLiveBetter/>, kích hoạt sau khi push và xác nhận cài đặt Pages; trang chưa được xác nhận đã bật.
+- **Đọc trực tuyến & cài App (PWA)**: mở [index.html](index.html) trong kho này — hỗ trợ tìm kiếm tiếng Việt có dấu/không dấu, tự kiểm tra theo hoàn cảnh, checklist cá nhân và hỏi AI (BYOK). Bản GitHub Pages dự kiến tại <https://maptoan.github.io/HowToLiveBetter/>, kích hoạt sau khi push và xác nhận cài đặt Pages; trang chưa được xác nhận đã bật.
 - **Tải trực tiếp trong kho** (bản hiệu đính 11/2026, sinh từ kho này ngày 01/12/2026):
   - **EPUB 3**: [ebook-vi-hieu-dinh-hoan-thien.epub](downloads/ebook-vi-hieu-dinh-hoan-thien.epub) (2.444.269 B, khoảng 2,4 MB — khuyến nghị cho máy đọc sách, Apple Books, điện thoại)
   - **Word DOCX**: [ebook-vi-hieu-dinh-hoan-thien.docx](downloads/ebook-vi-hieu-dinh-hoan-thien.docx) (1.093.692 B, khoảng 1,1 MB — thuận tiện đọc trên máy tính, in ấn)
   - **Markdown**: [ebook-vi-hieu-dinh-hoan-thien.md](downloads/ebook-vi-hieu-dinh-hoan-thien.md) (3.809.797 B, khoảng 3,8 MB — văn bản thuần đầy đủ thẻ máy đọc)
-- **Bản phát hành GitHub Releases**: [HowToLiveBetter-vi.epub](https://github.com/thuongtin/HowToLiveBetter/releases/latest/download/HowToLiveBetter-vi.epub) · bản phát hành hiện tại [v1.2.0](https://github.com/thuongtin/HowToLiveBetter/releases/tag/vi-v1.2.0) (02/12/2026).
-- **Trạng thái kho (02/12/2026)**: kho này là nguồn sự thật duy nhất cho sách, WebApp và hệ biên tập (đồng bộ 01/12/2026, commit `3290ddf`; cây app cũ đóng băng lưu trữ, `book/` là bản tham chiếu đóng băng, sửa tiếng Trung ở kho nguyên tác). Pha chuyển đổi giá tệ sang đồng hoàn tất 02/12/2026 (commit `4e8b68c`): giá hành động viết bằng đồng kèm tệ gốc trong ngoặc ở tỉ giá 4.000 đồng/tệ, số liệu sự kiện Trung Quốc giữ tệ. Bản v1.2.0 cắt ngày 02/12/2026. Việc còn chờ: push chờ cấp quyền ghi cho tài khoản `maptoan` và xác nhận cài đặt GitHub Pages; job PDF phía Trung kiểm chứng ở lần push đầu (máy cục bộ thiếu pandoc/typst).
+- **Bản phát hành GitHub Releases**: [HowToLiveBetter-vi.epub](https://github.com/maptoan/HowToLiveBetter/releases/latest/download/HowToLiveBetter-vi.epub) · bản phát hành hiện tại [v1.2.0](https://github.com/maptoan/HowToLiveBetter/releases/tag/vi-v1.2.0) (02/12/2026).
+- **Trạng thái kho (02/12/2026)**: kho này là nguồn sự thật duy nhất cho sách, WebApp và hệ biên tập (đồng bộ 01/12/2026, commit `3290ddf`; cây app cũ đóng băng lưu trữ, `book/` là bản tham chiếu đóng băng, sửa tiếng Trung ở kho nguyên tác). Pha chuyển đổi giá tệ sang đồng hoàn tất 02/12/2026 (commit `4e8b68c`): giá hành động viết bằng đồng kèm tệ gốc trong ngoặc ở tỉ giá 4.000 đồng/tệ, số liệu sự kiện Trung Quốc giữ tệ. Bản v1.2.0 cắt ngày 02/12/2026. Kho phát hành là `maptoan/HowToLiveBetter`; ứng dụng đọc sách phục vụ tại <https://maptoan.github.io/HowToLiveBetter/>. Job PDF phía Trung kiểm chứng trên CI của kho (máy cục bộ thiếu pandoc/typst).
 - **Bản tiếng Trung gốc**: [kho nguyên tác eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter); [README.zh.md](README.zh.md) trong kho này ghi trạng thái bản tham chiếu đóng băng.
 
 Thiết kế dùng chữ đen trên nền trắng, callout viền đen, không dùng chữ xám nhạt — để đọc rõ trên Boox màu và màn hình e-ink.

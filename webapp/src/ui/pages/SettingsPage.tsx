@@ -660,7 +660,7 @@ export const SettingsPage: React.FC = () => {
         <footer className="px-1 text-xs leading-relaxed" style={{ color: 'var(--text-muted)' }}>
           <div>
             <strong>Cẩm nang sống đáng giá</strong> · Bản dịch tiếng Việt (nguyên tác:{' '}
-            <code>eternity4719</code>, bản dịch: <code>thuongtin/HowToLiveBetter</code>).
+            <code>eternity4719</code>, bản dịch: <code>maptoan/HowToLiveBetter</code>).
           </div>
           <div className="mt-1">
             Dữ liệu: {corpus?.meta.totalEntries ?? 772} mục · {corpus?.meta.totalChapters ?? 34} chương ·{' '}

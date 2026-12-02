@@ -1,6 +1,6 @@
 ---
 name: life-decision-guide
-description: Dùng nội dung cuốn «Cẩm nang sống đáng giá» (bản tiếng Việt của《高性价比人生指南》, github.com/thuongtin/HowToLiveBetter) để trả lời các quyết định cụ thể trong đời sống: có nên làm không, có đáng không, chọn thế nào, gặp chuyện thì làm gì trước, được nhận khoản tiền nào, làm vậy có phạm luật không. Tra ra các mục liên quan trước rồi mới trả lời, xếp theo chi phí (tiền/thời gian/ý chí), mức lợi ích và mức chứng cứ A/B/C, mỗi ý đều ghi rõ lấy từ phần mấy, mục mấy. Từ khóa kích hoạt: có nên, có đáng không, có cần không, lời hay lỗ, chọn cái nào, giúp tôi quyết định, làm vậy có phạm luật không, được nhận gì, làm gì trước, đáng đồng tiền.
+description: Dùng nội dung cuốn «Cẩm nang sống đáng giá» (bản tiếng Việt của《高性价比人生指南》, github.com/maptoan/HowToLiveBetter) để trả lời các quyết định cụ thể trong đời sống: có nên làm không, có đáng không, chọn thế nào, gặp chuyện thì làm gì trước, được nhận khoản tiền nào, làm vậy có phạm luật không. Tra ra các mục liên quan trước rồi mới trả lời, xếp theo chi phí (tiền/thời gian/ý chí), mức lợi ích và mức chứng cứ A/B/C, mỗi ý đều ghi rõ lấy từ phần mấy, mục mấy. Từ khóa kích hoạt: có nên, có đáng không, có cần không, lời hay lỗ, chọn cái nào, giúp tôi quyết định, làm vậy có phạm luật không, được nhận gì, làm gì trước, đáng đồng tiền.
 ---
 
 # Quyết định trong đời sống: tra «Cẩm nang sống đáng giá» rồi mới trả lời
@@ -29,16 +29,16 @@ Nguyên tác viết cho người sống ở Trung Quốc đại lục. Bản ti�
 **Từ xa**: không có thì lấy về. Cách đỡ tốn công nhất là clone nông một lần, sau đó mọi lệnh bên dưới đều chạy được như thường:
 
 ```bash
-git clone --depth 1 https://github.com/thuongtin/HowToLiveBetter.git "${TMPDIR:-/tmp}/hltb"
+git clone --depth 1 https://github.com/maptoan/HowToLiveBetter.git "${TMPDIR:-/tmp}/hltb"
 ```
 
 Không dùng được git thì lấy từng tệp:
 
 ```bash
-curl -fsSL --compressed "https://raw.githubusercontent.com/thuongtin/HowToLiveBetter/main/vi/book/02-dung-chet-tu-tu.md"
+curl -fsSL --compressed "https://raw.githubusercontent.com/maptoan/HowToLiveBetter/main/vi/book/02-dung-chet-tu-tu.md"
 ```
 
-Riêng dữ liệu xếp hạng ở Bước 4 nằm trong `data/corpus-index.json`: tại chỗ là tệp đó ở thư mục gốc của kho (hoặc `webapp/public/data/corpus-index.json` sau khi chạy `build:corpus`); từ xa thì tải bằng curl như trên từ `https://raw.githubusercontent.com/thuongtin/HowToLiveBetter/main/data/corpus-index.json`.
+Riêng dữ liệu xếp hạng ở Bước 4 nằm trong `data/corpus-index.json`: tại chỗ là tệp đó ở thư mục gốc của kho (hoặc `webapp/public/data/corpus-index.json` sau khi chạy `build:corpus`); từ xa thì tải bằng curl như trên từ `https://raw.githubusercontent.com/maptoan/HowToLiveBetter/main/data/corpus-index.json`.
 
 Cả hai cách đều không được thì nghĩa là không lấy được nội dung sách. Nói thật với người hỏi, đừng thuật lại nội dung sách theo ấn tượng.
 

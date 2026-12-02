@@ -8,5 +8,5 @@ Bản gốc của quy tắc nằm ở `skills/life-decision-guide/SKILL.md` tron
 **Đọc `skills/life-decision-guide/SKILL.md` trước (tính từ thư mục gốc của kho), rồi làm theo đúng tệp đó.** Không đọc được tệp đó thì lấy về:
 
 ```bash
-curl -fsSL --compressed "https://raw.githubusercontent.com/thuongtin/HowToLiveBetter/main/skills/life-decision-guide/SKILL.md"
+curl -fsSL --compressed "https://raw.githubusercontent.com/maptoan/HowToLiveBetter/main/skills/life-decision-guide/SKILL.md"
 ```

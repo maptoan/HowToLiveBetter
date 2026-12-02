@@ -13,7 +13,7 @@ Mở Claude Code ngay trong kho này thì không cần cài: `.claude/skills/lif
 Muốn dùng ở bất kỳ thư mục nào thì chép vào thư mục skill cá nhân:
 
 ```bash
-mkdir -p ~/.claude/skills/life-decision-guide && curl -fsSL -o ~/.claude/skills/life-decision-guide/SKILL.md "https://raw.githubusercontent.com/thuongtin/HowToLiveBetter/main/skills/life-decision-guide/SKILL.md"
+mkdir -p ~/.claude/skills/life-decision-guide && curl -fsSL -o ~/.claude/skills/life-decision-guide/SKILL.md "https://raw.githubusercontent.com/maptoan/HowToLiveBetter/main/skills/life-decision-guide/SKILL.md"
 ```
 
 Sau đó cứ hỏi thẳng, ví dụ «mỗi ngày đi làm mất hai tiếng có đáng không» hay «bạn nhờ tôi đứng ra bảo lãnh, có nên ký không», skill sẽ tự kích hoạt. Cũng có thể nói rõ «trả lời bằng life-decision-guide».
@@ -25,7 +25,7 @@ Mở Codex ngay trong kho này thì không cần cài: tệp `AGENTS.md` ở th�
 Muốn dùng ở bất kỳ thư mục nào thì chép vào thư mục skill cá nhân của Codex là `~/.agents/skills`:
 
 ```bash
-mkdir -p ~/.agents/skills/life-decision-guide && curl -fsSL -o ~/.agents/skills/life-decision-guide/SKILL.md "https://raw.githubusercontent.com/thuongtin/HowToLiveBetter/main/skills/life-decision-guide/SKILL.md"
+mkdir -p ~/.agents/skills/life-decision-guide && curl -fsSL -o ~/.agents/skills/life-decision-guide/SKILL.md "https://raw.githubusercontent.com/maptoan/HowToLiveBetter/main/skills/life-decision-guide/SKILL.md"
 ```
 
 Sau đó cứ hỏi thẳng, skill sẽ tự kích hoạt theo phần mô tả. Cũng có thể gõ `$life-decision-guide` để gọi rõ. Lưu ý là `$` chứ không phải `/`: Codex bản mới mà gõ `/life-decision-guide` sẽ báo `Unrecognized command`. Không thấy skill thì khởi động lại Codex một lần.
@@ -37,7 +37,7 @@ Codex bản cũ chưa có skill, chỉ dùng được custom prompt: đặt tệ
 Có sẵn kho này trên máy thì đọc `vi/book/` tại chỗ (bản tiếng Trung gốc ở `book/`, đánh số giống hệt). Không có thì lấy về:
 
 ```bash
-git clone --depth 1 https://github.com/thuongtin/HowToLiveBetter.git "${TMPDIR:-/tmp}/hltb"
+git clone --depth 1 https://github.com/maptoan/HowToLiveBetter.git "${TMPDIR:-/tmp}/hltb"
 ```
 
 Clone nông một lần chỉ mất vài giây. Không có mạng thì nói thật là không lấy được, không trả lời thay cho nội dung sách.

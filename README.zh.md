@@ -1,4 +1,4 @@
-> Bản tiếng Việt: [README.md](README.md) · [EPUB](https://github.com/thuongtin/HowToLiveBetter/releases/latest/download/HowToLiveBetter-vi.epub)
+> Bản tiếng Việt: [README.md](README.md) · [EPUB](https://github.com/maptoan/HowToLiveBetter/releases/latest/download/HowToLiveBetter-vi.epub)
 
 <div align="center">
 
@@ -13,7 +13,7 @@
 
 书里的内容可能过时，也可能有错。不少政策各地执行不一样。真去办事、看病、打官司时，以当地部门、医生和律师的说法为准。发现写错了，欢迎[提 issue](https://github.com/eternity4719/HowToLiveBetter/issues)。
 
-**电子书平台上的官方版本由果麦文化独家出品**，2026 年 10 月上架，其他版本都不是官方的。上游仓库的网页版、EPUB、PDF 照旧免费，更新也最快。本仓库（thuongtin/HowToLiveBetter）根目录是越南语版 web app；中文在线检索页、生活自查页在上游仓库 eternity4719/HowToLiveBetter。
+**电子书平台上的官方版本由果麦文化独家出品**，2026 年 10 月上架，其他版本都不是官方的。上游仓库的网页版、EPUB、PDF 照旧免费，更新也最快。本仓库（maptoan/HowToLiveBetter）根目录是越南语版 web app；中文在线检索页、生活自查页在上游仓库 eternity4719/HowToLiveBetter。
 
 [![在线检索](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E6%A3%80%E7%B4%A2-%E7%82%B9%E8%BF%99%E9%87%8C%E6%89%93%E5%BC%80-3451b2?style=flat-square)](https://eternity4719.github.io/HowToLiveBetter/)
 [![条目](https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-772%20%E6%9D%A1-18794e?style=flat-square)](#目录)

@@ -1,6 +1,6 @@
 # Báo cáo kiểm tra bản tiếng Việt
 
-- Thời điểm: 2026-12-02T12:36:40.626Z
+- Thời điểm: 2026-12-02T15:40:53.342Z
 - Nguồn: `d2de3fc8da8c109f082b3551d4d26e0fbb01641d`
 - Chương đủ mục: 34/34
 - Mục đã dịch lại và gộp: 772/772 (100.0%); hiện có 772 mục trong sách

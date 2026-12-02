@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thuongtin.github.io/HowToLiveBetter/sitemap.xml
+Sitemap: https://maptoan.github.io/HowToLiveBetter/sitemap.xml

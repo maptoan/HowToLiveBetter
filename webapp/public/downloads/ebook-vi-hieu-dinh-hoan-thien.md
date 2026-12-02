@@ -20,7 +20,7 @@ Bản tiếng Việt giữ nguyên phương pháp định lượng đó, đồng
 
 ## Về chất lượng bản dịch
 
-Đây là một cuốn sách dài, có gần 800 mục và hàng nghìn con số. Bản dịch được thực hiện có sự hỗ trợ của công cụ AI, sau đó được kiểm tra tự động theo từng mục: đối chiếu số liệu, liên kết, cấu trúc và độ đầy đủ với nguyên bản tiếng Trung. Những chỗ lệch số, thiếu câu hoặc thiếu dẫn chứng đều bị đánh dấu và sửa lại. Dù vậy, sai sót vẫn có thể còn. Nếu bạn phát hiện một con số bị dịch sai, một câu bị hiểu nhầm hoặc một chỗ tối nghĩa, xin gửi về kho mã nguồn của bản tiếng Việt: <https://github.com/thuongtin/HowToLiveBetter>. Một cuốn sách như thế này chỉ tốt lên khi người đọc chỉ ra chỗ sai.
+Đây là một cuốn sách dài, có gần 800 mục và hàng nghìn con số. Bản dịch được thực hiện có sự hỗ trợ của công cụ AI, sau đó được kiểm tra tự động theo từng mục: đối chiếu số liệu, liên kết, cấu trúc và độ đầy đủ với nguyên bản tiếng Trung. Những chỗ lệch số, thiếu câu hoặc thiếu dẫn chứng đều bị đánh dấu và sửa lại. Dù vậy, sai sót vẫn có thể còn. Nếu bạn phát hiện một con số bị dịch sai, một câu bị hiểu nhầm hoặc một chỗ tối nghĩa, xin gửi về kho mã nguồn của bản tiếng Việt: <https://github.com/maptoan/HowToLiveBetter>. Một cuốn sách như thế này chỉ tốt lên khi người đọc chỉ ra chỗ sai.
 
 ## Một lời nhắc
 
@@ -158,7 +158,7 @@ Giá đã đổi là giá thị trường Trung Quốc biểu diễn bằng đ�
 Nguyên tác: 《高性价比人生指南》 của **eternity4719**.
 Kho mã nguồn nguyên tác: <https://github.com/eternity4719/HowToLiveBetter>
 
-Bản tiếng Việt: **Cẩm nang sống đáng giá — bản dịch tiếng Việt**. Kho mã nguồn, bản phát hành và nơi gửi báo lỗi: <https://github.com/thuongtin/HowToLiveBetter>
+Bản tiếng Việt: **Cẩm nang sống đáng giá — bản dịch tiếng Việt**. Kho mã nguồn, bản phát hành và nơi gửi báo lỗi: <https://github.com/maptoan/HowToLiveBetter>
 
 Bản dịch tiếng Việt kế thừa bản dịch cộng đồng của **chuanman2707** (CC BY 4.0), được đối chiếu lại với nguyên bản tiếng Trung, dịch bổ sung các mục mới, hiệu đính và thiết kế cho ấn bản này bởi **nhóm HowToLiveBetter-vi**.
 
@@ -171,7 +171,7 @@ Bản dịch tiếng Việt kế thừa bản dịch cộng đồng của **chua
 
 Khi trích dẫn hoặc phát hành lại, xin ghi:
 
-> «Cẩm nang sống đáng giá», nguyên tác của eternity4719, bản dịch tiếng Việt của nhóm HowToLiveBetter-vi (dựa trên bản dịch cộng đồng của chuanman2707), giấy phép CC BY 4.0. Nguồn nguyên tác: https://github.com/eternity4719/HowToLiveBetter. Bản tiếng Việt: https://github.com/thuongtin/HowToLiveBetter
+> «Cẩm nang sống đáng giá», nguyên tác của eternity4719, bản dịch tiếng Việt của nhóm HowToLiveBetter-vi (dựa trên bản dịch cộng đồng của chuanman2707), giấy phép CC BY 4.0. Nguồn nguyên tác: https://github.com/eternity4719/HowToLiveBetter. Bản tiếng Việt: https://github.com/maptoan/HowToLiveBetter
 
 Nếu bạn sửa nội dung, hãy ghi rõ là đã sửa. Giấy phép CC BY 4.0 cho phép sao chép, phân phối, sửa đổi và sử dụng thương mại, miễn là ghi công và giữ giấy phép cho phần được phép.
 
