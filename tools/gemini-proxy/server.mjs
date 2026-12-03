@@ -30,6 +30,7 @@ const ALLOWED_MODELS = new Set([
 ]);
 
 const ALLOWED_ORIGINS = new Set([
+  'https://camnangsong.toanm.ap.vn',
   'https://camnang.toanm.ap.vn',
   'https://maptoan.github.io',
   'http://localhost:5173',
