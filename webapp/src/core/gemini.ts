@@ -14,7 +14,7 @@ export const DEFAULT_GEMINI_MODEL = 'gemini-3.5-flash-lite';
 export const GEMMA_MODEL_ID = 'gemma-4-31b-it';
 
 /** Chuỗi dự phòng khi model đã chọn lỗi/hết quota: thử lần lượt theo thứ tự này. */
-export const GEMINI_FALLBACK_MODELS = ['gemini-4-hydrogen', 'gemini-3.1-flash-lite'] as const;
+export const GEMINI_FALLBACK_MODELS = ['gemini-3.1-flash-lite', 'gemini-4-hydrogen'] as const;
 
 /**
  * Đuôi chuỗi riêng cho đường proxy (khóa chung của ấn bản): Gemma 4 31B đứng cuối.
@@ -25,8 +25,8 @@ export const GEMINI_PROXY_TAIL_MODELS = [GEMMA_MODEL_ID] as const;
 
 export const GEMINI_PRESET_MODELS = [
   { id: 'gemini-3.5-flash-lite', label: 'Gemini 3.5 Flash-Lite (Mặc định · Nhanh & tiết kiệm)' },
-  { id: 'gemini-4-hydrogen', label: 'Gemini 4 Hydrogen (Dự phòng 1)' },
-  { id: 'gemini-3.1-flash-lite', label: 'Gemini 3.1 Flash-Lite (Dự phòng 2)' },
+  { id: 'gemini-3.1-flash-lite', label: 'Gemini 3.1 Flash-Lite (Dự phòng 1)' },
+  { id: 'gemini-4-hydrogen', label: 'Gemini 4 Hydrogen (Dự phòng 2)' },
   { id: 'gemini-4-argon', label: 'Gemini 4 Argon (Suy luận sâu nhất)' },
   { id: 'gemini-4-carbon', label: 'Gemini 4 Carbon (Suy luận sâu)' },
   { id: 'gemini-4-neon', label: 'Gemini 4 Neon' },
@@ -44,7 +44,7 @@ export function normalizeGeminiModel(model: string): string {
 /**
  * Chuỗi thử gọi: model đã chọn trước, rồi các model dự phòng (bỏ trùng).
  * Đường proxy thêm Gemma ở cuối chuỗi; đường khóa riêng không tự thêm Gemma.
- * Người đọc chọn tay Gemma thì chuỗi là [Gemma, Hydrogen, 3.1 Flash-Lite] ở cả hai đường.
+ * Người đọc chọn tay Gemma thì chuỗi là [Gemma, 3.1 Flash-Lite, Hydrogen] ở cả hai đường.
  */
 export function buildGeminiModelChain(selected: string, viaProxy = false): string[] {
   const chain: string[] = [];
@@ -513,7 +513,7 @@ async function streamGeminiAttempt(
  * Stream answer from Gemini REST API using SSE line-buffered parser and x-goog-api-key header.
  * Sliding window keeps max 3 recent turns (6 messages) with pure Q&A text (never resending old RAG contexts).
  * Nếu model đã chọn lỗi trước khi nhận được chữ nào (404/429/5xx/mạng), tự chuyển sang
- * chuỗi dự phòng: gemini-4-hydrogen rồi gemini-3.1-flash-lite; đường proxy thêm
+ * chuỗi dự phòng: gemini-3.1-flash-lite rồi gemini-4-hydrogen; đường proxy thêm
  * gemma-4-31b-it ở cuối chuỗi.
  */
 export async function streamGeminiAnswer(opts: StreamGeminiOptions): Promise<{

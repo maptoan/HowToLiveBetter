@@ -423,8 +423,8 @@ export const SettingsPage: React.FC = () => {
               <option value="__custom__">Model tùy chỉnh ({prefs.geminiModel})</option>
             </select>
             <p className="text-xs leading-relaxed" style={{ color: 'var(--text-muted)' }}>
-              Nếu model đã chọn lỗi hoặc hết quota, ứng dụng tự chuyển sang Gemini 4 Hydrogen,
-              rồi Gemini 3.1 Flash-Lite. Khi dùng khóa mặc định của ấn bản, cuối chuỗi còn có
+              Nếu model đã chọn lỗi hoặc hết quota, ứng dụng tự chuyển sang Gemini 3.1 Flash-Lite,
+              rồi Gemini 4 Hydrogen. Khi dùng khóa mặc định của ấn bản, cuối chuỗi còn có
               Gemma 4 31B (chậm hơn nhưng quota ngày cao) để giữ tính năng AI hoạt động.
             </p>
 

@@ -253,9 +253,9 @@ async function run() {
   const byokChain = buildGeminiModelChain('gemini-3.5-flash-lite', false);
   const gemmaChain = buildGeminiModelChain('gemma-4-31b-it', false);
   assert(
-    proxyChain.join(',') === 'gemini-3.5-flash-lite,gemini-4-hydrogen,gemini-3.1-flash-lite,gemma-4-31b-it' &&
-      byokChain.join(',') === 'gemini-3.5-flash-lite,gemini-4-hydrogen,gemini-3.1-flash-lite' &&
-      gemmaChain.join(',') === 'gemma-4-31b-it,gemini-4-hydrogen,gemini-3.1-flash-lite',
+    proxyChain.join(',') === 'gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-4-hydrogen,gemma-4-31b-it' &&
+      byokChain.join(',') === 'gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-4-hydrogen' &&
+      gemmaChain.join(',') === 'gemma-4-31b-it,gemini-3.1-flash-lite,gemini-4-hydrogen',
     `buildGeminiModelChain() puts Gemma at proxy tail only, manual Gemma first without duplicates`
   );
 
