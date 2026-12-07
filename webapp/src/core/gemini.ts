@@ -386,7 +386,83 @@ function generationConfigForModel(mdl: string): Record<string, unknown> {
     // tránh câu trả lời rỗng do chạm trần trước khi viết được chữ nào.
     return { temperature: 0.2, maxOutputTokens: 8192, thinkingConfig: { thinkingLevel: 'minimal' } };
   }
-  return { temperature: 0.2, maxOutputTokens: 2048 };
+  // Trần 2048 từng làm câu trả lời dài bị cắt giữa chữ (token suy luận của họ
+  // Gemini cũng ăn vào trần đầu ra, cộng câu trả lời cấu trúc dài): nâng lên 8192.
+  return { temperature: 0.2, maxOutputTokens: 8192 };
+}
+
+const CONTENT_FILTER_FINISH_REASONS = new Set([
+  'SAFETY',
+  'RECITATION',
+  'BLOCKLIST',
+  'PROHIBITED_CONTENT',
+  'SPII',
+  'LANGUAGE',
+]);
+
+/**
+ * Đánh giá điểm kết thúc luồng theo danh sách trắng: chỉ STOP kèm chữ nhìn
+ * thấy được mới là kết thúc sạch. Luồng cụt (không finishReason), chạm trần
+ * token, bị bộ lọc nội dung chặn giữa chừng, hoặc finishReason lạ đều thành
+ * lỗi rõ ràng — tránh trình bày câu trả lời bị cắt như thể đã hoàn chỉnh.
+ * Riêng ca bị chặn an toàn mà chưa có chữ nào thì trả null để nơi gọi thay
+ * bằng thông báo an toàn riêng.
+ */
+export function streamEndError(
+  fullText: string,
+  finishReason: string | undefined,
+  safetyBlocked: boolean
+): string | null {
+  const hasText = !!fullText.trim();
+  if (safetyBlocked || (finishReason && CONTENT_FILTER_FINISH_REASONS.has(finishReason))) {
+    if (hasText) {
+      return 'Câu trả lời bị bộ lọc an toàn của Google chặn giữa chừng. Bạn hãy xem các mục sách đã tra cứu ở bên dưới.';
+    }
+    // Rỗng do chặn an toàn (SAFETY/promptFeedback): nơi gọi thay bằng thông báo
+    // an toàn riêng. Rỗng do bộ lọc nội dung khác (RECITATION, BLOCKLIST...):
+    // không có thông báo riêng nên phải thành lỗi rõ ràng.
+    return safetyBlocked
+      ? null
+      : 'Câu trả lời bị bộ lọc nội dung của Google chặn. Bạn hãy xem các mục sách đã tra cứu ở bên dưới.';
+  }
+  if (finishReason === 'MAX_TOKENS') {
+    return hasText
+      ? 'Câu trả lời bị cắt vì chạm giới hạn độ dài của model. Bạn hãy hỏi lại, hoặc hỏi hẹp hơn.'
+      : 'Model chạm trần token trước khi viết được nội dung.';
+  }
+  if (finishReason === 'STOP') {
+    return hasText ? null : 'Model không trả về nội dung.';
+  }
+  return hasText
+    ? 'Luồng trả lời bị ngắt giữa chừng. Bạn hãy hỏi lại.'
+    : 'Model không trả về nội dung.';
+}
+
+/** Phân tích một sự kiện SSE của Gemini: chữ mới, finishReason, cờ chặn an toàn. */
+export function parseGeminiSseEvent(evt: string): {
+  addedText: string;
+  finishReason?: string;
+  safetyBlocked: boolean;
+} {
+  const dataLines = evt
+    .split(/\r?\n/)
+    .filter((l) => l.startsWith('data:'))
+    .map((l) => l.slice(5).trim());
+  if (!dataLines.length) return { addedText: '', safetyBlocked: false };
+  const jsonStr = dataLines.join('\n');
+  if (jsonStr === '[DONE]') return { addedText: '', safetyBlocked: false };
+  try {
+    const parsed = JSON.parse(jsonStr);
+    const cand = parsed.candidates?.[0];
+    const finishReason: string | undefined = cand?.finishReason || undefined;
+    return {
+      addedText: extractTextFromParts(cand?.content?.parts),
+      finishReason,
+      safetyBlocked: !!parsed.promptFeedback?.blockReason || finishReason === 'SAFETY',
+    };
+  } catch {
+    return { addedText: '', safetyBlocked: false };
+  }
 }
 
 /** Model họ Gemini quá 15 giây chưa có chữ đầu tiên thì bỏ mắt xích, chuyển dự phòng. Gemma được miễn vì nó vốn chậm. */
@@ -447,6 +523,17 @@ async function streamGeminiAttempt(
     let finishReason: string | undefined;
     let safetyBlocked = false;
 
+    const handleEvent = (evt: string) => {
+      const parsedEvt = parseGeminiSseEvent(evt);
+      if (parsedEvt.safetyBlocked) safetyBlocked = true;
+      if (parsedEvt.finishReason) finishReason = parsedEvt.finishReason;
+      if (parsedEvt.addedText) {
+        if (ttftTimer) clearTimeout(ttftTimer);
+        fullText += parsedEvt.addedText;
+        opts.onChunk(fullText);
+      }
+    };
+
     while (true) {
       const { done, value } = await reader.read();
       if (done) break;
@@ -455,52 +542,30 @@ async function streamGeminiAttempt(
       const events = buffer.split(/\r?\n\r?\n/);
       buffer = events.pop() || '';
 
-      for (const evt of events) {
-        const dataLines = evt
-          .split(/\r?\n/)
-          .filter((l) => l.startsWith('data:'))
-          .map((l) => l.slice(5).trim());
-        if (!dataLines.length) continue;
-        const jsonStr = dataLines.join('\n');
-        if (jsonStr === '[DONE]') continue;
-
-        try {
-          const parsed = JSON.parse(jsonStr);
-          if (parsed.promptFeedback?.blockReason) {
-            safetyBlocked = true;
-          }
-          const cand = parsed.candidates?.[0];
-          if (cand?.finishReason) {
-            finishReason = cand.finishReason;
-            if (cand.finishReason === 'SAFETY') safetyBlocked = true;
-          }
-          const added = extractTextFromParts(cand?.content?.parts);
-          if (added) {
-            if (ttftTimer) clearTimeout(ttftTimer);
-            fullText += added;
-            opts.onChunk(fullText);
-          }
-        } catch {
-          // Ignore partial non-JSON lines
-        }
-      }
+      for (const evt of events) handleEvent(evt);
     }
+    // Sự kiện cuối có thể không kèm dòng trống kết thúc: xử lý nốt phần còn lại
+    // trong bộ đệm để không mất chữ cuối và finishReason.
+    buffer += decoder.decode();
+    if (buffer.trim()) handleEvent(buffer);
 
-    // Luồng kết thúc mà không có chữ nào (chạm trần token, hoặc stream cụt):
-    // coi như lỗi của mắt xích này để chuỗi chuyển sang model dự phòng.
-    if (!fullText.trim() && !safetyBlocked) {
-      throw new GeminiHttpError(
-        503,
-        finishReason === 'MAX_TOKENS'
-          ? 'Model chạm trần token trước khi viết được nội dung.'
-          : 'Model không trả về nội dung.'
-      );
+    // Luồng cụt (không finishReason) hoặc chạm trần token: coi như lỗi của mắt
+    // xích này. Chưa có chữ thì chuỗi chuyển sang model dự phòng; đã có chữ dở
+    // thì lỗi được báo rõ thay vì trình bày phần bị cắt như câu trả lời hoàn chỉnh.
+    const endError = streamEndError(fullText, finishReason, safetyBlocked);
+    if (endError) {
+      throw new GeminiHttpError(503, endError);
     }
 
     return { text: fullText, finishReason, safetyBlocked };
   } catch (err) {
     if (ttftTimedOut && !opts.signal?.aborted) {
       throw new GeminiHttpError(503, `Model ${mdl} quá 15 giây chưa phản hồi.`);
+    }
+    // Lỗi mạng của trình duyệt (fetch/read bị ngắt, proxy hủy kết nối khi luồng
+    // upstream đứt): đổi thành lỗi 503 tiếng Việt để chuỗi dự phòng xử lý thống nhất.
+    if (err instanceof TypeError && !opts.signal?.aborted) {
+      throw new GeminiHttpError(503, 'Kết nối tới máy chủ Gemini bị ngắt giữa chừng. Bạn hãy hỏi lại.');
     }
     throw err;
   } finally {

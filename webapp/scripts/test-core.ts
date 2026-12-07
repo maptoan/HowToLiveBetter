@@ -9,7 +9,7 @@ import {
   SELFCHECK_QUESTIONS,
 } from '../src/core/selfcheck';
 import { DEFAULT_PROFILE, deriveNhomTags, matchesNhom } from '../src/core/profile';
-import { buildGeminiModelChain, extractTextFromParts, validateCitations } from '../src/core/gemini';
+import { buildGeminiModelChain, extractTextFromParts, parseGeminiSseEvent, streamEndError, validateCitations } from '../src/core/gemini';
 import { sanitizeUrl } from '../src/core/sanitize';
 import {
   createMemoryStorageAdapter,
@@ -266,6 +266,39 @@ async function run() {
       extractTextFromParts(undefined) === '' &&
       extractTextFromParts([{ thought: true, text: 'chỉ suy luận' }]) === '',
     `extractTextFromParts() filters thought parts out of streamed answers`
+  );
+
+  // 5c2. Luồng cụt/chạm trần token phải thành lỗi rõ ràng, không lặng lẽ coi như xong.
+  assert(
+    streamEndError('Câu trả lời đầy đủ.', 'STOP', false) === null &&
+      streamEndError('', 'STOP', false) !== null &&
+      streamEndError('Đoạn bị cắt giữa ch', 'MAX_TOKENS', false) !== null &&
+      streamEndError('', 'MAX_TOKENS', false) !== null &&
+      streamEndError('Đoạn bị ngắt', undefined, false) !== null &&
+      streamEndError('', undefined, false) !== null &&
+      streamEndError('Đoạn bị chặn dở', 'SAFETY', true) !== null &&
+      streamEndError('', 'SAFETY', true) === null &&
+      streamEndError('Đoạn bị chặn dở', undefined, true) !== null &&
+      streamEndError('', undefined, true) === null &&
+      streamEndError('Đoạn dở', 'RECITATION', false) !== null &&
+      streamEndError('', 'RECITATION', false) !== null &&
+      streamEndError('', 'BLOCKLIST', false) !== null &&
+      streamEndError('Đoạn dở', 'OTHER', false) !== null &&
+      streamEndError('', 'FINISH_REASON_UNSPECIFIED', false) !== null,
+    `streamEndError() whitelist: only STOP with text is clean, truncations/filters/odd reasons error`
+  );
+
+  // 5c3. Phân tích sự kiện SSE: sự kiện cuối không dòng trống vẫn lấy được chữ + finishReason; JSON cụt bị bỏ qua an toàn.
+  const lastEvt = parseGeminiSseEvent('data: {"candidates":[{"finishReason":"MAX_TOKENS","content":{"parts":[{"text":"chữ cuối"}]}}]}');
+  const truncEvt = parseGeminiSseEvent('data: {"candidates":[{"content":{"parts":[{"text":"cụt');
+  const blockEvt = parseGeminiSseEvent('data: {"promptFeedback":{"blockReason":"SAFETY"}}');
+  assert(
+    lastEvt.addedText === 'chữ cuối' &&
+      lastEvt.finishReason === 'MAX_TOKENS' &&
+      truncEvt.addedText === '' &&
+      truncEvt.finishReason === undefined &&
+      blockEvt.safetyBlocked === true,
+    `parseGeminiSseEvent() handles final event without trailing blank line, truncated JSON, promptFeedback`
   );
 
   // 5d. Hậu kiểm mức chứng cứ: ghi sai hạng so với sách phải bị bắt, ghi đúng thì sạch.
