@@ -9,7 +9,7 @@ import {
   SELFCHECK_QUESTIONS,
 } from '../src/core/selfcheck';
 import { DEFAULT_PROFILE, deriveNhomTags, matchesNhom } from '../src/core/profile';
-import { buildGeminiModelChain, extractCitedEntryIds, extractTextFromParts, parseGeminiSseEvent, streamEndError, validateCitations } from '../src/core/gemini';
+import { buildGeminiModelChain, extractCitedEntryIds, extractTextFromParts, looksTruncatedAnswer, parseGeminiSseEvent, streamEndError, validateCitations } from '../src/core/gemini';
 import { sanitizeUrl } from '../src/core/sanitize';
 import {
   createMemoryStorageAdapter,
@@ -294,6 +294,26 @@ async function run() {
       extractCitedEntryIds('Ý này đúng [[Phần 5, Mục 41]].').join() === '5-41' &&
       extractCitedEntryIds('Theo Phần 5, Mục 41 thì nên làm.').join() === '5-41',
     `extractCitedEntryIds() ignores truncated [[...]] citations, keeps complete and bare ones`
+  );
+
+  // 5c2c. STOP sớm với cấu trúc dở dang phải bị coi là bị cắt để thử lại.
+  assert(
+    looksTruncatedAnswer('Kết luận: nên mua [[P5-M40]].\nLàm mấy việc này trước (Nhóm loại lợi ích: Tiền bạc):') === true &&
+      looksTruncatedAnswer('Hành động: hủy hợp đồng [[Phần 5, Mục 4') === true &&
+      looksTruncatedAnswer('Kết luận một câu: nên mua.\n\n**Điểm xem lại**') === true &&
+      looksTruncatedAnswer('Kết luận: nên mua [[P5-M40]].\nLàm mấy việc này trước:\nHành động: mua định kỳ. Mức chứng cứ: C.') === false &&
+      looksTruncatedAnswer('Sách không viết mục nào khớp với câu hỏi này.') === false &&
+      looksTruncatedAnswer('Nội dung đầy đủ ở đây.\n\n**Tóm lại: đáng làm.**') === false &&
+      looksTruncatedAnswer('**Mức chứng cứ** là C và **đáng làm**') === false &&
+      looksTruncatedAnswer('Kết luận đúng [[Phần 5, Mục 40]]') === false &&
+      looksTruncatedAnswer('Kết luận đúng [[DOC:viec-can-lam#s1]]') === false &&
+      looksTruncatedAnswer('Làm mấy việc này trước:\n1. Kiểm tra người phụ thuộc.\n2. Mua định kỳ.') === false &&
+      looksTruncatedAnswer('Làm mấy việc này trước:\nhành động: kiểm tra trước.') === false &&
+      looksTruncatedAnswer('Làm mấy việc này trước:\nSách không viết hành động cụ thể cho tình huống này.') === false &&
+      looksTruncatedAnswer('Hành động đầu tiên là kiểm tra thu nhập.\nLàm mấy việc này trước:\nCần cân nhắc kỹ trước khi quyết định.') === true &&
+      looksTruncatedAnswer('Nội dung đầy đủ ở đây.\n\n**Đáng làm [[P5-M40]]**') === false &&
+      streamEndError('Kết luận: nên mua.\nLàm mấy việc này trước:', 'STOP', false)?.truncated === true,
+    `looksTruncatedAnswer() catches early-STOP structural truncations, passes complete answers`
   );
 
   // 5c3. Phân tích sự kiện SSE: sự kiện cuối không dòng trống vẫn lấy được chữ + finishReason; JSON cụt bị bỏ qua an toàn.

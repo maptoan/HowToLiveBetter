@@ -396,6 +396,35 @@ function generationConfigForModel(mdl: string): Record<string, unknown> {
   return { temperature: 0.2, maxOutputTokens: 8192 };
 }
 
+/**
+ * Nhận diện câu trả lời dở dang theo cấu trúc của ứng dụng: kết thúc bằng dấu
+ * hai chấm hứa hẹn phần tiếp, trích dẫn [[...]] chưa đóng, dòng cuối chỉ là
+ * tiêu đề, hoặc có mục "Làm mấy việc này trước" mà không có hành động nào.
+ */
+export function looksTruncatedAnswer(text: string): boolean {
+  const trimmed = text.trim();
+  if (!trimmed) return false;
+  if (/[:：]$/.test(trimmed)) return true;
+  if (/\[\[[^\]]*$/.test(trimmed)) return true;
+  const lastLine = trimmed.split(/\r?\n/).pop()?.trim() || '';
+  // Dòng cuối chỉ là tiêu đề: tiêu đề markdown, hoặc một đoạn in đậm duy nhất
+  // không chứa dấu kết câu (dòng in đậm trọn câu như "**Tóm lại: đáng làm.**"
+  // là câu kết hợp lệ, không phải tiêu đề dở).
+  if (/^#{1,4}\s+.+$/.test(lastLine)) return true;
+  if (/^\*\*[^*]*[^\s.!?…\]]\*\*$/.test(lastLine)) return true;
+  // Có mục "Làm mấy việc này trước" mà không có hành động nào phía sau: chỉ coi
+  // là dở dang khi cũng không có mục liệt kê và không có lời thừa nhận sách
+  // không viết (ca trung thực khi sách không nêu hành động phù hợp).
+  const actionsHeadingIdx = trimmed.search(/Làm mấy việc này trước/);
+  const afterHeading = actionsHeadingIdx >= 0 ? trimmed.slice(actionsHeadingIdx) : '';
+  if (actionsHeadingIdx >= 0 && !/hành động/i.test(afterHeading)) {
+    const hasListItems = /^\s*(?:[-*•]|\d+[.)])\s+\S/m.test(afterHeading);
+    const admitsNoCoverage = /Sách không viết|không viết mục/i.test(trimmed);
+    if (!hasListItems && !admitsNoCoverage) return true;
+  }
+  return false;
+}
+
 const CONTENT_FILTER_FINISH_REASONS = new Set([
   'SAFETY',
   'RECITATION',
@@ -445,7 +474,14 @@ export function streamEndError(
     };
   }
   if (finishReason === 'STOP') {
-    return hasText ? null : { message: 'Model không trả về nội dung.', truncated: true };
+    if (!hasText) return { message: 'Model không trả về nội dung.', truncated: true };
+    // Model đôi khi dừng sớm với STOP ngay sau một tiêu đề (quan sát thực tế
+    // 07/12/2026: luồng hoàn thành trong ~1 giây với câu trả lời cụt): coi các
+    // dấu hiệu cấu trúc dở dang là bị cắt để thử lại thay vì trình bày như xong.
+    if (looksTruncatedAnswer(fullText)) {
+      return { message: 'Luồng trả lời bị ngắt giữa chừng. Bạn hãy hỏi lại.', truncated: true };
+    }
+    return null;
   }
   return {
     message: hasText
@@ -630,10 +666,10 @@ export async function streamGeminiAnswer(opts: StreamGeminiOptions): Promise<{
   const contents = [...recentHistory, { role: 'user', parts: [{ text: currentTurnText }] }];
 
   let lastError: unknown = null;
-  // Luồng upstream đôi khi kết thúc cụt không lý do (không finishReason): thử lại
-  // tối đa 2 lượt nữa cho cả câu hỏi, kể cả khi đã nhận một phần chữ — lượt mới
-  // viết lại từ đầu và thay thế phần dở trên giao diện.
-  let truncationRetriesLeft = 2;
+  // Luồng upstream đôi khi kết thúc cụt không lý do (không finishReason, hoặc
+  // STOP ngay sau tiêu đề): thử lại tối đa 3 lượt nữa cho cả câu hỏi, kể cả khi
+  // đã nhận một phần chữ — lượt mới viết lại từ đầu và thay thế phần dở.
+  let truncationRetriesLeft = 3;
   for (let i = 0; i < chain.length; i++) {
     const mdl = chain[i];
     let receivedText = false;
@@ -656,8 +692,10 @@ export async function streamGeminiAnswer(opts: StreamGeminiOptions): Promise<{
         i--; // thử lại chính model này một lượt mới
         continue;
       }
-      // Đã nhận được một phần câu trả lời thì không khởi động lại bằng model khác.
-      if (receivedText) throw err;
+      // Đã nhận được một phần câu trả lời thì không khởi động lại bằng model khác,
+      // trừ ca luồng bị cắt đã hết lượt thử lại: dừng sớm là hành vi riêng của
+      // từng model nên model dự phòng vẫn có cơ hội cứu câu trả lời.
+      if (receivedText && !isTruncated) throw err;
       if (!isRetryableGeminiError(err) || i === chain.length - 1) break;
     }
   }
