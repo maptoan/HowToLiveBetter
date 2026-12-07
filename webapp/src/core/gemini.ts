@@ -104,7 +104,9 @@ export interface CitationValidationResult {
   hasVnLawAlertCited: boolean;
 }
 
-const CITATION_RE = /\[\[(?:P(\d{1,2})-M(\d{1,3})|(?:Phần|Chương)\s*(\d{1,2})\s*,?\s*Mục\s*(\d{1,3}))\]\]|(?:Phần|Chương)\s+(\d{1,2})\s*,?\s*Mục\s+(\d{1,3})\b/gi;
+// Nhánh trích dẫn trần (không [[ ]]) không được khớp phần đầu của một trích dẫn
+// [[...]] bị cắt cụt (ví dụ "[[Phần 5, Mục 4" dở dang thành Mục 4).
+const CITATION_RE = /\[\[(?:P(\d{1,2})-M(\d{1,3})|(?:Phần|Chương)\s*(\d{1,2})\s*,?\s*Mục\s*(\d{1,3}))\]\]|(?<!\[\[)(?:Phần|Chương)\s+(\d{1,2})\s*,?\s*Mục\s+(\d{1,3})\b/gi;
 
 export function extractCitedEntryIds(text: string): string[] {
   const ids = new Set<string>();
@@ -335,10 +337,13 @@ interface StreamAttemptResult {
 class GeminiHttpError extends Error {
   status: number;
   proxyCode?: string;
-  constructor(status: number, message: string, proxyCode?: string) {
+  /** Luồng bị cắt giữa chừng (cụt/chạm trần/ngắt kết nối): đáng thử lại một lượt mới. */
+  truncated?: boolean;
+  constructor(status: number, message: string, proxyCode?: string, truncated?: boolean) {
     super(message);
     this.status = status;
     this.proxyCode = proxyCode;
+    this.truncated = truncated;
   }
 }
 
@@ -412,30 +417,42 @@ export function streamEndError(
   fullText: string,
   finishReason: string | undefined,
   safetyBlocked: boolean
-): string | null {
+): { message: string; truncated: boolean } | null {
   const hasText = !!fullText.trim();
   if (safetyBlocked || (finishReason && CONTENT_FILTER_FINISH_REASONS.has(finishReason))) {
     if (hasText) {
-      return 'Câu trả lời bị bộ lọc an toàn của Google chặn giữa chừng. Bạn hãy xem các mục sách đã tra cứu ở bên dưới.';
+      return {
+        message: 'Câu trả lời bị bộ lọc an toàn của Google chặn giữa chừng. Bạn hãy xem các mục sách đã tra cứu ở bên dưới.',
+        truncated: false,
+      };
     }
     // Rỗng do chặn an toàn (SAFETY/promptFeedback): nơi gọi thay bằng thông báo
     // an toàn riêng. Rỗng do bộ lọc nội dung khác (RECITATION, BLOCKLIST...):
     // không có thông báo riêng nên phải thành lỗi rõ ràng.
     return safetyBlocked
       ? null
-      : 'Câu trả lời bị bộ lọc nội dung của Google chặn. Bạn hãy xem các mục sách đã tra cứu ở bên dưới.';
+      : {
+          message: 'Câu trả lời bị bộ lọc nội dung của Google chặn. Bạn hãy xem các mục sách đã tra cứu ở bên dưới.',
+          truncated: false,
+        };
   }
   if (finishReason === 'MAX_TOKENS') {
-    return hasText
-      ? 'Câu trả lời bị cắt vì chạm giới hạn độ dài của model. Bạn hãy hỏi lại, hoặc hỏi hẹp hơn.'
-      : 'Model chạm trần token trước khi viết được nội dung.';
+    return {
+      message: hasText
+        ? 'Câu trả lời bị cắt vì chạm giới hạn độ dài của model. Bạn hãy hỏi lại, hoặc hỏi hẹp hơn.'
+        : 'Model chạm trần token trước khi viết được nội dung.',
+      truncated: true,
+    };
   }
   if (finishReason === 'STOP') {
-    return hasText ? null : 'Model không trả về nội dung.';
+    return hasText ? null : { message: 'Model không trả về nội dung.', truncated: true };
   }
-  return hasText
-    ? 'Luồng trả lời bị ngắt giữa chừng. Bạn hãy hỏi lại.'
-    : 'Model không trả về nội dung.';
+  return {
+    message: hasText
+      ? 'Luồng trả lời bị ngắt giữa chừng. Bạn hãy hỏi lại.'
+      : 'Model không trả về nội dung.',
+    truncated: true,
+  };
 }
 
 /** Phân tích một sự kiện SSE của Gemini: chữ mới, finishReason, cờ chặn an toàn. */
@@ -554,7 +571,7 @@ async function streamGeminiAttempt(
     // thì lỗi được báo rõ thay vì trình bày phần bị cắt như câu trả lời hoàn chỉnh.
     const endError = streamEndError(fullText, finishReason, safetyBlocked);
     if (endError) {
-      throw new GeminiHttpError(503, endError);
+      throw new GeminiHttpError(503, endError.message, undefined, endError.truncated);
     }
 
     return { text: fullText, finishReason, safetyBlocked };
@@ -565,7 +582,7 @@ async function streamGeminiAttempt(
     // Lỗi mạng của trình duyệt (fetch/read bị ngắt, proxy hủy kết nối khi luồng
     // upstream đứt): đổi thành lỗi 503 tiếng Việt để chuỗi dự phòng xử lý thống nhất.
     if (err instanceof TypeError && !opts.signal?.aborted) {
-      throw new GeminiHttpError(503, 'Kết nối tới máy chủ Gemini bị ngắt giữa chừng. Bạn hãy hỏi lại.');
+      throw new GeminiHttpError(503, 'Kết nối tới máy chủ Gemini bị ngắt giữa chừng. Bạn hãy hỏi lại.', undefined, true);
     }
     throw err;
   } finally {
@@ -613,6 +630,10 @@ export async function streamGeminiAnswer(opts: StreamGeminiOptions): Promise<{
   const contents = [...recentHistory, { role: 'user', parts: [{ text: currentTurnText }] }];
 
   let lastError: unknown = null;
+  // Luồng upstream đôi khi kết thúc cụt không lý do (không finishReason): thử lại
+  // tối đa 2 lượt nữa cho cả câu hỏi, kể cả khi đã nhận một phần chữ — lượt mới
+  // viết lại từ đầu và thay thế phần dở trên giao diện.
+  let truncationRetriesLeft = 2;
   for (let i = 0; i < chain.length; i++) {
     const mdl = chain[i];
     let receivedText = false;
@@ -629,6 +650,12 @@ export async function streamGeminiAnswer(opts: StreamGeminiOptions): Promise<{
     } catch (err) {
       lastError = err;
       if (opts.signal?.aborted) throw err;
+      const isTruncated = err instanceof GeminiHttpError && !!err.truncated;
+      if (isTruncated && truncationRetriesLeft > 0) {
+        truncationRetriesLeft--;
+        i--; // thử lại chính model này một lượt mới
+        continue;
+      }
       // Đã nhận được một phần câu trả lời thì không khởi động lại bằng model khác.
       if (receivedText) throw err;
       if (!isRetryableGeminiError(err) || i === chain.length - 1) break;

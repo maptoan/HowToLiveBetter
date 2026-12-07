@@ -9,7 +9,7 @@ import {
   SELFCHECK_QUESTIONS,
 } from '../src/core/selfcheck';
 import { DEFAULT_PROFILE, deriveNhomTags, matchesNhom } from '../src/core/profile';
-import { buildGeminiModelChain, extractTextFromParts, parseGeminiSseEvent, streamEndError, validateCitations } from '../src/core/gemini';
+import { buildGeminiModelChain, extractCitedEntryIds, extractTextFromParts, parseGeminiSseEvent, streamEndError, validateCitations } from '../src/core/gemini';
 import { sanitizeUrl } from '../src/core/sanitize';
 import {
   createMemoryStorageAdapter,
@@ -271,21 +271,29 @@ async function run() {
   // 5c2. Luồng cụt/chạm trần token phải thành lỗi rõ ràng, không lặng lẽ coi như xong.
   assert(
     streamEndError('Câu trả lời đầy đủ.', 'STOP', false) === null &&
-      streamEndError('', 'STOP', false) !== null &&
-      streamEndError('Đoạn bị cắt giữa ch', 'MAX_TOKENS', false) !== null &&
-      streamEndError('', 'MAX_TOKENS', false) !== null &&
-      streamEndError('Đoạn bị ngắt', undefined, false) !== null &&
-      streamEndError('', undefined, false) !== null &&
-      streamEndError('Đoạn bị chặn dở', 'SAFETY', true) !== null &&
+      streamEndError('', 'STOP', false)?.truncated === true &&
+      streamEndError('Đoạn bị cắt giữa ch', 'MAX_TOKENS', false)?.truncated === true &&
+      streamEndError('', 'MAX_TOKENS', false)?.truncated === true &&
+      streamEndError('Đoạn bị ngắt', undefined, false)?.truncated === true &&
+      streamEndError('', undefined, false)?.truncated === true &&
+      streamEndError('Đoạn bị chặn dở', 'SAFETY', true)?.truncated === false &&
       streamEndError('', 'SAFETY', true) === null &&
-      streamEndError('Đoạn bị chặn dở', undefined, true) !== null &&
+      streamEndError('Đoạn bị chặn dở', undefined, true)?.truncated === false &&
       streamEndError('', undefined, true) === null &&
-      streamEndError('Đoạn dở', 'RECITATION', false) !== null &&
-      streamEndError('', 'RECITATION', false) !== null &&
-      streamEndError('', 'BLOCKLIST', false) !== null &&
-      streamEndError('Đoạn dở', 'OTHER', false) !== null &&
-      streamEndError('', 'FINISH_REASON_UNSPECIFIED', false) !== null,
-    `streamEndError() whitelist: only STOP with text is clean, truncations/filters/odd reasons error`
+      streamEndError('Đoạn dở', 'RECITATION', false)?.truncated === false &&
+      streamEndError('', 'RECITATION', false)?.truncated === false &&
+      streamEndError('', 'BLOCKLIST', false)?.truncated === false &&
+      streamEndError('Đoạn dở', 'OTHER', false)?.truncated === true &&
+      streamEndError('', 'FINISH_REASON_UNSPECIFIED', false)?.truncated === true,
+    `streamEndError() whitelist: only STOP with text is clean, truncations retryable, filters not`
+  );
+
+  // 5c2b. Trích dẫn [[...]] bị cắt cụt không được hiểu thành một mục khác.
+  assert(
+    extractCitedEntryIds('Ý này đúng [[Phần 5, Mục 4').length === 0 &&
+      extractCitedEntryIds('Ý này đúng [[Phần 5, Mục 41]].').join() === '5-41' &&
+      extractCitedEntryIds('Theo Phần 5, Mục 41 thì nên làm.').join() === '5-41',
+    `extractCitedEntryIds() ignores truncated [[...]] citations, keeps complete and bare ones`
   );
 
   // 5c3. Phân tích sự kiện SSE: sự kiện cuối không dòng trống vẫn lấy được chữ + finishReason; JSON cụt bị bỏ qua an toàn.
